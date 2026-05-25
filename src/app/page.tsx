@@ -11,12 +11,17 @@ export default function Home() {
           </h1>
           <p className="max-w-md text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
             Hi! My name is Edith (she/her) and I&apos;m a Computer Science
-            Honours student with minors in Mathematics and Classical Studies,
-            heading into my third year at the University of Manitoba.
+            Honours student with a minor in Mathematics, heading into my third
+            year at the University of Manitoba.
           </p>
           <p className="max-w-md text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            I&apos;m passionate about video game design, music, and effective
-            political advocacy.
+            I&apos;m currently interested in exploring Human-Computer
+            Interaction as well as looking for ways to improve CS education in
+            universities.
+          </p>
+          <p className="max-w-md text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            My other passions include video game design, music, and advocating
+            for both 2SLGBTQIA+ rights and electoral reform in Canada.
           </p>
           <p className="max-w-md text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]"></p>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
@@ -32,6 +37,11 @@ export default function Home() {
               I was previously the CSSA&apos;s Director of Lounge Affairs.
             </li>
             <li>I was previously a Mathematics Tutor for the SSA.</li>
+            <li>
+              You were my waiter at Applebee&apos;s and you said &quot;Enjoy
+              your meal&quot; and I replied &quot;You too&quot; and proceeded to
+              leave the establishment in tears.
+            </li>
           </ul>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
             Links:

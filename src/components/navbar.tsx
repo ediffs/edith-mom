@@ -10,11 +10,11 @@ const items = [
 ];
 
 export default function Navbar() {
-  const regulator = 8120;
+  const regulator = 8120; // random number lowk
   const { count, setCount } = useFihCount();
   const windowSize = useWindowSize();
   const max = Math.floor((windowSize.width * windowSize.height) / regulator);
-  // FIXME: make it so that on mobile the fih slider is somewhere more sexually accessible
+  // FIXME: make it so that on desktop the fih slider is somewhere more sexually accessible
 
   return (
     <nav className="fixed top-0 left-0 w-full bg-[#2d2643] flex flex-col md:flex-row md:items-center md:justify-between px-4 py-2 gap-3">

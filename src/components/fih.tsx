@@ -16,7 +16,7 @@ export default function Fih() {
   const posRef = useRef({ x: 0, y: 0 });
 
   // state to store fih position, trigger re-render
-  const [position, setPosition] = useState({ x: -1000, y: 0 });
+  const [position, setPosition] = useState({ x: -100, y: 0 });
 
   // state to track horizontal flipping
   const [flip, setFlip] = useState(false);
@@ -40,10 +40,7 @@ export default function Fih() {
 
       let { x, y } = posRef.current;
 
-      x = Math.max(
-        Math.min(window.innerWidth / 2),
-        Math.min(x, window.innerWidth - rect.width),
-      );
+      x = Math.max(0, Math.min(x, window.innerWidth - rect.width));
       y = Math.max(0, Math.min(y, window.innerHeight - rect.height));
 
       posRef.current = { x, y };
@@ -61,7 +58,7 @@ export default function Fih() {
 
     // starting x and y, update ref
     posRef.current = {
-      x: Math.floor((Math.random() * window.innerWidth) / 1.1),
+      x: (Math.random() * window.innerWidth) / 1.25, // middle quarter of window
       y: Math.random() * window.innerHeight,
     };
 

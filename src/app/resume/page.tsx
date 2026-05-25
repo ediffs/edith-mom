@@ -121,16 +121,12 @@ export default function Resume() {
               <p className="text-sm text-gray-300 mt-1">May 2025 – June 2025</p>
               <p className="text-[#f4ecd6] mt-3">
                 ∗ Created and built a Firefox extension which Zach Havens
-                (Sessional Instructor, Prev. Software Engineer @ Google)
+                (Sessional Instructor @ UofM, Prev. Software Engineer @ Google)
                 described as &quot;problematic&quot;
               </p>
               <p className="text-[#f4ecd6] mt-3">
                 ∗ Facilitated student registration by injecting data from Rate
                 My Professors directly onto the Aurora registration page
-              </p>
-              <p className="text-[#f4ecd6] mt-3">
-                ∗ Combined knowledge of HTML and JavaScript to fetch and safely
-                insert data
               </p>
             </div>
             <div className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">

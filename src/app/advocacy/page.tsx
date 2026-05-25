@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 
 export default function Advocacy() {
   return (
@@ -9,7 +10,7 @@ export default function Advocacy() {
             Director of Advocacy
           </h1>
           <p className="max-w-md text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            I am currently the 2026-2027 Director of Advocacy for the CSSA!
+            I am currently the Director of Advocacy for the CSSA!
           </p>
           <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
             One of my initiatives from when I was campaigning was to increase
@@ -17,6 +18,18 @@ export default function Advocacy() {
             this page periodically throughout the year to track my own progress
             and to give this role the transparency it requires.
           </p>
+          <div className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            The 2026-2027 advocacy committee will be formed in August 2026. If
+            you are interested in joining, please keep an eye out for an
+            announcement in the
+            <Link
+              href="https://discord.umanitobacssa.ca/"
+              target="_blank"
+              className="text-[#ff99c9] hover:text-cyan-400"
+            >
+              &nbsp;UofM Computer Science Discord.
+            </Link>
+          </div>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
             Campaign Promises
           </h2>
