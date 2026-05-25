@@ -1,3 +1,4 @@
+import Webring from "@/components/webring";
 import Link from "next/link";
 
 export default function Home() {
@@ -10,8 +11,8 @@ export default function Home() {
           </h1>
           <p className="max-w-md text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
             Hi! My name is Edith (she/her) and I&apos;m a Computer Science
-            Honours student with a minor in Mathematics, heading into my third
-            year at the University of Manitoba.
+            Honours student with minors in Mathematics and Classical Studies,
+            heading into my third year at the University of Manitoba.
           </p>
           <p className="max-w-md text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
             I&apos;m passionate about video game design, music, and effective
@@ -33,31 +34,34 @@ export default function Home() {
             <li>I was previously a Mathematics Tutor for the SSA.</li>
           </ul>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
-            Contact:
+            Links:
           </h2>
-          <div className="flex items-center gap-2  bg-[#2e2a5a] rounded-xl p-6 shadow-md">
-            {" "}
-            <Link
-              href="mailto:contact@edith.mom"
-              target="_blank"
-              className="transform scale-100 hover:scale-105 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
-            >
-              Email
-            </Link>
-            <Link
-              href="https://github.com/ediffs"
-              target="_blank"
-              className="transform scale-100 hover:scale-105 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
-            >
-              Github
-            </Link>
-            <Link
-              href="https://linkedin.com/in/edith-hohner"
-              target="_blank"
-              className="transform scale-100 hover:scale-105 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
-            >
-              LinkedIn
-            </Link>
+          <div className="flex items-center gap-2 flex-col sm:flex-row">
+            <div className="flex items-center gap-2 bg-[#2e2a5a] rounded-xl p-6 shadow-md">
+              {" "}
+              <Link
+                href="mailto:contact@edith.mom"
+                target="_blank"
+                className="transform scale-100 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
+              >
+                Email
+              </Link>
+              <Link
+                href="https://github.com/ediffs"
+                target="_blank"
+                className="transform scale-100 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
+              >
+                Github
+              </Link>
+              <Link
+                href="https://linkedin.com/in/edith-hohner"
+                target="_blank"
+                className="transform scale-100 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
+              >
+                LinkedIn
+              </Link>
+            </div>
+            <Webring></Webring>
           </div>
         </div>
       </main>

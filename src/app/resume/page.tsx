@@ -9,8 +9,7 @@ export default function Resume() {
             Edith Hohner
           </h1>
           <h2 className="flex max-w-x font-style: italic text-md font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
-            Computer Science B.Sc. Honours, Mathematics Minor, Classical Studies
-            Minor
+            Computer Science B.Sc. Honours, Mathematics Minor
           </h2>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
             Work Experience
@@ -121,12 +120,16 @@ export default function Resume() {
               </h3>
               <p className="text-sm text-gray-300 mt-1">May 2025 – June 2025</p>
               <p className="text-[#f4ecd6] mt-3">
-                ∗ Created and built a Firefox extension to facilitate student
-                registration using Aurora by injecting professor ratings
-                directly onto the registration page
+                ∗ Created and built a Firefox extension which Zach Havens
+                (Sessional Instructor, Prev. Software Engineer @ Google)
+                described as &quot;problematic&quot;
               </p>
               <p className="text-[#f4ecd6] mt-3">
-                ∗ Combined knowledge of HTML and Javascript to fetch and safely
+                ∗ Facilitated student registration by injecting data from Rate
+                My Professors directly onto the Aurora registration page
+              </p>
+              <p className="text-[#f4ecd6] mt-3">
+                ∗ Combined knowledge of HTML and JavaScript to fetch and safely
                 insert data
               </p>
             </div>
