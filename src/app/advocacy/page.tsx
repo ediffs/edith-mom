@@ -10,25 +10,64 @@ export default function Advocacy() {
             Director of Advocacy
           </h1>
           <p className="max-w-md text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            I am currently the Director of Advocacy for the CSSA!
-          </p>
-          <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            One of my initiatives from when I was campaigning was to increase
-            transparency when it comes to the Advocacy role. I will be updating
-            this page periodically throughout the year to track my own progress
-            and to give this role the transparency it requires.
-          </p>
-          <div className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            The 2026-2027 advocacy committee will be formed in August 2026. If
-            you are interested in joining, please keep an eye out for an
-            announcement in the
+            I am currently the Director of Advocacy for the
             <Link
+              href="https://umanitobacssa.ca/"
+              target="_blank"
+              className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9]"
+            >
+            &nbsp;CSSA!
+            </Link>
+          </p>
+          <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+            Advocacy Updates
+          </h2>
+          <div className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">
+            <h3 className="text-xl font-semibold text-[#f4ecd6]">
+              Update #1
+            </h3>
+            <p className="text-sm text-gray-300 mt-1">September 2nd, 2026</p>
+            <p className="text-[#f4ecd6] mt-3">
+              ∗
+              Applications for the
+              <Link
+              href="https://forms.cloud.microsoft/r/zTTZQCwf4k"
+              target="_blank"
+              className="text-[#ff99c9] active:text-cyan-400 hover:text-cyan-400"
+            > 2026-2027 Advocacy Committee&nbsp;
+              </Link>
+              are now open!
+            </p>
+            <p className="text-[#f4ecd6] mt-3">
+              ∗ Myself along with other CSSA executives are working on integrating the
+              <Link
+              href="https://umanitoba.ca/science/computer-science/help-centre"
+              target="_blank"
+              className="text-[#ff99c9] active:text-cyan-400 hover:text-cyan-400"
+            > CS Help Centre
+              </Link> into the
+              <Link
               href="https://discord.umanitobacssa.ca/"
               target="_blank"
-              className="text-[#ff99c9] hover:text-cyan-400"
-            >
-              &nbsp;UofM Computer Science Discord.
-            </Link>
+              className="text-[#ff99c9] active:text-cyan-400 hover:text-cyan-400"
+            > UManitoba CS Discord.
+              </Link>
+            </p>
+            <p className="text-[#f4ecd6] mt-3">
+              ∗ The above involves creating an agreement between the CSSA and the CS Help Centre, as there is currently no precedent for CS faculty joining the server.
+            </p>
+          </div>
+          <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+            Purpose
+          </h2>
+          <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            One of my goals this academic year is to increase
+            transparency for the Advocacy role. I will be updating
+            this page as frequently as possible across my term to give this role the transparency it requires.
+          </p>
+          <div className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            The purpose of the Advocacy role as I see it is primarily to ensure Computer Science students are adequately represented within the club and in their academic pursuits,
+            and secondarily to function as a liasion between the CSSA and the CS Department.
           </div>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
             Campaign Promises
@@ -56,3 +95,14 @@ export default function Advocacy() {
     </div>
   );
 }
+
+// Update #2
+// <div className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">
+//   <h3 className="text-xl font-semibold text-[#f4ecd6]">
+//     Update #2
+//   </h3>
+//   <p className="text-sm text-gray-300 mt-1">September 16th, 2026</p>
+//   <p className="text-[#f4ecd6] mt-3">
+//     ∗ In progress...
+//   </p>
+// </div>

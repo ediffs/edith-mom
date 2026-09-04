@@ -14,10 +14,9 @@ export default function Navbar() {
   const { count, setCount } = useFihCount();
   const windowSize = useWindowSize();
   const max = Math.floor((windowSize.width * windowSize.height) / regulator);
-  // FIXME: make it so that on desktop the fih slider is somewhere more sexually accessible
 
   return (
-    <nav className="fixed top-0 left-0 w-full bg-[#2d2643] flex flex-col md:flex-row md:items-center md:justify-between px-4 py-2 gap-3">
+    <nav className="fixed top-0 left-0 w-full bg-[#2d2643] flex flex-col md:flex-row md:items-center md:justify-between px-4 py-2 gap-3 z-10">
       <div className="flex justify-between flex-1 gap-2">
         <Link
           href="/"
@@ -47,7 +46,7 @@ export default function Navbar() {
           <li key={item.id}>
             <Link
               href={item.href}
-              className="text-sm md:text-lg hover:text-cyan-400 py-2 px-3 md:px-4 rounded-lg transition-transform hover:scale-105 bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
+              className="text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400 py-2 px-3 md:px-4 rounded-lg transition-transform hover:scale-105 bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
             >
               {item.label}
             </Link>

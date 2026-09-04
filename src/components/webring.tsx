@@ -29,7 +29,7 @@ export default async function Webring() {
         <Link
           href={"" + left}
           target="_blank"
-          className="transform scale-100 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
+          className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
         >
           <Image
             src="/left.svg"
@@ -44,7 +44,7 @@ export default async function Webring() {
         <Link
           href={"" + right}
           target="_blank"
-          className="transform scale-100 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
+          className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
         >
           <Image
             src="/right.svg"
