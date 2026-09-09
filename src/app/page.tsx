@@ -19,8 +19,15 @@ export default function Home() {
             Interaction, as well as discovering ways to make post-secondary CS education more accessible and efficient.
           </p>
           <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            My other passions include video game design, music (indie rock, folk, punk), and advocating
-            for 2SLGBTQIA+ liberation as well as
+            My other passions include video game design,
+            <Link
+              href="https://music.apple.com/ca/playlist/transcendental/pl.u-gxblqext5mzj2od"
+              target="_blank"
+              className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9]"
+            >
+            &nbsp;music
+            </Link>
+            &nbsp;(indie rock, folk, punk), and advocating for 2SLGBTQIA+ liberation as well as
             <Link
               href="https://www.fairvote.ca/fast-facts-on-proportional-representation/"
               target="_blank"
