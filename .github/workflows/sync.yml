@@ -1,0 +1,40 @@
+name: sync tumblr posts
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"  # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tumblr-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: fetch new posts
+        run: node scripts/ingest.ts
+        env:
+          TUMBLR_API_KEY: ${{ secrets.TUMBLR_API_KEY }}
+
+      - name: commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public/media
+          if ! git diff --cached --quiet; then
+            git commit -m "sync tumblr posts"
+            git push
+          else
+            echo "no new posts."
+          fi
