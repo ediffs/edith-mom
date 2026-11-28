@@ -1,10 +1,11 @@
-// Server-only data layer: reads data/posts.json once and answers every question
-// the pages need (arcs, pages, tags, single posts). Never import this from a
-// Client Component; posts.json can be many MB and must not ship to the browser.
+// reads data/posts.json once and gets what
+// the pages need (arcs, pages, tags, single posts)
+// do not import from a client component
 import "server-only";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { arcs, type Arc } from "./arcs";
+import { getExcluded } from "./exclude";
 
 export type Block = { type: string; [key: string]: any };
 export type LayoutEntry = { type: string; [key: string]: any };
@@ -32,16 +33,18 @@ export type PlacedPost = Post & { arc: string; indexInArc: number };
 
 export const PAGE_SIZE = 15;
 
-// ---- loading & indexing (runs once per server process / build) -------------
+// - loading & indexing -
 
 type Index = {
-  all: PlacedPost[];                   // whole story, oldest first
+  all: PlacedPost[];
   byId: Map<string, PlacedPost>;
   byArc: Map<string, PlacedPost[]>;
   byTag: Map<string, PlacedPost[]>;
 };
 
 let index: Index | null = null;
+
+export function resetIndex() { index = null; }
 
 function arcFor(post: Post): Arc | null {
   const t = post.timestamp * 1000;
@@ -65,10 +68,12 @@ function load(): Index {
 
   const byArc = new Map<string, PlacedPost[]>(arcs.map((a) => [a.slug, []]));
   const all: PlacedPost[] = [];
+  const excluded = getExcluded();
 
-  for (const post of raw) {           // already sorted oldest-first by the ingest script
+  for (const post of raw) {
+    if (excluded.has(post.id)) continue; // skip excluded
     const arc = arcFor(post);
-    if (!arc) continue;               // outside every arc; see validateArcs() below
+    if (!arc) continue;
     const list = byArc.get(arc.slug)!;
     const placed = { ...post, arc: arc.slug, indexInArc: list.length };
     list.push(placed);
@@ -90,7 +95,6 @@ function load(): Index {
 }
 
 // - queries -
-
 export function getArcs() {
   const { byArc } = load();
   return arcs.map((a) => {
@@ -148,7 +152,7 @@ export function getPostsByTag(tag: string) {
   return load().byTag.get(tag.toLowerCase()) ?? [];
 }
 
-// Call from a build step or test to catch mistakes in arcs.ts.
+// validates arcs good
 export function validateArcs() {
   const problems: string[] = [];
   for (let i = 1; i < arcs.length; i++) {

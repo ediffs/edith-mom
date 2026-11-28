@@ -2,16 +2,17 @@
 import Link from "next/link";
 import type { Post as PostData } from "@/lib/posts";
 import { Blocks } from "./Blocks";
+import ExcludeButton from "./ExcludeButton";
 
-const dateFmt = new Intl.DateTimeFormat("en-US", {
+const dateFmt = new Intl.DateTimeFormat("en-CA", {
   dateStyle: "medium",
   timeStyle: "short",
-  timeZone: "America/New_York",   // pick one zone so server and browser agree
+  timeZone: "America/Winnipeg",   // pick one zone so server and browser agree
 });
 
 export function Post({ post }: { post: PostData }) {
   return (
-  <div className="w-3xl max-w-4xl py-12 px-6 sm:px-12 bg-[#232143]">
+  <div className="w-3xl max-w-4xl py-6 px-6 sm:px-12 bg-[#232143]">
     <div className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">
     <article className="post" id={`post-${post.id}`}>
       <header>
@@ -23,14 +24,14 @@ export function Post({ post }: { post: PostData }) {
 
       {post.trail.map((t, i) => (
         <section key={i} className="trail-item">
-          <p className="trail-blog">{t.blog?.name ?? t.broken_blog_name ?? "deleted blog"}</p>
+          <p className="trail-blog font-bold">🔄 {t.blog?.name ?? t.broken_blog_name ?? "deleted blog"}</p>
           <Blocks content={t.content} layout={t.layout} />
         </section>
       ))}
 
       {post.content.length > 0 && (
         <section className="own-content">
-          {post.trail.length > 0 && <p className="trail-blog">{post.blog}</p>}
+          {post.trail.length > 0 && <p className="trail-blog font-bold">{post.blog}</p>}
           <Blocks content={post.content} layout={post.layout} />
         </section>
       )}
@@ -41,8 +42,11 @@ export function Post({ post }: { post: PostData }) {
             <Link key={t} href={`/tags/${encodeURIComponent(t.toLowerCase())}`}> #{t}</Link>
           ))}
         </footer>
-      )}
-      </article>
+          )}
+
+          {process.env.NODE_ENV === "development" && <ExcludeButton id={post.id} />}
+
+        </article>
       </div>
     </div>
   );

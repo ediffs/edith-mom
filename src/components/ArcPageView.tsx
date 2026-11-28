@@ -14,12 +14,12 @@ export function ArcPageView({ arc, n }: { arc: string; n: number }) {
       <h1>{data.arc.title}</h1>
       <p>Page {data.page} of {data.pageCount}</p>
       {data.posts.map((p) => <Post key={p.id} post={p} />)}
-      <div className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">
-        {data.page > 1 && <Link href={pageHref(data.page - 1)}>← Previous page</Link>}
+      <div className="py-12 space-x-10">
+        {data.page > 1 && <Link href={pageHref(data.page - 1)} className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">← Previous</Link>}
         {data.page < data.pageCount ? (
-          <Link href={pageHref(data.page + 1)}>Next Page →</Link>
+          <Link href={pageHref(data.page + 1)} className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">Next →</Link>
         ) : data.nextArc ? (
-          <Link href={`/archives/${data.nextArc.slug}`}>Next Arc: {data.nextArc.title} →</Link>
+          <Link href={`/archives/${data.nextArc.slug}`} className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">Next Arc: {data.nextArc.title} →</Link>
         ) : null}
       </div>
     </main>

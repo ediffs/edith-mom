@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile, access } from "node:fs/promises";
+import { existsSync, readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import path from "node:path";
-import { EXCLUDE_IDS } from "./exclude";
 
 // blogs include:
 // kermit and their main enemies
@@ -22,17 +22,6 @@ const BLOGS = [
 // the landlords
 // and any other miscellanious blogs
 
-
-const EXCLUDE_TAGS = new Set(["example"].map((t) => t.toLowerCase()));
-
-function keep(raw: any): boolean {
-  if (EXCLUDE_IDS.has(raw.id_string)) return false;
-  if (raw.tags?.some((t: string) => EXCLUDE_TAGS.has(t.toLowerCase()))) return false;
-  // reblogs of blogs outside list:
-  // if (raw.trail?.length && !BLOGS.includes(raw.trail[0].blog?.name)) return false;
-  return true;
-}
-
 const API_KEY = process.env.TUMBLR_API_KEY;
 if (!API_KEY) throw new Error("unset api key");
 
@@ -41,6 +30,16 @@ const MEDIA_DIR = path.join("public", "media");
 const MEDIA_URL = "/media";
 const PAGE_SIZE = 20; // API maximum
 const DELAY_MS = 300;
+
+// ids excluded manually
+const EXCLUDE_FILE = path.join("data", "exclude.json");
+const EXCLUDE_IDS = new Set<string>(
+  existsSync(EXCLUDE_FILE) ? JSON.parse(readFileSync(EXCLUDE_FILE, "utf8")) : [],
+);
+
+function keep(raw: any): boolean {
+  return !EXCLUDE_IDS.has(raw.id_string);
+}
 
 // - typedefs -
 type Block = { type: string;[key: string]: any };
