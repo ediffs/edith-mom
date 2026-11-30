@@ -47,6 +47,14 @@ export default function Archives() {
                 </Link>
               </h3>
               <p className="text-sm text-gray-300 mt-1">{arc.description}</p>
+              {arc.resource != null ? (
+                <Link
+                  href={arc.resource.link}
+                  target="_blank"
+                  className="text-[#ff99c9] hover:text-cyan-400 active:text-cyan-400"
+                > {arc.resource.name}
+                </Link>
+              ) : null}
             </div>
           ))}
         </div>

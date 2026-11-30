@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getArcPage } from "@/lib/posts";
 import { Post } from "@/components/npf/Post";
+import PageProgress from "./PageProgress";
 
 export function ArcPageView({ arc, n }: { arc: string; n: number }) {
   const data = getArcPage(arc, n);
@@ -14,8 +15,9 @@ export function ArcPageView({ arc, n }: { arc: string; n: number }) {
       <h1>{data.arc.title}</h1>
       <p>Page {data.page} of {data.pageCount}</p>
       {data.posts.map((p) => <Post key={p.id} post={p} />)}
-      <div className="py-12 space-x-10">
-        {data.page > 1 && <Link href={pageHref(data.page - 1)} className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">← Previous</Link>}
+      <div className="py-8 space-y-6 space-x-10">
+        <PageProgress currPage={data.page} finalPage={data.pageCount}></PageProgress>
+        {data.page > 1 && <Link href={pageHref(data.page - 1)} className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">← Prev</Link>}
         {data.page < data.pageCount ? (
           <Link href={pageHref(data.page + 1)} className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">Next →</Link>
         ) : data.nextArc ? (

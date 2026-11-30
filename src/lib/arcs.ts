@@ -1,25 +1,32 @@
+type Resource = {
+  name: string
+  link: string
+}
+
 export type Arc = {
   slug: string;
   title: string;
   description?: string;
   start: string; // ISO date, inclusive
   end?: string;  // omit on the current, still-running arc
-  overrides?: { include?: string[]; exclude?: string[] }; // post IDs
+  resource?: Resource
 };
 
 export const arcs: Arc[] = [
-  { slug: "introduction", title: "Introduction & Early Blogging", start: "2024-02-13", end: "2024-03-04", description: "We are introduced to Kermit, following his separation from the Ohio polycule. We learn of his hatred of women, horses, and his ex Error." }, //
-  { slug: "easter-dinner", title: "Easter Dinner", start: "2024-03-05", end: "2024-04-04", description: "Kermit begins feuding with Tumblr user bruciemilf, leading to the pregnancy allegations and harrasment of Aunt Kimberley. More familial and ex-polycule drama unfolds." },
-  { slug: "familial-separation", title: "Familial Separation", start: "2024-04-15", end: "2024-05-09", description: "Kermit's family becomes fractured after the Easter Dinner incident. Kermit's fascination with his coworker Ethan deepens." },
-  { slug: "emo-coven", title: "Emo Roommate Coven", start: "2024-06-08", end: "2024-08-01", description: "Hoping to find solace from his collapsing home life, Kermit moves into an apartment with a group of emos who follow a strange religion." }, //
-  { slug: "moirails", title: "Housesitting With Milton (Moirails)", start: "2024-08-01", end: "2024-09-22", description: "After escaping the fallout from the Emo Coven, Kermit and Milton are asked to housesit for a family friend. This (predictably) goes badly." }, // 182 pages
+  { slug: "early-blogging", title: "Early Blogging", start: "2024-02-13", end: "2024-03-04", description: "We are introduced to Kermit, following his separation from the Ohio polycule. We learn of his hatred of women, horses, and his ex Error." },
+  { slug: "easter-dinner", title: "Easter Dinner", start: "2024-03-05", end: "2024-04-04", description: "Kermit begins feuding with Tumblr user bruciemilf, leading to the pregnancy allegations and harrasment of his Aunt Kimberley. More familial and ex-polycule drama unfolds.", resource: { name: "u/ThrowawayWeirdNephew - Easter Dinner AITA", link: "https://www.reddit.com/r/AmItheAsshole/comments/1bjzn2s/aita_for_refusing_to_host_easter_dinner_if_nephew/" }},
+  { slug: "ethan", title: "Ethan", start: "2024-04-15", end: "2024-05-10", description: "Kermit's family becomes fractured after the Easter Dinner incident. Kermit becomes obsessed with a coworker, and discovers a new kin identity.", resource: { name: "Strange Aeons - Into The Muppet Joker's Twisted Mind", link: "https://www.youtube.com/watch?v=lYtY8q8gj40" } },
+  { slug: "the-brotherhood-i", title: "The Brotherhood - Part I", start: "2024-05-11", end: "2024-06-07", description: "The Brotherhood begins to grow in size, which allows Kermit to begin forming his religion. However, his newfound fame comes with new enemies who will stop at nothing to take him down."},
+  { slug: "the-brotherhood-ii", title: "The Brotherhood - Part II", start: "2024-06-08", end: "2024-07-12", description: "Kermit continues battling his enemies, GonzoBatman1 and Mr. Strange, all while trying to write his masterpiece. His misogynistic beliefs are called into question.", resource: {name: "The Kermiad", link: "https://docs.google.com/presentation/d/16dtMVdtggH3IFSIH8uM6P2t-x96oWLFgGwTouvPCRZw/edit"} },
+  { slug: "emo-coven", title: "Emo Roommate Coven", start: "2024-07-12", end: "2024-08-01", description: "Hoping to find reprieve from his collapsing home life, Kermit moves into an apartment with a group of emos who follow a strange religion", resource: {name: "Strange Aeons - The Emo Roommate Coven Haunting Tumblr", link: "https://youtu.be/57Sjinlb9AY"} }, // page 28
+  { slug: "moirails", title: "Housesitting (Moirails)", start: "2024-08-01", end: "2024-09-22", description: "After escaping the fallout from the Emo Coven, Kermit and Milton are asked to housesit for a family friend. This (predictably) goes badly." },
   { slug: "monastery", title: "Monastery", start: "2024-09-29", end: "2024-10-20", description: "Kermit joins a monastery." },
-  { slug: "applejack", title: "Applejack Vore", start: "2024-10-21", end: "2024-11-16" },
-  { slug: "thanksgiving", title: "Thanksgiving Dinner", start: "2024-11-17", end: "2024-12-01" },
-  { slug: "kfc", title: "KFC Assistant Manager", start: "2024-12-07", end: "2025-01-17" },
-  { slug: "ohio-apartment", title: "Ohio Apartment", start: "2025-01-18", end: "2025-06-09" },
-  { slug: "superhell", title: "Muppet Superhell", start: "2025-07-08", end: "2025-08-16", description: "After being defeated by Mr. Strange in the duel at Dashcon 2, Kermit is canonically killed and sent to Muppet Superhell, the 10th ring of hell constructed just for him." },
+  { slug: "applejack", title: "Applejack Kintype", start: "2024-10-21", end: "2024-11-16", description: "Kermit discovers his kintype of Applejack." },
+  { slug: "thanksgiving", title: "Thanksgiving Dinner", start: "2024-11-17", end: "2024-12-01", description: "Um." },
+  { slug: "kfc", title: "KFC Assistant Manager", start: "2024-12-07", end: "2025-01-17", description: "Kermit becomes an Assistant Manager at KFC. It becomes apparent quickly that this is a job that requires a lot of mental fortitude." },
+  { slug: "ohio-apartment", title: "Ohio Apartment", start: "2025-01-18", end: "2025-06-09", description: "Wanting to reconnect with his Ohio polycule, Kermit moves to an apartment in Ohio, where he forms interesting connections with his landlord and fellow tenants." },
+  { slug: "muppet-superhell", title: "Muppet Superhell", start: "2025-07-08", end: "2025-08-16", description: "After being defeated by Mr. Strange in the duel at Dashcon 2, Kermit is canonically killed and sent to Muppet Superhell, the 10th ring of hell constructed just for him." },
   { slug: "norman-light", title: "Norman Light", start: "2025-08-17", end: "2026-06-19", description: "After realizing that posting on the Muppet Joker blog is putting continuous strain on his marriage, Norman Light, author of the blog, decides to step away." },
-  { slug: "jessica", title: "Jessica Right", start: "2026-09-09", end: "2026-11-10", description: "Author reveal (again)! 21-year old Jessica Right is a regular nursing student. Most importantly, she's just a girl. Or is there something more sinister below the surface?" },
-  { slug: "joker-returns", title: "He's Back", start: "2026-11-23", description: "The Muppet Joker as we know him is back, ready to peel back the layers of deception throughout the narrative." }
+  { slug: "jessica-right", title: "Jessica Right", start: "2026-09-09", end: "2026-11-10", description: "Author reveal (again)! 21-year old Jessica Right is a regular nursing student. She'll say that she's \"just a girl\", but it appears she may be something even worse." },
+  { slug: "he's-back", title: "He's Back", start: "2026-11-23", description: "The Muppet Joker as we know them is back, ready to show us the truth behind the blog's narrative." }
 ];

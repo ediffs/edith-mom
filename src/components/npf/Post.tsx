@@ -17,7 +17,7 @@ export function Post({ post }: { post: PostData }) {
     <article className="post" id={`post-${post.id}`}>
       <header>
         <strong>{post.blog}</strong>
-        <Link href={`/post/${post.id}`}>
+        <Link href={`https://www.tumblr.com/${post.blog}/${post.id}`} target="_blank">
           <time dateTime={new Date(post.timestamp * 1000).toISOString()} className="text-gray-400"> {dateFmt.format(post.timestamp * 1000)}</time>
         </Link>
       </header>
