@@ -10,10 +10,11 @@ const items = [
 ];
 
 export default function Navbar() {
-  const regulator = 8120; // random number lowk
   const { count, setCount } = useFihCount();
   const windowSize = useWindowSize();
+  const regulator = 8120; // untested
   const max = Math.floor((windowSize.width * windowSize.height) / regulator);
+  console.log(windowSize.width + " " + windowSize.height);
 
   return (
     <nav className="fixed top-0 left-0 w-full bg-[#2d2643] flex flex-col md:flex-row md:items-center md:justify-between px-4 py-2 gap-3 z-10">

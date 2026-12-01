@@ -12,8 +12,8 @@ export function ArcPageView({ arc, n }: { arc: string; n: number }) {
 
   return (
     <main className="flex flex-col min-h-screen items-center justify-center font-sans bg-linear-to-r from-indigo-950 via-green-300 to-indigo-950">
-      <h1>{data.arc.title}</h1>
-      <p>Page {data.page} of {data.pageCount}</p>
+      <h1 className="text-2xl font-bold text-indigo-950 pt-24">{data.arc.title}</h1>
+      <p className="mb-6 block text-sm text-indigo-950 font-bold">Page {data.page} of {data.pageCount}</p>
       {data.posts.map((p) => <Post key={p.id} post={p} />)}
       <div className="py-8 space-y-6 space-x-10">
         <PageProgress currPage={data.page} finalPage={data.pageCount}></PageProgress>

@@ -1,6 +1,3 @@
-// reads data/posts.json once and gets what
-// the pages need (arcs, pages, tags, single posts)
-// do not import from a client component
 import "server-only";
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -48,14 +45,9 @@ export function resetIndex() { index = null; }
 
 function arcFor(post: Post): Arc | null {
   const t = post.timestamp * 1000;
-  const forced = arcs.find((a) => a.overrides?.include?.includes(post.id));
-  if (forced) return forced;
   return (
     arcs.find(
-      (a) =>
-        !a.overrides?.exclude?.includes(post.id) &&
-        t >= Date.parse(a.start) &&
-        (!a.end || t < Date.parse(a.end)),
+      (a) => t >= Date.parse(a.start) && (!a.end || t < Date.parse(a.end)),
     ) ?? null
   );
 }

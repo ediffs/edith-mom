@@ -2,6 +2,8 @@ import type { ReactElement } from "react";
 import type { Block, LayoutEntry } from "@/lib/posts";
 import { TextBlock } from "./TextBlock";
 import Image from "next/image";
+import { Poll } from "./Poll";
+import { Ask } from "./Ask";
 
 function ImageBlock({ block }: { block: Block }) {
   const m = block.media?.[0];
@@ -17,7 +19,7 @@ function ImageBlock({ block }: { block: Block }) {
   );
 }
 
-function LinkBlock({ block }: { block: Block }) {
+function LinkBlock({ block }: { block: Block }) { // not really used in practice lol
   return (
     <a className="npf-link" href={block.url} rel="noopener noreferrer">
       {block.poster?.[0] && <Image src={block.poster[0].url} alt="" loading="lazy" />}
@@ -43,7 +45,7 @@ function MediaBlock({ block }: { block: Block }) {
              width={block.media.width} height={block.media.height} />
     );
   }
-  // third-party embed use iframe url
+  // third-party embed, use iframe url
   if (block.embed_iframe?.url) {
     return (
       <iframe className="npf-embed" src={block.embed_iframe.url}
@@ -55,15 +57,6 @@ function MediaBlock({ block }: { block: Block }) {
   return block.url ? <a href={block.url}>{block.title ?? block.url}</a> : null;
 }
 
-function PollBlock({ block }: { block: Block }) {
-  return (
-    <div className="npf-poll">
-      <strong>{block.question}</strong>
-      <ul>{block.answers?.map((a: any, i: number) => <li key={i}>{a.answer_text}</li>)}</ul>
-    </div>
-  );
-}
-
 function SingleBlock({ block }: { block: Block }) {
   switch (block.type) {
     case "text": return <TextBlock block={block} />;
@@ -71,7 +64,7 @@ function SingleBlock({ block }: { block: Block }) {
     case "link": return <LinkBlock block={block} />;
     case "audio":
     case "video": return <MediaBlock block={block} />;
-    case "poll": return <PollBlock block={block} />;
+    case "poll": return <Poll block={block} />;
     default:
       if (process.env.NODE_ENV !== "production") console.warn("unhandled NPF block", block.type);
       return null;
@@ -81,7 +74,7 @@ function SingleBlock({ block }: { block: Block }) {
 // renders blocks in order, wrapping runs of list items in <ul>/<ol>.
 function BlockRun({ blocks }: { blocks: Block[] }) {
   const out: ReactElement[] = [];
-  for (let i = 0; i < blocks.length; i++) {
+  for (let i = 0; i < blocks.length; i++) { // push each single to a list
     const sub = blocks[i].subtype;
     if (sub === "ordered-list-item" || sub === "unordered-list-item") {
       const items: Block[] = [];
@@ -101,22 +94,18 @@ export function Blocks({ content, layout = [] }: { content: Block[]; layout?: La
   const rows = layout.find((l) => l.type === "rows");
   const askSet = new Set<number>(ask?.blocks ?? []);
 
-  // Asks: the listed blocks are the question, shown in a box with who asked.
+  // handle asks uniquely, fetch element
   const askEl = ask && (
-    <div className="npf-ask">
-      <p className="npf-ask-from">
-        {ask.attribution?.blog?.name ? `${ask.attribution.blog.name} asked:` : "Anonymous asked:"}
-      </p>
+    <Ask asker={ask.attribution?.blog?.name}>
       <BlockRun blocks={ask.blocks.map((i: number) => content[i])} />
-    </div>
+    </Ask>
   );
 
-  // rows: images placed side by side. Blocks not mentioned in any row are
-  // rendered on their own, in order.
+  // rows: images placed side by side
   if (rows?.display) {
     const inRow = new Set<number>(rows.display.flatMap((r: any) => r.blocks));
     const rest = content.map((b, i) => ({ b, i })).filter(({ i }) => !inRow.has(i) && !askSet.has(i));
-    // truncate_after = the last block shown before a "keep reading" break;
+    // truncate_after = the last block shown before Keep Reading
     return (
       <>
         {askEl}

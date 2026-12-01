@@ -1,4 +1,3 @@
-// One full post: reblog trail (oldest first), then this post's own content and tags.
 import Link from "next/link";
 import type { Post as PostData } from "@/lib/posts";
 import { Blocks } from "./Blocks";
@@ -7,14 +6,14 @@ import ExcludeButton from "./ExcludeButton";
 const dateFmt = new Intl.DateTimeFormat("en-CA", {
   dateStyle: "medium",
   timeStyle: "short",
-  timeZone: "America/Winnipeg",   // pick one zone so server and browser agree
+  timeZone: "America/Louisville" // random city in kentucky
 });
 
 export function Post({ post }: { post: PostData }) {
   return (
   <div className="w-3xl max-w-4xl py-6 px-6 sm:px-12 bg-[#232143]">
     <div className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">
-    <article className="post" id={`post-${post.id}`}>
+    <article className="pb-3 post" id={`post-${post.id}`}>
       <header>
         <strong>{post.blog}</strong>
         <Link href={`https://www.tumblr.com/${post.blog}/${post.id}`} target="_blank">
@@ -39,14 +38,12 @@ export function Post({ post }: { post: PostData }) {
       {post.tags.length > 0 && (
         <footer className="tags text-gray-400">
           {post.tags.map((t) => (
-            <Link key={t} href={`/tags/${encodeURIComponent(t.toLowerCase())}`}> #{t}</Link>
+            <Link key={t} href={`/archives/${encodeURIComponent(t.toLowerCase())}`}> #{t}</Link>
           ))}
         </footer>
           )}
-
-          {process.env.NODE_ENV === "development" && <ExcludeButton id={post.id} />}
-
         </article>
+        {process.env.NODE_ENV === "development" && <ExcludeButton id={post.id} />}
       </div>
     </div>
   );
