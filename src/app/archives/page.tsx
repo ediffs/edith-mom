@@ -10,7 +10,7 @@ export default function Archives() {
             Croakerverse Archives
           </h1>
           <p className="text-lg leading-8">
-            The Croakerverse is a chain of blogs, revolving around the Tumblr account
+            The Croakerverse consists of a chain of Tumblr blogs, revolving around user
             <Link
               href="https://www.tumblr.com/the-muppet-joker/"
               target="_blank"
@@ -18,10 +18,10 @@ export default function Archives() {
             >
             &nbsp;the-muppet-joker
             </Link>
-            . I believe the tale that has sprung from these blogs to be one of the greatest ever told in internet history.
+            . The tale that has sprung from these blogs is a fascinating case study for an increasingly prevalent medium of storytelling—online performance art.
           </p>
           <p className="text-lg leading-8">
-            Despite its evident greatness, it is also difficult to read linearly, given the multi-blog nature of the story, as well as Tumblr&apos;s horrible search function. While some
+            The Croakerverse is difficult to read linearly, given the multi-blog nature of the story, as well as Tumblr&apos;s horrible search function. While some
             <Link
               href="https://youtu.be/lYtY8q8gj40?si=zs1ykQV_Hg2lzsW9"
               target="_blank"
@@ -29,10 +29,13 @@ export default function Archives() {
             >
             &nbsp;videos
             </Link>
-            &nbsp;have tried to streamline certain arcs, the madness of the Muppet Joker has never truly been contained in one place.
+            &nbsp;have tried to streamline certain arcs, the full madness of the Muppet Joker has never been contained in one place.
           </p>
           <p className="text-lg leading-8">
-            My goal for this project is to build an archival which provides the full narrative experience of the Croakerverse, while removing the fluff, and providing readers the story in the most digestible fashion.
+            My goal for this project is to build an archival which provides the full narrative experience of the Croakerverse, while removing the fluff, and providing readers the story in its most digestible fashion.
+          </p>
+          <p className="text-lg leading-8 p-2 outline-[#ff99c9] outline-2 rounded-xl">
+            Content Warnings: NSFW Language, Gore, Blood, Sexual Content, Misogyny. These pages were curated for internet archival and storytelling purposes, and were created to demonstrate my interest in Internet Archaeology. I do not necessarily endorse any of the views expressed in this story, it is purely fictional.
           </p>
           <h2 className="text-2xl font-semibold leading-10 tracking-tight">Index</h2>
 
