@@ -1,8 +1,8 @@
 import "server-only";
-import { readFileSync } from "node:fs";
+import { readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { arcs, type Arc } from "./arcs";
-import { getExcluded } from "./exclude";
+import { getExcluded } from "./exclude-server";
 
 export type Block = { type: string; [key: string]: any };
 export type LayoutEntry = { type: string; [key: string]: any };
@@ -41,7 +41,12 @@ type Index = {
 
 let index: Index | null = null;
 
-export function resetIndex() { index = null; }
+const EXCLUDE_FILE = path.join(process.cwd(), "data", "exclude.json");
+let excludeStamp = -1;
+
+function excludeMtime() {
+  try { return statSync(EXCLUDE_FILE).mtimeMs; } catch { return 0; }
+}
 
 function arcFor(post: Post): Arc | null {
   const t = post.timestamp * 1000;
@@ -53,6 +58,10 @@ function arcFor(post: Post): Arc | null {
 }
 
 function load(): Index {
+  if (process.env.NODE_ENV === "development") {      // dev only: pick up new exclusions
+    const stamp = excludeMtime();
+    if (stamp !== excludeStamp) { excludeStamp = stamp; index = null; }
+  }
   if (index) return index;
 
   const file = path.join(process.cwd(), "data", "posts.json");

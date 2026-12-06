@@ -1,6 +1,6 @@
 "use server";
 import { revalidatePath } from "next/cache";
-import { addExcluded } from "@/lib/exclude";
+import { addExcluded } from "@/lib/exclude-server";
 import { resetIndex } from "@/lib/posts";
 
 export async function excludePost(id: string) {

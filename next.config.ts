@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "export",
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false
+  },
   // basePath: "/edith-mom",
   images: {
     unoptimized: true,
