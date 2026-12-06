@@ -43,3 +43,4 @@ next-env.d.ts
 # media staging
 public/media/
 .media-staging/
+.r2-uploaded.log
