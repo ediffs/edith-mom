@@ -12,7 +12,7 @@ const dateFmt = new Intl.DateTimeFormat("en-CA", {
 
 export function Post({ post }: { post: PostData }) {
   return (
-  <div className="w-3xl max-w-4xl py-6 px-6 sm:px-12 bg-[#232143]">
+  <div className="w-full max-w-4xl sm:px-12 bg-[#232143] p-6 shadow-md">
     <div className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">
     <article className="pb-3 post" id={`post-${post.id}`}>
       <header>

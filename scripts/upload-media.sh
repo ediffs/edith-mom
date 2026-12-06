@@ -1,10 +1,4 @@
 #!/usr/bin/env bash
-# Uploads public/media to the R2 bucket with wrangler, skipping files already uploaded.
-# Safe to stop (Ctrl+C) and re-run: a file is only recorded after its upload succeeds.
-#
-# Usage (from the project root):  bash scripts/upload-media.sh
-# Progress is kept in .r2-uploaded.log. Delete that file to start over.
-# Needs: npx wrangler login done once, and bash 4+ / GNU xargs (Linux is fine).
 
 set -u
 BUCKET="${R2_BUCKET:-croakerverse-media}"
