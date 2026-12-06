@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Post as PostData } from "@/lib/posts";
 import { Blocks } from "./Blocks";
-import ExcludeButton from "./ExcludeButton";
+import ExcludeButton from "../ExcludeButton";
 
 const dateFmt = new Intl.DateTimeFormat("en-CA", {
   dateStyle: "medium",
