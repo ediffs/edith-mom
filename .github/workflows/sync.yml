@@ -1,12 +1,15 @@
-name: sync tumblr posts
+# wrangler must be a dev dependency (npm i -D wrangler) so `npm ci` installs it.
+
+name: Sync Tumblr Posts
 
 on:
   schedule:
-    - cron: "0 */6 * * *"  # every 6 hours
+    - cron: "0 */6 * * *" # every 6 hours (UTC)
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: tumblr-sync
@@ -21,20 +24,38 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+          cache: npm
 
-      - name: fetch new posts
+      - run: npm ci
+
+      - name: Fetch new posts and upload their media
         run: node scripts/ingest.ts
         env:
           TUMBLR_API_KEY: ${{ secrets.TUMBLR_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
 
-      - name: commit changes
+      - name: Commit changes
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data public/media
-          if ! git diff --cached --quiet; then
-            git commit -m "sync tumblr posts"
-            git push
+          git add data
+ not git
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new posts."
           else
-            echo "no new posts."
+            git commit -m "Sync Tumblr posts"
+            git pull --rebase
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Deploy Site
+        if: steps.commit.outputs.changed == 'true'
+        run: gh workflow run deploy.yml
+        env:
+          GH_TOKEN: ${{ github.token }}

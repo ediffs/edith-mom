@@ -1,7 +1,11 @@
-import { mkdir, readFile, writeFile, access } from "node:fs/promises";
+import { mkdir, readFile, writeFile, access, rm } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
 import path from "node:path";
+
+const run = promisify(execFile);
 
 // blogs include:
 // kermit and their main enemies
@@ -26,8 +30,14 @@ const API_KEY = process.env.TUMBLR_API_KEY;
 if (!API_KEY) throw new Error("unset api key");
 
 const POSTS_FILE = path.join("data", "posts.json");
-const MEDIA_DIR = path.join("public", "media");
-const MEDIA_URL = "/media";
+
+// media goes to a Cloudflare R2 bucket, uploaded with wrangler.
+// wrangler needs to be logged in (npx wrangler login), or in CI: CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID
+const R2_BUCKET = process.env.R2_BUCKET ?? "archive-media";
+const MEDIA_BASE_URL = (process.env.MEDIA_BASE_URL ?? "").replace(/\/+$/, "");   // e.g. https://media.yourdomain.com
+if (!MEDIA_BASE_URL) throw new Error("unset MEDIA_BASE_URL");
+// temporary download folder. NOT inside public/, or it would end up in the built site.
+const STAGING_DIR = ".media-staging";
 const PAGE_SIZE = 20; // API maximum
 const DELAY_MS = 300;
 
@@ -108,19 +118,54 @@ function isTumblrMedia(url: string) {
   try { return new URL(url).hostname.endsWith(".tumblr.com"); } catch { return false; }
 }
 
-async function download(url: string, postId: string): Promise<string> {
-  const ext = path.extname(new URL(url).pathname) || ".bin";
-  const name = createHash("sha1").update(url).digest("hex").slice(0, 16) + ext;
-  const dir = path.join(MEDIA_DIR, postId);
-  const dest = path.join(dir, name);
+const CONTENT_TYPES: Record<string, string> = {
+  ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp",
+  ".gif": "image/gif", ".mp4": "video/mp4", ".mov": "video/quicktime", ".mp3": "audio/mpeg",
+  ".m4a": "audio/mp4", ".ogg": "audio/ogg",
+};
 
-  if (!(await exists(dest))) {
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    await mkdir(dir, { recursive: true });
-    await writeFile(dest, Buffer.from(await res.arrayBuffer()));
+// uploads one local file to the bucket with wrangler, retrying a couple of times
+async function uploadToR2(key: string, file: string, contentType: string) {
+  const args = [
+    "wrangler", "r2", "object", "put", `${R2_BUCKET}/${key}`,
+    "--file", file,
+    "--content-type", contentType,
+    "--cache-control", "public, max-age=31536000, immutable",   // filenames are hashes, so they never change
+    "--remote",                                                 // the real bucket, not wrangler's local test copy
+  ];
+  for (let attempt = 1; ; attempt++) {
+    try {
+      await run("npx", args, { maxBuffer: 10 * 1024 * 1024 });
+      return;
+    } catch (err) {
+      if (attempt >= 3) throw new Error(`wrangler upload failed for ${key}: ${(err as Error).message.split("\n")[0]}`);
+      await sleep(2000 * attempt);
+    }
   }
-  return `${MEDIA_URL}/${postId}/${name}`;
+}
+
+// downloads a file from tumblr, uploads it to R2, and returns its new public url.
+// throws if either step fails, so mirror() keeps the original tumblr url.
+async function download(url: string, postId: string): Promise<string> {
+  const ext = path.extname(new URL(url).pathname).toLowerCase() || ".bin";
+  const name = createHash("sha1").update(url).digest("hex").slice(0, 16) + ext;
+  const key = `${postId}/${name}`;
+
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const contentType =
+    CONTENT_TYPES[ext] ?? res.headers.get("content-type")?.split(";")[0] ?? "application/octet-stream";
+
+  const dir = path.join(STAGING_DIR, postId);
+  const tmp = path.join(dir, name);
+  await mkdir(dir, { recursive: true });
+  await writeFile(tmp, Buffer.from(await res.arrayBuffer()));
+  try {
+    await uploadToR2(key, tmp, contentType);
+  } finally {
+    await rm(tmp, { force: true });     // the bucket has it now; don't keep a local copy
+  }
+  return `${MEDIA_BASE_URL}/${key}`;
 }
 
 // downloads a media object and rewrites its url; keeps the original url on failure.
