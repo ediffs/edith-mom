@@ -7,7 +7,7 @@ export function Ask({ asker, children }: { asker?: string; children: ReactNode }
       <p className="mb-2 text-sm font-bold text-[#ff99c9]">
         💌{" "}
         {asker ? (
-          <a href={`https://${asker}.tumblr.com`} target="_blank" rel="noopener noreferrer" className="hover:underline">
+          <a href={`https://${asker}.tumblr.com`} target="_blank" rel="noopener noreferrer" className="hover:text-cyan-400">
             {name}
           </a>
         ) : (

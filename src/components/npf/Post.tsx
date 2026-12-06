@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Post as PostData } from "@/lib/posts";
 import { Blocks } from "./Blocks";
 import ExcludeButton from "../ExcludeButton";
+import { tagSlug } from "@/lib/tag-slug";
 
 const dateFmt = new Intl.DateTimeFormat("en-CA", {
   dateStyle: "medium",
@@ -37,9 +38,12 @@ export function Post({ post }: { post: PostData }) {
 
       {post.tags.length > 0 && (
         <footer className="tags text-gray-400">
-          {post.tags.map((t) => (
-            <Link key={t} href={`/archives/${encodeURIComponent(t.toLowerCase())}`}> #{t}</Link>
-          ))}
+          {post.tags.map((t) => {
+            const slug = tagSlug(t);
+            return slug
+              ? <Link key={t} href={`/archives/${slug}`}> #{t}</Link>
+              : <span key={t}> #{t}</span>;      // tags like "." or emoji-only get no page
+          })}
         </footer>
           )}
         </article>

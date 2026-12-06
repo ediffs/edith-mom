@@ -3,6 +3,7 @@ import { readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { arcs, type Arc } from "./arcs";
 import { getExcluded } from "./exclude-server";
+import { tagSlug } from "./tag-slug";
 
 export type Block = { type: string; [key: string]: any };
 export type LayoutEntry = { type: string; [key: string]: any };
@@ -84,8 +85,8 @@ function load(): Index {
   const byId = new Map(all.map((p) => [p.id, p]));
   const byTag = new Map<string, PlacedPost[]>();
   for (const p of all) {
-    for (const tag of p.tags) {
-      const key = tag.toLowerCase();
+    const slugs = new Set(p.tags.map(tagSlug).filter(Boolean));
+    for (const key of slugs) {
       if (!byTag.has(key)) byTag.set(key, []);
       byTag.get(key)!.push(p);
     }
@@ -150,7 +151,7 @@ export function getTags() {
 }
 
 export function getPostsByTag(tag: string) {
-  return load().byTag.get(tag.toLowerCase()) ?? [];
+  return load().byTag.get(tagSlug(tag)) ?? [];
 }
 
 // validates arcs good
