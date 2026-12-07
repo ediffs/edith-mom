@@ -12,8 +12,8 @@ const items = [
 export default function Navbar() {
   const { count, setCount } = useFihCount();
   const windowSize = useWindowSize();
-  const regulator = 8120; // untested
-  const max = Math.floor((windowSize.width * windowSize.height) / regulator);
+  const reducer = Math.max(windowSize.width, windowSize.height) * 4; // untested
+  const max = Math.floor((windowSize.width * windowSize.height) / reducer);
   console.log(windowSize.width + " " + windowSize.height);
 
   return (
