@@ -15,7 +15,7 @@ const run = promisify(execFile);
 const BLOGS = [
   "the-muppet-joker", "mydarlingathena", "minuseyes",
   "lifedoesntdiscriminate", "sarasometimes", "errrrorsans404",
-  "chronicallychthonic", "brotherkit",
+  "chronicallychthonic", "brotherkit", "marsha-landlord"
 ];
 // blogs not currently included:
 // birdie's circle
