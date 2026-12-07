@@ -16,7 +16,7 @@ export function Post({ post }: { post: PostData }) {
     <div className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">
     <article className="pb-3 post" id={`post-${post.id}`}>
       <header>
-        <strong>{post.blog}</strong>
+        <strong className="text-[#f4ecd6] dark:text-[#f4ecd6]">{post.blog}</strong>
         <Link href={`https://www.tumblr.com/${post.blog}/${post.id}`} target="_blank">
           <time dateTime={new Date(post.timestamp * 1000).toISOString()} className="text-gray-400"> {dateFmt.format(post.timestamp * 1000)}</time>
         </Link>
@@ -24,14 +24,14 @@ export function Post({ post }: { post: PostData }) {
 
       {post.trail.map((t, i) => (
         <section key={i} className="trail-item">
-          <p className="trail-blog font-bold">🔄 {t.blog?.name ?? t.broken_blog_name ?? "deleted blog"}</p>
+          <p className="trail-blog font-bold text-[#f4ecd6] dark:text-[#f4ecd6]">🔄 {t.blog?.name ?? t.broken_blog_name ?? "deleted blog"}</p>
           <Blocks content={t.content} layout={t.layout} />
         </section>
       ))}
 
       {post.content.length > 0 && (
         <section className="own-content">
-          {post.trail.length > 0 && <p className="trail-blog font-bold">{post.blog}</p>}
+          {post.trail.length > 0 && <p className="trail-blog font-bold text-[#f4ecd6] dark:text-[#f4ecd6]">{post.blog}</p>}
           <Blocks content={post.content} layout={post.layout} />
         </section>
       )}
