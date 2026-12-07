@@ -61,3 +61,9 @@ jobs:
         run: gh workflow run deploy.yml
         env:
           GH_TOKEN: ${{ github.token }}
+
+      - name: Fail the run if a blog failed
+        if: steps.ingest.outcome == 'failure'
+        run: |
+          echo "Some blogs failed. See the 'Fetch new posts' step for which ones."
+          exit 1

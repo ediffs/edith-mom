@@ -16,9 +16,8 @@ const BLOGS = [
   "lifedoesntdiscriminate", "sarasometimes", "chronicallychthonic",
   "localbloodmage", "errrrorsans404", "marsha-landlord",
   "descimatedcroakernightmares", "statleragainstposers", "gordon-gordiacea",
-  "humannematomorpha", "scarlet-worms", "alexandria-thornton",
-  "brotherkit", "fungus-of-death", "n0ctur4v4mp1r4",
-  "paperthin-carapace"
+  "humannematomorpha", "scarlet-worms", "brotherkit",
+  "fungus-of-death", "n0ctur4v4mp1r4", "paperthin-carapace"
 ];
 // blogs not currently included:
 // birdie's circle
