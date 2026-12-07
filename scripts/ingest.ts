@@ -8,19 +8,18 @@ import path from "node:path";
 const run = promisify(execFile);
 
 // blogs include:
-// kermit and their main enemies
-// all of the emos
-// the monastery and alexandria's circle
+// kermit
+// enemies and exes
+// emos
+// SOME tangentially related blogs
 const BLOGS = [
   "the-muppet-joker", "mydarlingathena", "minuseyes",
-  "lifedoesntdiscriminate", "sarasometimes", "chronicallychthonic",
-  "localbloodmage", "errrrorsans404", "marsha-landlord",
-  "descimatedcroakernightmares", "statleragainstposers", "gordon-gordiacea",
-  "humannematomorpha", "scarlet-worms", "brotherkit",
-  "fungus-of-death", "n0ctur4v4mp1r4", "paperthin-carapace"
+  "lifedoesntdiscriminate", "sarasometimes", "errrrorsans404",
+  "chronicallychthonic", "brotherkit",
 ];
 // blogs not currently included:
 // birdie's circle
+// bugs
 // bethany rage and any associates
 // the landlords
 // and any other miscellanious blogs
