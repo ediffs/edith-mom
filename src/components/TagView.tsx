@@ -5,7 +5,6 @@ import { Post } from "@/components/npf/Post";
 
 export function TagView({ tag }: { tag: string }) {
   const posts = getPostsByTag(tag);
-  const arcTitles = new Map(getArcs().map((a) => [a.slug, a.title]));
 
   return (
   <main className="flex flex-col min-h-screen items-center justify-center font-sans bg-linear-to-r from-indigo-950 via-green-300 to-indigo-950">

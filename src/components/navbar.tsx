@@ -47,7 +47,7 @@ export default function Navbar() {
           <li key={item.id}>
             <Link
               href={item.href}
-              className="text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400 py-2 px-3 md:px-4 rounded-lg transition-transform hover:scale-105 bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
+              className="text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400 py-2 px-3 md:px-4 rounded-lg transition-transform bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
             >
               {item.label}
             </Link>
