@@ -57,7 +57,7 @@ jobs:
 
       - name: Deploy Site
         if: steps.commit.outputs.changed == 'true'
-        run: gh workflow run deploy.yml
+        run: gh workflow run nextjs.yml
         env:
           GH_TOKEN: ${{ github.token }}
 
