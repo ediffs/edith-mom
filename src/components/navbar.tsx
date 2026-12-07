@@ -19,8 +19,7 @@ export default function Navbar() {
 
   // hide
   const pathname = usePathname();
-  console.log(pathname);
-  const hideNavbar = pathname.startsWith("/archives/");
+  const hideNavbar = pathname.match("/archives/");
 
   if (hideNavbar) return <></>;
 
