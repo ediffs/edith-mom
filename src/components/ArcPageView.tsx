@@ -13,7 +13,7 @@ export function ArcPageView({ arc, n }: { arc: string; n: number }) {
   return (
     <main className="flex flex-col min-h-screen items-center justify-center font-sans bg-linear-to-r from-indigo-950 via-green-300 to-indigo-950">
       <div className="p-12">
-        <h1 className="text-2xl font-bold text-indigo-950 pt-12">{data.arc.title}</h1>
+        <h1 className="text-2xl font-bold text-indigo-950">{data.arc.title}</h1>
         <p className="mb-6 block text-sm text-indigo-950 font-bold">Page {data.page} of {data.pageCount}</p>
         <Link
           href={`/archives/`}
