@@ -138,7 +138,9 @@ async function uploadToR2(key: string, file: string, contentType: string) {
       await run("npx", args, { maxBuffer: 10 * 1024 * 1024 });
       return;
     } catch (err) {
-      if (attempt >= 3) throw new Error(`wrangler upload failed for ${key}: ${(err as Error).message.split("\n")[0]}`);
+      const e = err as any;
+      const detail = String(e.stderr || e.stdout || e.message).trim().split("\n").slice(-5).join(" | ");
+      if (attempt >= 3) throw new Error(`wrangler upload failed for ${key}: ${detail}`);
       await sleep(2000 * attempt);
     }
   }
