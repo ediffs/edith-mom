@@ -64,7 +64,7 @@ export default function Archives() {
               ) : null}
             </div>
           ))}
-          <h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
+          {/*<h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
             The Process
           </h1>
           <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
@@ -85,7 +85,7 @@ export default function Archives() {
           </p>
           <ul>
             <li>HELLP</li>
-          </ul>
+          </ul>*/}
         </div>
       </main>
     </div>
