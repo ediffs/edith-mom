@@ -7,37 +7,26 @@ import path from "node:path";
 
 const run = promisify(execFile);
 
-// blogs include:
-// kermit
-// enemies and exes
-// emos
-// SOME tangentially related blogs
+// blogs include any that i feel are conducive to the larger narrative (kermit, emos, bugs, exes, marsha)
 const BLOGS = [
   "the-muppet-joker", "mydarlingathena", "minuseyes",
   "lifedoesntdiscriminate", "sarasometimes", "errrrorsans404",
   "chronicallychthonic", "brotherkit", "marsha-landlord",
   "alternativestudio20", "consciousgordiacea"
 ];
-// blogs not currently included:
-// birdie's circle
-// bugs
-// bethany rage and any associates
-// the landlords
-// and any other miscellanious blogs
 
 const API_KEY = process.env.TUMBLR_API_KEY;
 if (!API_KEY) throw new Error("unset api key");
 
 const POSTS_FILE = path.join("data", "posts.json");
 
-// media goes to a Cloudflare R2 bucket, uploaded with wrangler.
-// wrangler needs to be logged in (npx wrangler login), or in CI: CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID
+// media goes to a cloudflre r2 bucket, uploaded with wrangler.
+// wrangler needs to be logged in (npx wrangler login) // or export CLOUDFLARE_API_TOKEN & CLOUDFLARE_ACCOUNT_ID
 const R2_BUCKET = process.env.R2_BUCKET ?? "archive-media";
 const MEDIA_BASE_URL = (process.env.MEDIA_BASE_URL ?? "").replace(/\/+$/, "");   // e.g. https://media.yourdomain.com
 if (!MEDIA_BASE_URL) throw new Error("unset MEDIA_BASE_URL");
-// temporary download folder. NOT inside public/, or it would end up in the built site.
 const STAGING_DIR = ".media-staging";
-const PAGE_SIZE = 20; // API maximum
+const PAGE_SIZE = 20; // API max
 const DELAY_MS = 300;
 
 // ids excluded manually
@@ -164,7 +153,7 @@ async function download(url: string, postId: string): Promise<string> {
   try {
     await uploadToR2(key, tmp, contentType);
   } finally {
-    await rm(tmp, { force: true });     // the bucket has it now; don't keep a local copy
+    await rm(tmp, { force: true }); // the bucket has it now; don't keep a local copy
   }
   return `${MEDIA_BASE_URL}/${key}`;
 }
@@ -205,12 +194,11 @@ async function mirrorPost(post: StoredPost) {
 
 function pollHasEnded(poll: Block): boolean {
   const started = poll.timestamp ?? (poll.created_at ? Date.parse(poll.created_at) / 1000 : 0);
-  const length = poll.settings?.expire_after ?? 7 * 24 * 60 * 60;   // Tumblr default: 7 days
+  const length = poll.settings?.expire_after ?? 7 * 24 * 60 * 60; // 7 days
   return started > 0 && started + length < Date.now() / 1000;
 }
 
 async function addPollResults(post: StoredPost) {
-  // Polls can be in the post itself or in a reblogged post in its trail;
   // results are looked up under whichever post originally had the poll.
   const sources = [
     { blog: post.blog, id: post.id, blocks: post.content },
@@ -228,13 +216,13 @@ async function addPollResults(post: StoredPost) {
         if (res.ok) {
           const json = await res.json();
           if (json.response?.results) poll.results = json.response.results;
-          poll.results_checked = true;          // only mark done on success
+          poll.results_checked = true; // only mark done on success
         } else {
           console.warn(`  poll results for ${blog}/${id}: HTTP ${res.status}`);
           if (res.status === 404) poll.results_checked = true;   // post or poll is gone
         }
       } catch (err) {
-        console.warn(`  poll results for ${blog}/${id}: ${(err as Error).message}`);
+        console.warn(`poll results for ${blog}/${id}: ${(err as Error).message}`);
       }
       await sleep(DELAY_MS);
     }

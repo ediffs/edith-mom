@@ -155,18 +155,18 @@ export function getPostsByTag(tag: string) {
 }
 
 // validates arcs good
-export function validateArcs() {
+export function testArcs() {
   const problems: string[] = [];
   for (let i = 1; i < arcs.length; i++) {
     const prev = arcs[i - 1];
-    if (!prev.end) problems.push(`arc "${prev.slug}" has no end but isn't the last arc`);
+    if (!prev.end) problems.push(`arc "${prev.slug}" has no end but isn't the last arc`); // end is last arc
     else if (Date.parse(prev.end) > Date.parse(arcs[i].start))
-      problems.push(`arcs "${prev.slug}" and "${arcs[i].slug}" overlap`);
+      problems.push(`arcs "${prev.slug}" and "${arcs[i].slug}" overlap`);  // overlap
   }
   const placed = load().all.length;
   const total = JSON.parse(
     readFileSync(path.join(process.cwd(), "data", "posts.json"), "utf8"),
   ).length;
-  if (placed !== total) problems.push(`${total - placed} post(s) fall outside every arc`);
+  if (placed !== total) problems.push(`${total - placed} post(s) fall outside every arc`); // posts outside of arcs
   return problems;
 }

@@ -6,6 +6,10 @@ export default function Archives() {
     <div className="flex min-h-screen items-center justify-center font-sans bg-linear-to-r from-slate-950 via-purple-400 to-slate-950">
       <main className="w-full max-w-3xl py-32 px-6 sm:px-12 bg-[#232143]">
         <div className="flex flex-col items-center gap-6 sm:items-start">
+          <Link
+            href={`/`}
+            className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400 py-2 px-3 md:px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
+          >Escape The Muppet Hole</Link>
           <h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
             Croakerverse Archives
           </h1>
@@ -60,6 +64,12 @@ export default function Archives() {
               ) : null}
             </div>
           ))}
+          <h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
+            The Process
+          </h1>
+          <h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
+            Dive Deeper
+          </h1>
         </div>
       </main>
     </div>
