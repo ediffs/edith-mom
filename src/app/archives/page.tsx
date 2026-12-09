@@ -4,7 +4,7 @@ import { arcs } from "@/lib/arcs";
 export default function Archives() {
   return (
     <div className="flex min-h-screen items-center justify-center font-sans bg-linear-to-r from-slate-950 via-purple-400 to-slate-950">
-      <main className="w-full max-w-3xl py-32 px-6 sm:px-12 bg-[#232143]">
+      <main className="w-full max-w-3xl py-10 px-6 sm:px-12 bg-[#232143]">
         <div className="flex flex-col items-center gap-6 sm:items-start">
           <Link
             href={`/`}
@@ -67,9 +67,25 @@ export default function Archives() {
           <h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
             The Process
           </h1>
+          <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            As someone who was introduced to The Croakerverse during the Jessica arc, one of the trickiest parts of this whole process was figuring out which blogs to include.
+            One of the great joys of this medium is the little stories that spring off of the main blog. People create OCs and naturally integrate them into the story, and I wanted to include that, to an extent.
+          </p>
+          <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            There is no objective &quot;best&quot; way to tell this story, and to think so is hubris.
+          </p>
+          <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            So, it was a little trickier than I anticipated, but is it not the ethos of The Croaker to stick to the bit?
+          </p>
           <h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
             Dive Deeper
           </h1>
+          <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            Here are some resources if you are interested in diving deeper into The Croakerverse:
+          </p>
+          <ul>
+            <li>HELLP</li>
+          </ul>
         </div>
       </main>
     </div>

@@ -19,7 +19,7 @@ export default function Navbar() {
 
   // hide
   const pathname = usePathname();
-  const hideNavbar = pathname.match("/archives/");
+  const hideNavbar = pathname.match("/archives");
 
   if (hideNavbar) return <></>;
 

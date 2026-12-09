@@ -40,9 +40,9 @@ function keep(raw: any): boolean {
 }
 
 // - typedefs -
-type Block = { type: string;[key: string]: any };
+export type Block = { type: string;[key: string]: any };
 
-type StoredPost = {
+export type StoredPost = {
   id: string;
   blog: string;
   timestamp: number;
@@ -54,13 +54,13 @@ type StoredPost = {
 };
 
 // - helpers -
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+export const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function exists(p: string) {
   try { await access(p); return true; } catch { return false; }
 }
 
-async function loadPosts(): Promise<StoredPost[]> {
+export async function loadPosts(): Promise<StoredPost[]> {
   if (!(await exists(POSTS_FILE))) return [];
   return JSON.parse(await readFile(POSTS_FILE, "utf8"));
 }
@@ -190,43 +190,6 @@ async function mirrorBlocks(blocks: Block[], postId: string) {
 async function mirrorPost(post: StoredPost) {
   await mirrorBlocks(post.content, post.id);
   for (const item of post.trail) await mirrorBlocks(item.content ?? [], post.id);
-}
-
-function pollHasEnded(poll: Block): boolean {
-  const started = poll.timestamp ?? (poll.created_at ? Date.parse(poll.created_at) / 1000 : 0);
-  const length = poll.settings?.expire_after ?? 7 * 24 * 60 * 60; // 7 days
-  return started > 0 && started + length < Date.now() / 1000;
-}
-
-async function addPollResults(post: StoredPost) {
-  // results are looked up under whichever post originally had the poll.
-  const sources = [
-    { blog: post.blog, id: post.id, blocks: post.content },
-    ...post.trail.map((t: any) => ({ blog: t.blog?.name, id: t.post?.id, blocks: t.content ?? [] })),
-  ];
-
-  for (const { blog, id, blocks } of sources) {
-    if (!blog || !id) continue;
-    for (const poll of blocks) {
-      if (poll.type !== "poll" || poll.results_checked || !pollHasEnded(poll)) continue;
-
-      const url = `https://api.tumblr.com/v2/polls/${blog}/${id}/${poll.client_id}/results?api_key=${API_KEY}`;
-      try {
-        const res = await fetch(url);
-        if (res.ok) {
-          const json = await res.json();
-          if (json.response?.results) poll.results = json.response.results;
-          poll.results_checked = true; // only mark done on success
-        } else {
-          console.warn(`  poll results for ${blog}/${id}: HTTP ${res.status}`);
-          if (res.status === 404) poll.results_checked = true;   // post or poll is gone
-        }
-      } catch (err) {
-        console.warn(`poll results for ${blog}/${id}: ${(err as Error).message}`);
-      }
-      await sleep(DELAY_MS);
-    }
-  }
 }
 
 // - ingest -
