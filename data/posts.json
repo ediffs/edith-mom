@@ -15031,7 +15031,12 @@
           "source": "tumblr"
         },
         "created_at": "2024-02-20 04:03:13 GMT",
-        "timestamp": 1708401793
+        "timestamp": 1708401793,
+        "results": {
+          "1a59bdc5-f589-4e92-8b55-9fb88f237f8c": 3,
+          "df547b34-6991-414e-b423-2e2f1b466be0": 3
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -17085,7 +17090,12 @@
           "source": "tumblr"
         },
         "created_at": "2024-02-27 21:31:01 GMT",
-        "timestamp": 1709069461
+        "timestamp": 1709069461,
+        "results": {
+          "7ba95eb8-d559-43fe-92f0-3aa88f5ddd6a": 11,
+          "5b47a0cd-4cb6-4fb5-b23b-33d5ebcf369a": 9
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -25615,7 +25625,12 @@
           "source": "tumblr"
         },
         "created_at": "2024-03-09 02:39:27 GMT",
-        "timestamp": 1709951967
+        "timestamp": 1709951967,
+        "results": {
+          "9bec8c33-2cd1-4d24-a02f-206cb29bdcf7": 0,
+          "c83ca38b-c849-4393-9b63-603dd849c5a0": 4
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -62651,7 +62666,12 @@
           "source": "tumblr"
         },
         "created_at": "2024-05-17 16:07:07 GMT",
-        "timestamp": 1715962027
+        "timestamp": 1715962027,
+        "results": {
+          "703d0bca-36e3-4f26-b949-3a266991018d": 87,
+          "bd28ca3d-4f04-4795-ade6-e0ae8740206e": 39
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -77193,7 +77213,19 @@
           "source": "tumblr"
         },
         "created_at": "2024-06-05 18:30:49 GMT",
-        "timestamp": 1717612249
+        "timestamp": 1717612249,
+        "results": {
+          "5bb53315-3e02-4a08-9866-246c8e2570ad": 37,
+          "2c2fcd2f-3d92-45fa-8f1c-117b98a092c1": 94,
+          "07df4615-8fa6-45b2-a9b4-149808cf3fbe": 28,
+          "50d02099-05d3-4a00-a1a1-eb00933a43a5": 92,
+          "968043bb-20eb-4102-85ec-d0872dca1843": 49,
+          "0197417a-ac37-40de-8ba3-3787a44066bf": 171,
+          "9bffb545-8e7c-4b25-a4f6-22bfe624a272": 141,
+          "bf391d7d-a281-4a2f-9c33-77f5067d4eea": 161,
+          "12f1f134-f5bd-4351-9a55-9fa7b044c55f": 144
+        },
+        "results_checked": true
       }
     ],
     "layout": [
@@ -79260,7 +79292,19 @@
           "source": "tumblr"
         },
         "created_at": "2024-06-07 07:27:24 GMT",
-        "timestamp": 1717745244
+        "timestamp": 1717745244,
+        "results": {
+          "865d5ea0-a091-4437-a14f-ac705342c0b1": 29,
+          "0fab9a72-67fb-4326-a28c-8836586c6d2a": 38,
+          "de76e0e4-917a-4306-a21e-1bdadb85d6d0": 27,
+          "16fa94c3-a70a-4c54-9d08-e8e4fe07c8bc": 73,
+          "55f3a24a-3c2e-4ea9-af19-37b04fb473be": 29,
+          "6c21a094-02f1-4f12-ba1c-930dad079b70": 141,
+          "c2161472-8401-4cc6-9237-24267ae65dbb": 125,
+          "0b89948e-1574-4b13-868f-58a7cc830193": 120,
+          "24c99052-4219-44f4-b680-1d189cf3724d": 89
+        },
+        "results_checked": true
       }
     ],
     "layout": [
@@ -83265,7 +83309,19 @@
           "source": "tumblr"
         },
         "created_at": "2024-06-09 01:51:31 GMT",
-        "timestamp": 1717897891
+        "timestamp": 1717897891,
+        "results": {
+          "51f7bac2-9082-4628-92eb-c6c325cd356a": 27,
+          "b7db1fc2-26c4-499a-a2ae-c6362083f930": 44,
+          "58547d7b-0bf3-4822-8af5-09fb200e19f1": 26,
+          "9639b22d-9d82-4122-a67b-503629e5cc75": 58,
+          "1d0c9a0b-f3aa-45f3-a9c7-74fe29effe5b": 27,
+          "413b9d26-0922-428f-a889-1e76229ab7d4": 114,
+          "92e73765-6832-49e7-889f-de4958639eb2": 111,
+          "7024ae98-d373-4310-b53a-42f031a5a7ef": 101,
+          "5ec2f32e-c999-475a-8fb1-1ed1db8aadba": 66
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -100572,7 +100628,14 @@
           "source": "tumblr"
         },
         "created_at": "2024-07-09 19:48:49 GMT",
-        "timestamp": 1720554529
+        "timestamp": 1720554529,
+        "results": {
+          "4630751c-a70b-48c4-9469-8e7b6758ebe1": 250,
+          "241acb10-1e7b-479c-abb5-efff10826ad0": 179,
+          "ab9d5ddd-82a7-4d37-8424-20efec688529": 195,
+          "49b8d96c-846b-44b3-8d32-de0a9b3830e9": 119
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -102891,7 +102954,14 @@
           "source": "tumblr"
         },
         "created_at": "2024-07-11 13:54:30 GMT",
-        "timestamp": 1720706070
+        "timestamp": 1720706070,
+        "results": {
+          "22e6251b-eb69-4e52-b930-fe69762469b5": 103,
+          "5aa67d63-afc4-4fa0-8c83-a9b9bbca2efc": 103,
+          "b6124e55-7937-4c38-bc37-efd3a42771e0": 245,
+          "ca3d5d72-d0bb-44ba-887c-ca3d4ca291b1": 794
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -127998,7 +128068,16 @@
           "source": "tumblr"
         },
         "created_at": "2024-07-22 22:00:34 GMT",
-        "timestamp": 1721685634
+        "timestamp": 1721685634,
+        "results": {
+          "652531b0-5101-4f20-a659-d068b0f9ff6c": 174,
+          "e46d974f-64f6-447c-bea6-922799ef39fd": 160,
+          "22ef3afb-b173-4199-88d2-ad7afe56dbb4": 394,
+          "1b730b6c-5e8e-451b-a118-d3858821d58f": 94,
+          "18809711-2786-4e44-84ce-bdbce5d735b3": 607,
+          "eade8ba7-5436-4ef4-ae4c-b67dc62f6be3": 136
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -171520,7 +171599,13 @@
           "source": "tumblr"
         },
         "created_at": "2024-08-17 09:31:08 GMT",
-        "timestamp": 1723887068
+        "timestamp": 1723887068,
+        "results": {
+          "85f91745-7988-43b1-82fe-c4aa19ee9cca": 80,
+          "8db447f4-abe9-4702-83e5-5aef830d035c": 57,
+          "2b2915a6-a66f-40af-93ad-6afeb75d140f": 29
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -230543,7 +230628,15 @@
           "source": "tumblr"
         },
         "created_at": "2024-10-21 04:47:48 GMT",
-        "timestamp": 1729486068
+        "timestamp": 1729486068,
+        "results": {
+          "f1618153-5a97-41fa-b3af-e89a18b42428": 268,
+          "e3aa39d1-61a3-4d03-973c-be1accbb291a": 866,
+          "8d160a42-3b62-4f70-b7bc-44aeef3422eb": 163,
+          "7d64b57c-ac12-4f90-aa7a-e18d9cdb1a77": 216,
+          "256606e5-5585-442e-bea3-5be289631cd9": 744
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -237017,7 +237110,17 @@
           "source": "tumblr"
         },
         "created_at": "2024-10-24 23:40:51 GMT",
-        "timestamp": 1729813251
+        "timestamp": 1729813251,
+        "results": {
+          "9ed21076-261b-4fe2-9f09-aebaabb4e4ec": 213,
+          "02426ca8-acd5-4e11-8592-a0c917ddc842": 140,
+          "23032474-f731-4491-a43d-2043ecf4c65a": 146,
+          "04e0e7f0-2621-4eaf-b5e0-87b925153568": 122,
+          "0f624e5d-000b-4322-89ce-28254e7333c4": 988,
+          "c8f75686-a0f7-4f7f-a27b-8f5d98b48943": 157,
+          "20c9b7ef-b35d-453a-8c69-46a124042640": 370
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -241041,7 +241144,12 @@
           "source": "tumblr"
         },
         "created_at": "2024-10-27 06:20:24 GMT",
-        "timestamp": 1730010024
+        "timestamp": 1730010024,
+        "results": {
+          "126a9071-1d56-46a3-871a-1d10a65decf9": 443,
+          "ea22f888-6f42-4391-8799-294ba92e7e98": 1629
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -251958,7 +252066,12 @@
           "source": "tumblr"
         },
         "created_at": "2024-11-18 00:25:41 GMT",
-        "timestamp": 1731889541
+        "timestamp": 1731889541,
+        "results": {
+          "a5b15fba-8858-42f0-92af-39a229b5e03d": 644,
+          "e53d3739-116d-4502-a43f-5778855fcd6f": 466
+        },
+        "results_checked": true
       }
     ],
     "layout": [
@@ -279449,7 +279562,14 @@
           "source": "tumblr"
         },
         "created_at": "2025-01-20 09:36:59 GMT",
-        "timestamp": 1737365819
+        "timestamp": 1737365819,
+        "results": {
+          "d88fedbc-6d53-4f97-af22-05c375d73bbe": 170,
+          "aaaafc47-9ee8-4138-a802-8e21e843f239": 9,
+          "1122a2c7-ab29-475f-b929-1425fb62d163": 31,
+          "e5f1667e-3b91-4c02-946d-bced8d9f53ec": 16
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -285749,7 +285869,13 @@
           "source": "tumblr"
         },
         "created_at": "2025-02-01 16:36:07 GMT",
-        "timestamp": 1738427767
+        "timestamp": 1738427767,
+        "results": {
+          "a8efbc06-ac4c-4ce5-ae8d-86687667fe31": 15,
+          "d68f5920-49ba-4535-baf4-c806e3cf5188": 6,
+          "625a991b-a5d4-426e-8f87-a90cd897ba77": 34
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -334626,7 +334752,13 @@
           "source": "tumblr"
         },
         "created_at": "2025-04-10 21:46:05 GMT",
-        "timestamp": 1744321565
+        "timestamp": 1744321565,
+        "results": {
+          "14480b9e-2189-423e-a067-8383c72cf0ff": 24,
+          "0c42f15e-54e0-4641-986f-74dc156fad25": 91,
+          "ac06cbe7-22dc-4d33-9754-be0cf3f6ffb4": 13
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -334817,7 +334949,12 @@
           "source": "tumblr"
         },
         "created_at": "2025-04-10 22:16:53 GMT",
-        "timestamp": 1744323413
+        "timestamp": 1744323413,
+        "results": {
+          "44e29e77-1a2b-4970-acad-0e63ec04d33f": 18,
+          "42f2352f-c10f-4cc8-83ad-58405d296599": 147
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -335382,7 +335519,12 @@
           "source": "tumblr"
         },
         "created_at": "2025-04-10 22:47:22 GMT",
-        "timestamp": 1744325242
+        "timestamp": 1744325242,
+        "results": {
+          "8c4470df-16c0-4fc4-8042-37d50130b175": 8,
+          "66c454e6-a4d4-4c4a-b6db-ba7417c148e4": 107
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -336285,7 +336427,12 @@
           "source": "tumblr"
         },
         "created_at": "2025-04-10 23:38:34 GMT",
-        "timestamp": 1744328314
+        "timestamp": 1744328314,
+        "results": {
+          "c2859378-1f42-4345-940b-bc51799e5ffc": 12,
+          "efb95217-db88-4a29-a5fd-2791cb6e00a3": 87
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -408019,7 +408166,12 @@
           "source": "tumblr"
         },
         "created_at": "2025-05-04 16:07:12 GMT",
-        "timestamp": 1746374832
+        "timestamp": 1746374832,
+        "results": {
+          "21a2b3a4-21e2-4dd2-88e7-ca827578400d": 20,
+          "9b135edd-f0ba-4dae-823f-f06db6083c04": 20
+        },
+        "results_checked": true
       }
     ],
     "layout": [
@@ -414898,7 +415050,13 @@
           "source": "tumblr"
         },
         "created_at": "2025-05-09 00:55:22 GMT",
-        "timestamp": 1746752122
+        "timestamp": 1746752122,
+        "results": {
+          "577e41ee-8bd5-46d3-8b95-e58410a0ff54": 9,
+          "f0a389d1-6e3a-41f9-899d-a0010c9dd5b0": 105,
+          "e36fb4a9-84d1-48d9-8bc8-e88fdaa4d822": 26
+        },
+        "results_checked": true
       },
       {
         "type": "text",
@@ -458312,7 +458470,13 @@
           "source": "tumblr"
         },
         "created_at": "2025-06-09 06:44:56 GMT",
-        "timestamp": 1749451496
+        "timestamp": 1749451496,
+        "results": {
+          "c4a20939-f1f2-4eec-b7b8-5dd83d3aaacb": 47,
+          "27ff41f5-f257-4866-aff4-78d856906576": 48,
+          "b9c6bc57-f8fa-4e5f-a705-7e1df4b4011f": 10
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -525006,7 +525170,14 @@
           "source": "tumblr"
         },
         "created_at": "2025-06-29 07:10:44 GMT",
-        "timestamp": 1751181044
+        "timestamp": 1751181044,
+        "results": {
+          "34a19af5-8cb9-4ee7-9889-18b09ddfd16a": 36,
+          "6ff2be58-a4ab-4068-9dc1-10ef832b4b1a": 57,
+          "adcd6ce2-aaff-4d3e-82a9-bdc92ca8e76d": 28,
+          "2167ab54-01cd-43f2-8c94-8014a9516fd5": 5
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -536870,7 +537041,14 @@
           "source": "tumblr"
         },
         "created_at": "2025-07-05 08:11:50 GMT",
-        "timestamp": 1751703110
+        "timestamp": 1751703110,
+        "results": {
+          "618c4378-a773-469f-862e-321231408ca6": 25,
+          "7b1dc2ec-303a-4c46-af6a-7ec2c9642f00": 15,
+          "435b994f-1588-4a82-99d8-febbbd7a6f5f": 28,
+          "42e5497b-d6e5-49e2-a1d6-e4578da75b85": 222
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -546317,7 +546495,18 @@
           "source": "tumblr"
         },
         "created_at": "2025-07-07 05:18:47 GMT",
-        "timestamp": 1751865527
+        "timestamp": 1751865527,
+        "results": {
+          "0cd1b82b-cdb1-4d35-bd8c-424fe2b2453e": 81,
+          "53e6d5d6-293a-4a6b-94d6-aa4bf44dfd3a": 57,
+          "1c9672ed-664f-4b79-9ddb-ac89676d0fd9": 11,
+          "f1fa706b-87a9-4cd1-9138-75eef8386b44": 17,
+          "c5b248a8-4d4d-438e-9772-86590a897bf7": 15,
+          "3735a059-f074-4bd6-8daa-386d40378b16": 18,
+          "7ec61ead-4eca-45c7-9508-54a4c81b3b81": 17,
+          "74a7f0c4-237e-4181-935f-da0dae71b11d": 25
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -560145,7 +560334,12 @@
           "source": "tumblr"
         },
         "created_at": "2025-07-10 22:48:13 GMT",
-        "timestamp": 1752187693
+        "timestamp": 1752187693,
+        "results": {
+          "3b428bd2-eb43-47ba-bdf6-6d61c39807bf": 53,
+          "83bca8a7-63de-42fa-9ee5-a0bdb378cf89": 11
+        },
+        "results_checked": true
       }
     ],
     "layout": [
@@ -580590,7 +580784,13 @@
           "source": "tumblr"
         },
         "created_at": "2025-07-16 21:31:12 GMT",
-        "timestamp": 1752701472
+        "timestamp": 1752701472,
+        "results": {
+          "ceef7db1-178b-473c-bf8a-198e49a6f097": 32,
+          "4a956847-6ee6-4162-b33e-fc65dc4dd06b": 112,
+          "97a5abb2-9e24-49d2-b872-cf456a386b9e": 43
+        },
+        "results_checked": true
       },
       {
         "type": "text",
@@ -634285,7 +634485,12 @@
           "source": "tumblr"
         },
         "created_at": "2025-08-07 18:04:28 GMT",
-        "timestamp": 1754589868
+        "timestamp": 1754589868,
+        "results": {
+          "6891dba0-88c0-4f38-b689-46c03d5e9656": 34,
+          "0405230b-6f78-471d-a6f0-07ef4d410a97": 6
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -737324,7 +737529,13 @@
           "source": "tumblr"
         },
         "created_at": "2025-12-02 23:31:16 GMT",
-        "timestamp": 1764718276
+        "timestamp": 1764718276,
+        "results": {
+          "11989725-71a3-4703-8a6d-b78f5eaa635a": 1422,
+          "5e1201b7-8416-4507-a422-04468b5b2a69": 1921,
+          "8c0e4445-8839-4d3a-a559-685a2d1c2009": 1236
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -745652,7 +745863,12 @@
           "source": "tumblr"
         },
         "created_at": "2026-01-03 04:55:48 GMT",
-        "timestamp": 1767416148
+        "timestamp": 1767416148,
+        "results": {
+          "ba95e41a-6faf-4c1f-ac8f-1d995a3fe8fa": 1705,
+          "ec1ea681-8510-455a-818c-24d3c2a97339": 875
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -754997,7 +755213,16 @@
           "source": "tumblr"
         },
         "created_at": "2026-02-04 06:27:42 GMT",
-        "timestamp": 1770186462
+        "timestamp": 1770186462,
+        "results": {
+          "279d72d4-42db-4bed-8ea2-ec605dce660a": 362,
+          "6879a4ff-45a8-4e93-9640-b307876c2791": 207,
+          "b2751fcd-496e-485e-8de2-8beeb3b625dc": 840,
+          "a1c25e5b-e351-4b46-a2be-680ef1481c9d": 205,
+          "43d74abf-37cb-462c-8a03-1fb9e3b738f6": 842,
+          "64da4418-5a66-4c0e-889d-2a09b21aa1c9": 173
+        },
+        "results_checked": true
       }
     ],
     "layout": [
@@ -785542,6 +785767,327 @@
     ]
   },
   {
+    "id": "820410711053320192",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782404624,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820410711053320192",
+    "tags": [
+      "WORM KING POST",
+      "PINNED"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "RETURN OF THE KING/QUEEN/WORM",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 29,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "HELLO TUMBLR! IT IS I, GORDON GORDIACEA HAMILTON, WORM KING OF EARTH! IT'S GOOD TO BE BACK ON TUMBLR! I TOOK A BREAK AFTER A MIX-UP GOT EVERYTHING DELETED, BUT I'M BACK AND READY TO PLAY WORMS ARMAGEDDON (1999)",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 210,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "OBVIOUSLY I DON'T REMEMBER JACK SHIT ABOUT MY ORIGINAL POST SO HERE'S MY JAM:",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 77,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "I AM GORDON GORDIACEA, A WORLDWIDE SAPIENT HIVE MIND OF BILLIONS OF HORSEHAIR WORMS. I AM RESPONSIBLE FOR SEVERAL ECOSYSTEM-ALTERING PLAGUES AGAINST VARIOUS OCEAN CRUSTACEANS, WHICH I VIEW WITH DERISION BORDERING ON EXTREME PREJUDICE. ",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 235,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "I AM WIFE TO AN AMAZING YOUNG MAN, THE REINCARNATION OF ALEXANDER HAMILTON HIMSELF, MILTON... YOU CAN FIND HIM AT @lifedoesntdiscriminate OR IN TRINITY CHURCHYARD IN MANHATTAN, NYC.",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 181,
+            "hex": "#7c5cff"
+          },
+          {
+            "type": "mention",
+            "start": 114,
+            "end": 137,
+            "blog": {
+              "name": "lifedoesntdiscriminate",
+              "url": "https://www.tumblr.com/blog/view/lifedoesntdiscriminate/",
+              "uuid": "t:qBsYosKslzn-PILM76RS-Q"
+            }
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "I AM DAUGHTER TO QUINN (INQUISITOR CROAKER), MAY SHE REST IN PEACE. I DON'T KNOW WHERE THE RACCOONS THAT ATE YOUR BODY ARE BUT I WILL FIND THEM AND WREAK VENGEANCE UPON THEM FOR YOU.",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 182,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "I AM ALL-POWERFUL! DON'T FUCK WITH ME, KID!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 43,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "820411386879426560",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782405268,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820411386879426560",
+    "tags": [
+      "WORM KING",
+      "FANART"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "FANART",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 6,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "media": [
+          {
+            "media_key": "55a378789894d26fd8b0a09aa3bc18b4:52ab0998ade47f4d-4c",
+            "type": "image/png",
+            "width": 750,
+            "height": 850,
+            "url": "https://media.edith.mom/820411386879426560/291f81c9ad979ab3.png",
+            "has_original_dimensions": true,
+            "original_url": "https://64.media.tumblr.com/55a378789894d26fd8b0a09aa3bc18b4/52ab0998ade47f4d-4c/s1280x1920/b120f0cbc3315e61cbc1e47c5a3529d065fe46fb.png"
+          }
+        ],
+        "colors": {
+          "c0": "03061e",
+          "c1": "040c33",
+          "c2": "1a0955",
+          "c3": "290969",
+          "c4": "ffffff"
+        }
+      },
+      {
+        "type": "text",
+        "text": "DRAWN BY @joan-ology",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 20,
+            "hex": "#7c5cff"
+          },
+          {
+            "type": "mention",
+            "start": 9,
+            "end": 20,
+            "blog": {
+              "name": "joan-ology",
+              "url": "https://www.tumblr.com/blog/view/joan-ology/",
+              "uuid": "t:phlrDjpW7o1LXbohS4YgnA"
+            }
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "media": [
+          {
+            "media_key": "9a240e3026407fbfd2138c06095fa47c:52ab0998ade47f4d-b2",
+            "type": "image/png",
+            "width": 2048,
+            "height": 1423,
+            "url": "https://media.edith.mom/820411386879426560/c614f873b03b6163.png",
+            "original_url": "https://64.media.tumblr.com/9a240e3026407fbfd2138c06095fa47c/52ab0998ade47f4d-b2/s2048x3072/ba6861522720c64baa5f719a3941ecbaaf154f92.png"
+          }
+        ],
+        "colors": {
+          "c0": "1c1108",
+          "c1": "0c0602",
+          "c2": "8b7456",
+          "c3": "430803",
+          "c4": "20211d"
+        }
+      },
+      {
+        "type": "text",
+        "text": "DRAWN BY SILLYLILFROG",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 21,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "media": [
+          {
+            "media_key": "28e2a6f15b44752f3054b87fdbabe22d:52ab0998ade47f4d-9b",
+            "type": "image/png",
+            "width": 1600,
+            "height": 2111,
+            "url": "https://media.edith.mom/820411386879426560/586402a874274bc4.png",
+            "has_original_dimensions": true,
+            "original_url": "https://64.media.tumblr.com/28e2a6f15b44752f3054b87fdbabe22d/52ab0998ade47f4d-9b/s2048x3072/ec0e964892a64cbd8077ca60f6258d7d775a7186.png"
+          }
+        ],
+        "colors": {
+          "c0": "100238",
+          "c1": "172249",
+          "c2": "060123",
+          "c3": "335984",
+          "c4": "3e1687"
+        }
+      },
+      {
+        "type": "text",
+        "text": "DRAWN BY @theratsgotinsideagain",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 31,
+            "hex": "#7c5cff"
+          },
+          {
+            "type": "mention",
+            "start": 9,
+            "end": 31,
+            "blog": {
+              "name": "kala-suki",
+              "url": "https://www.tumblr.com/blog/view/kala-suki/",
+              "uuid": "t:cjeHcuZ4IIk7mnhpmTM2PA"
+            }
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "820413389286326272",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782407178,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820413389286326272",
+    "tags": [],
+    "content": [],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Question to the hoes out here this weekend keeping the party alive and sexy as fuck: Are you doing ok? You can always feel good with me"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "697600700863152128"
+        },
+        "blog": {
+          "name": "pjackk",
+          "title": "Who likes me",
+          "description": "Lets smoke dm me no minors alowed on my page☢️🔞",
+          "url": "https://www.tumblr.com/404",
+          "uuid": "t:HuwUbWALH_henoZVntYRkw",
+          "updated": 1728708864,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/fc449513b37e85a226763db7f035f7fa/29ce1f7566f2dc67-bc/s512x512u_c1/32803fa88d4363acb4f793757ecd40b803a794e2.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/fc449513b37e85a226763db7f035f7fa/29ce1f7566f2dc67-bc/s200x200u_c1/6fee73edba7973e5f53d68e203ab57675b3e0625.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/fc449513b37e85a226763db7f035f7fa/29ce1f7566f2dc67-bc/s128x128u_c1/29a26ed2baa44b769dde51597f406e8b5be51ee1.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/fc449513b37e85a226763db7f035f7fa/29ce1f7566f2dc67-bc/s96x96u_c1/f899dd95005f8ec8c4cf0a60cbdd9045d78df398.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/fc449513b37e85a226763db7f035f7fa/29ce1f7566f2dc67-bc/s64x64u_c1/e4991a71b6cc6510eda8cc83f19cf24ac077deab.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": false,
+          "active": false,
+          "show_follow_action": false
+        }
+      }
+    ]
+  },
+  {
     "id": "820507813918965760",
     "blog": "the-muppet-joker",
     "timestamp": 1782497228,
@@ -785926,7 +786472,12 @@
           "source": "tumblr"
         },
         "created_at": "2026-06-28 20:05:42 GMT",
-        "timestamp": 1782677142
+        "timestamp": 1782677142,
+        "results": {
+          "d7ebd477-e0a5-41b1-bc57-2405506e6d14": 2613,
+          "5bdda0db-956c-47db-a931-154324d281f0": 1771
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -786020,6 +786571,851 @@
           "can_show_badges": true,
           "active": true,
           "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "820858928345858048",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782832077,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820858928345858048",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "FAILURE!",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 8,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "I TRIED DOING THE WHOLE KOOL-AID MAN THING WHERE YOU BURST THROUGH THE WALL AND YELL \"OH YEAH\" BUT THE ENTOMOLOGY CLASS AT CORNELL JUST KIND OF STARTED SHRIEKING AND RUNNING OFF! I GUESS THEY'RE GONNA GET AN F!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 210,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "820859454460444672",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782832579,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820859454460444672",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "WHERE IS EVERYBODY?",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 19,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "820859531682856960",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782832652,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820859531682856960",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "MAKING AN OMELET ISN'T HARD! HOW'D YOU FUCK IT UP",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 49,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Lore fact: If you, “suck ass,” at cooking, you can turn a bad omelet into scrambled eggs.",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 89,
+                "hex": "#ff492f"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "media": [
+              {
+                "media_key": "0ecb9a445081ddffbf9f61480af39e08:9adbf015d4cb6f72-6f",
+                "type": "image/jpeg",
+                "width": 1536,
+                "height": 2048,
+                "url": "https://media.edith.mom/820859531682856960/1902772a87e6a367.jpg",
+                "has_original_dimensions": true,
+                "original_url": "https://64.media.tumblr.com/0ecb9a445081ddffbf9f61480af39e08/9adbf015d4cb6f72-6f/s2048x3072/d6bc55e5f15ab232c5d4f174c385d3f5bab07109.jpg"
+              }
+            ],
+            "colors": {
+              "c0": "331505",
+              "c1": "6f300d",
+              "c2": "c7a66b",
+              "c3": "323542",
+              "c4": "5082d9"
+            },
+            "exif": {
+              "Time": 1782658225,
+              "FocalLength": 4,
+              "FocalLength35mmEquiv": 4,
+              "Aperture": 1.64,
+              "ExposureTime": 0.03333333333333333,
+              "ISO": 500,
+              "CameraMake": "Apple",
+              "CameraModel": "iPhone 16e",
+              "Lens": "4mm"
+            }
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820685912312856576"
+        },
+        "blog": {
+          "name": "croakerverse-lore",
+          "title": "The Catalogues",
+          "description": "<p>Dedicated to the Croaker’s Madness</p><p>- they/them collectively - </p>",
+          "url": "https://www.tumblr.com/blog/view/croakerverse-lore",
+          "uuid": "t:d9-PBK6H1p6AiJsD0tc2qg",
+          "updated": 1794772636,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s512x512u_c1/666b66971434f3d42f1e35e4427d02724af4b99b.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s200x200u_c1/7e0af526dd35dafda812a1d031aca45817c92fc1.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s128x128u_c1/d1cfc6e27191a876c30cab7571debfa39a6db2b3.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s96x96u_c1/23032e0761e4f245f6c52d72386826fe3944d11c.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s64x64u_c1/11ec70d99890b16073d022baf6117542bbef95a7.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": false,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "820860828818472960",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782833889,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820860828818472960",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "BUTTER. 2 EGGS. POUR EM TO COVER THE PAN, WAIT 30 SECONDS, PULL THE EDGES IN, SPREAD IT OUT, REPEAT UNTIL DONE AND ADD THE CHEESE AND FLIP! WHAT WENT WRONG?",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 156,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Lore fact: If you, “suck ass,” at cooking, you can turn a bad omelet into scrambled eggs.",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 89,
+                "hex": "#ff492f"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "media": [
+              {
+                "media_key": "0ecb9a445081ddffbf9f61480af39e08:9adbf015d4cb6f72-6f",
+                "type": "image/jpeg",
+                "width": 1536,
+                "height": 2048,
+                "url": "https://media.edith.mom/820860828818472960/1902772a87e6a367.jpg",
+                "has_original_dimensions": true,
+                "original_url": "https://64.media.tumblr.com/0ecb9a445081ddffbf9f61480af39e08/9adbf015d4cb6f72-6f/s2048x3072/d6bc55e5f15ab232c5d4f174c385d3f5bab07109.jpg"
+              }
+            ],
+            "colors": {
+              "c0": "331505",
+              "c1": "6f300d",
+              "c2": "c7a66b",
+              "c3": "323542",
+              "c4": "5082d9"
+            },
+            "exif": {
+              "Time": 1782658225,
+              "FocalLength": 4,
+              "FocalLength35mmEquiv": 4,
+              "Aperture": 1.64,
+              "ExposureTime": 0.03333333333333333,
+              "ISO": 500,
+              "CameraMake": "Apple",
+              "CameraModel": "iPhone 16e",
+              "Lens": "4mm"
+            }
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820685912312856576"
+        },
+        "blog": {
+          "name": "croakerverse-lore",
+          "title": "The Catalogues",
+          "description": "<p>Dedicated to the Croaker’s Madness</p><p>- they/them collectively - </p>",
+          "url": "https://www.tumblr.com/blog/view/croakerverse-lore",
+          "uuid": "t:d9-PBK6H1p6AiJsD0tc2qg",
+          "updated": 1794772636,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s512x512u_c1/666b66971434f3d42f1e35e4427d02724af4b99b.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s200x200u_c1/7e0af526dd35dafda812a1d031aca45817c92fc1.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s128x128u_c1/d1cfc6e27191a876c30cab7571debfa39a6db2b3.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s96x96u_c1/23032e0761e4f245f6c52d72386826fe3944d11c.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s64x64u_c1/11ec70d99890b16073d022baf6117542bbef95a7.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": false,
+          "active": true,
+          "show_follow_action": true
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "MAKING AN OMELET ISN'T HARD! HOW'D YOU FUCK IT UP",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 49,
+                "hex": "#7c5cff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820859531682856960"
+        },
+        "blog": {
+          "name": "gordon-gordiacea",
+          "title": "WORM KING, BABY!",
+          "description": "",
+          "url": "https://www.tumblr.com/blog/view/gordon-gordiacea",
+          "uuid": "t:S6VWiSo96nNbBU5nVDB9VA",
+          "updated": 1795576852,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s512x512u_c1/7674a006aca39d891f2f2117cf5e3af3393edd18.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s200x200u_c1/dad65ab439bc49306f2548c8a6294f3243414774.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s128x128u_c1/3a8ad845fb555e2b6e7a5656c06c24cf2914223c.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s96x96u_c1/0921742f5daa8a54643a5d31241ea38b5aa38680.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s64x64u_c1/bae7d80fcd22450b9ffd5ad6158676a463e7ab29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Lore fact: Mean to us :(",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 24,
+                "hex": "#00b8ff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820860292321984512"
+        },
+        "blog": {
+          "name": "croakerverse-lore",
+          "title": "The Catalogues",
+          "description": "<p>Dedicated to the Croaker’s Madness</p><p>- they/them collectively - </p>",
+          "url": "https://www.tumblr.com/blog/view/croakerverse-lore",
+          "uuid": "t:d9-PBK6H1p6AiJsD0tc2qg",
+          "updated": 1794772636,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s512x512u_c1/666b66971434f3d42f1e35e4427d02724af4b99b.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s200x200u_c1/7e0af526dd35dafda812a1d031aca45817c92fc1.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s128x128u_c1/d1cfc6e27191a876c30cab7571debfa39a6db2b3.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s96x96u_c1/23032e0761e4f245f6c52d72386826fe3944d11c.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s64x64u_c1/11ec70d99890b16073d022baf6117542bbef95a7.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": false,
+          "active": true,
+          "show_follow_action": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "820860963585736704",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782834018,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820860963585736704",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "FUN FACT:",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 9,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "SQUEE! I'M NICE NOW!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 20,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "820867493910528000",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1782840246,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/820867493910528000",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "WORM FACT: L",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 12,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Lore fact: If you, “suck ass,” at cooking, you can turn a bad omelet into scrambled eggs.",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 89,
+                "hex": "#ff492f"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "media": [
+              {
+                "media_key": "0ecb9a445081ddffbf9f61480af39e08:9adbf015d4cb6f72-6f",
+                "type": "image/jpeg",
+                "width": 1536,
+                "height": 2048,
+                "url": "https://media.edith.mom/820867493910528000/1902772a87e6a367.jpg",
+                "has_original_dimensions": true,
+                "original_url": "https://64.media.tumblr.com/0ecb9a445081ddffbf9f61480af39e08/9adbf015d4cb6f72-6f/s2048x3072/d6bc55e5f15ab232c5d4f174c385d3f5bab07109.jpg"
+              }
+            ],
+            "colors": {
+              "c0": "331505",
+              "c1": "6f300d",
+              "c2": "c7a66b",
+              "c3": "323542",
+              "c4": "5082d9"
+            },
+            "exif": {
+              "Time": 1782658225,
+              "FocalLength": 4,
+              "FocalLength35mmEquiv": 4,
+              "Aperture": 1.64,
+              "ExposureTime": 0.03333333333333333,
+              "ISO": 500,
+              "CameraMake": "Apple",
+              "CameraModel": "iPhone 16e",
+              "Lens": "4mm"
+            }
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820685912312856576"
+        },
+        "blog": {
+          "name": "croakerverse-lore",
+          "title": "The Catalogues",
+          "description": "<p>Dedicated to the Croaker’s Madness</p><p>- they/them collectively - </p>",
+          "url": "https://www.tumblr.com/blog/view/croakerverse-lore",
+          "uuid": "t:d9-PBK6H1p6AiJsD0tc2qg",
+          "updated": 1794772636,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s512x512u_c1/666b66971434f3d42f1e35e4427d02724af4b99b.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s200x200u_c1/7e0af526dd35dafda812a1d031aca45817c92fc1.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s128x128u_c1/d1cfc6e27191a876c30cab7571debfa39a6db2b3.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s96x96u_c1/23032e0761e4f245f6c52d72386826fe3944d11c.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s64x64u_c1/11ec70d99890b16073d022baf6117542bbef95a7.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": false,
+          "active": true,
+          "show_follow_action": true
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "MAKING AN OMELET ISN'T HARD! HOW'D YOU FUCK IT UP",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 49,
+                "hex": "#7c5cff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820859531682856960"
+        },
+        "blog": {
+          "name": "gordon-gordiacea",
+          "title": "WORM KING, BABY!",
+          "description": "",
+          "url": "https://www.tumblr.com/blog/view/gordon-gordiacea",
+          "uuid": "t:S6VWiSo96nNbBU5nVDB9VA",
+          "updated": 1795576852,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s512x512u_c1/7674a006aca39d891f2f2117cf5e3af3393edd18.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s200x200u_c1/dad65ab439bc49306f2548c8a6294f3243414774.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s128x128u_c1/3a8ad845fb555e2b6e7a5656c06c24cf2914223c.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s96x96u_c1/0921742f5daa8a54643a5d31241ea38b5aa38680.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s64x64u_c1/bae7d80fcd22450b9ffd5ad6158676a463e7ab29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Lore fact: Mean to us :(",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 24,
+                "hex": "#00b8ff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820860292321984512"
+        },
+        "blog": {
+          "name": "croakerverse-lore",
+          "title": "The Catalogues",
+          "description": "<p>Dedicated to the Croaker’s Madness</p><p>- they/them collectively - </p>",
+          "url": "https://www.tumblr.com/blog/view/croakerverse-lore",
+          "uuid": "t:d9-PBK6H1p6AiJsD0tc2qg",
+          "updated": 1794772636,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s512x512u_c1/666b66971434f3d42f1e35e4427d02724af4b99b.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s200x200u_c1/7e0af526dd35dafda812a1d031aca45817c92fc1.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s128x128u_c1/d1cfc6e27191a876c30cab7571debfa39a6db2b3.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s96x96u_c1/23032e0761e4f245f6c52d72386826fe3944d11c.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s64x64u_c1/11ec70d99890b16073d022baf6117542bbef95a7.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": false,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "BUTTER. 2 EGGS. POUR EM TO COVER THE PAN, WAIT 30 SECONDS, PULL THE EDGES IN, SPREAD IT OUT, REPEAT UNTIL DONE AND ADD THE CHEESE AND FLIP! WHAT WENT WRONG?",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 156,
+                "hex": "#7c5cff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820860828818472960"
+        },
+        "blog": {
+          "name": "gordon-gordiacea",
+          "title": "WORM KING, BABY!",
+          "description": "",
+          "url": "https://www.tumblr.com/blog/view/gordon-gordiacea",
+          "uuid": "t:S6VWiSo96nNbBU5nVDB9VA",
+          "updated": 1795576852,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s512x512u_c1/7674a006aca39d891f2f2117cf5e3af3393edd18.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s200x200u_c1/dad65ab439bc49306f2548c8a6294f3243414774.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s128x128u_c1/3a8ad845fb555e2b6e7a5656c06c24cf2914223c.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s96x96u_c1/0921742f5daa8a54643a5d31241ea38b5aa38680.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s64x64u_c1/bae7d80fcd22450b9ffd5ad6158676a463e7ab29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Lore fact: It collapsed upon itself.",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 36,
+                "hex": "#ff492f"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "820865471070027776"
+        },
+        "blog": {
+          "name": "croakerverse-lore",
+          "title": "The Catalogues",
+          "description": "<p>Dedicated to the Croaker’s Madness</p><p>- they/them collectively - </p>",
+          "url": "https://www.tumblr.com/blog/view/croakerverse-lore",
+          "uuid": "t:d9-PBK6H1p6AiJsD0tc2qg",
+          "updated": 1794772636,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s512x512u_c1/666b66971434f3d42f1e35e4427d02724af4b99b.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s200x200u_c1/7e0af526dd35dafda812a1d031aca45817c92fc1.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s128x128u_c1/d1cfc6e27191a876c30cab7571debfa39a6db2b3.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s96x96u_c1/23032e0761e4f245f6c52d72386826fe3944d11c.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/57bb1a5ec1ec5e43c8f8a6eaf3501303/3dad0343b9c3046e-6d/s64x64u_c1/11ec70d99890b16073d022baf6117542bbef95a7.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": false,
+          "active": true,
+          "show_follow_action": false
         }
       }
     ]
@@ -787968,7 +789364,12 @@
           "source": "tumblr"
         },
         "created_at": "2026-07-25 19:21:43 GMT",
-        "timestamp": 1785007303
+        "timestamp": 1785007303,
+        "results": {
+          "1f685959-32ad-4297-b8ab-ac947f3f8f69": 416,
+          "3bf05388-fb2a-48da-8040-a580e3464c96": 629
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -788575,6 +789976,49 @@
           {
             "blocks": [
               2
+            ]
+          }
+        ]
+      }
+    ],
+    "trail": []
+  },
+  {
+    "id": "823395612725854208",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1785251248,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/823395612725854208",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "gordon your adoring fans miss your presence. how are you doing on this connecticut afternoon "
+      },
+      {
+        "type": "text",
+        "text": "OH SORRY I LEFT MY PHONE IN A TUB OF GLYCERIN FOR A BIT. I'M THINKING ABOUT WAYS TO GET RID OF A SHITTY CAR. I MAY OR MAY NOT HAVE SIGNED A TITLE FOR SOMETHING THAT LEAKS PROFUSELY"
+      }
+    ],
+    "layout": [
+      {
+        "type": "ask",
+        "blocks": [
+          0
+        ]
+      },
+      {
+        "type": "rows",
+        "display": [
+          {
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "blocks": [
+              1
             ]
           }
         ]
@@ -790327,6 +791771,31 @@
     "trail": []
   },
   {
+    "id": "823964838185336832",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1785794103,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/823964838185336832",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "MY FATHER ALWAYS SAID: SON/DAUGHTER/WORM, YOU JUST GOTTA TUG THROUGH IT! ARE YOU #TUGGING?",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 90,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "823995972606656512",
     "blog": "marsha-landlord",
     "timestamp": 1785823795,
@@ -791956,6 +793425,31 @@
     "trail": []
   },
   {
+    "id": "824485493531164672",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1786290639,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/824485493531164672",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "MOTOROLA YOU ARE ON MY SHIT LIST!!!! 50 MEGAPIXELS MY ASS!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 58,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "824613350889701376",
     "blog": "lifedoesntdiscriminate",
     "timestamp": 1786412573,
@@ -792322,6 +793816,169 @@
     ]
   },
   {
+    "id": "824762063725461504",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1786554397,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/824762063725461504",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "Woah you're back! "
+      },
+      {
+        "type": "text",
+        "text": "Waiiiit a second...\"extreme derision\" towards crustaceans? Scary! "
+      },
+      {
+        "type": "text",
+        "text": "WELL I KIND OF DEPOPULATED THEM BADLY... I'M UPSET BECAUSE THEY'RE WEAK AND CAN'T TOLERATE HUNDREDS OF PARASITES!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 113,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "type": "ask",
+        "blocks": [
+          0,
+          1
+        ],
+        "attribution": {
+          "type": "blog",
+          "url": "https://krillbot.tumblr.com/",
+          "blog": {
+            "name": "krillbot",
+            "title": "Wandered into Muppet Superhell, back later",
+            "description": "“Devils or no devils, or all the devils at once, it matters not; we fight him all the same.” -Dr. Van Helsing. Howdy y’all, Krill here. She/her, 20’s, I’m here to share my theories and reblog creatures✌️ I do post a lot of bugs, spiders, etc I try to tag with #cw insects, let me know if I miss something:) Also if you know me irl, or are a minor block the #squip for your sanity and mine, thankssss",
+            "url": "https://krillbot.tumblr.com/",
+            "uuid": "t:Z4QgeZ3UF-wqEZLjKsBSNw",
+            "updated": 1796885855,
+            "avatar": [
+              {
+                "width": 512,
+                "height": 512,
+                "url": "https://64.media.tumblr.com/0601c0339c17b5318b1a963d0f42e501/fed464320335f390-5a/s512x512u_c1/cb4871d73f2918514861c4fc849fae0322cb1c53.png",
+                "accessories": []
+              },
+              {
+                "width": 200,
+                "height": 200,
+                "url": "https://64.media.tumblr.com/0601c0339c17b5318b1a963d0f42e501/fed464320335f390-5a/s200x200u_c1/26f4a81a6600cc6e8c8dae946c3b7ddf7df0e824.png",
+                "accessories": []
+              },
+              {
+                "width": 128,
+                "height": 128,
+                "url": "https://64.media.tumblr.com/0601c0339c17b5318b1a963d0f42e501/fed464320335f390-5a/s128x128u_c1/dda6f59b5effe5d7bf5bced6ade7a7b343dfa0ad.png",
+                "accessories": []
+              },
+              {
+                "width": 96,
+                "height": 96,
+                "url": "https://64.media.tumblr.com/0601c0339c17b5318b1a963d0f42e501/fed464320335f390-5a/s96x96u_c1/a8d1730455e074d2b3d93ce7c1613506baf6aa21.png",
+                "accessories": []
+              },
+              {
+                "width": 64,
+                "height": 64,
+                "url": "https://64.media.tumblr.com/0601c0339c17b5318b1a963d0f42e501/fed464320335f390-5a/s64x64u_c1/5f5e7d2f363fbb282e97d571b26adb694fd360e1.png",
+                "accessories": []
+              }
+            ],
+            "tumblrmart_accessories": {},
+            "can_show_badges": true
+          }
+        }
+      },
+      {
+        "type": "rows",
+        "display": [
+          {
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "blocks": [
+              1
+            ]
+          },
+          {
+            "blocks": [
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "trail": []
+  },
+  {
+    "id": "824762080410435584",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1786554413,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/824762080410435584",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "I'M TWO YEARS OLD TODAY!!!",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 26,
+            "hex": "#7c5cff"
+          },
+          {
+            "type": "bold",
+            "start": 0,
+            "end": 26
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "824762224706977792",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1786554550,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/824762224706977792",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "IF I COULD TRAVEL BACK IN TIME I'D HIT UP EVERY SINGLE ZZ TOP CONCERT IN THE 1980S",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 82,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "824764433231495168",
     "blog": "lifedoesntdiscriminate",
     "timestamp": 1786556657,
@@ -792509,7 +794166,13 @@
           "source": "tumblr"
         },
         "created_at": "2026-08-13 10:32:20 GMT",
-        "timestamp": 1786617140
+        "timestamp": 1786617140,
+        "results": {
+          "485b44b7-203e-4ddc-bc83-166c1eee500f": 6,
+          "a3d4afb4-1d69-44c2-b907-b2c12035225b": 3,
+          "80fd7e73-d748-4358-93b7-60cb623ef2ad": 93
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -792628,6 +794291,86 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "824853004118294528",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1786641124,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/824853004118294528",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "IF YOU DON'T EAT YOU WON'T BE ABLE TO REPEL THE NORMANS",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 55,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "i should be starving to death in a castle under siege, not sitting in a car feeling like im going to puke from three bites of food"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "824852682640605184"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
   },
   {
     "id": "824853445078089728",
@@ -793087,6 +794830,112 @@
       }
     ],
     "trail": []
+  },
+  {
+    "id": "824860843213799424",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1786648600,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/824860843213799424",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "<3",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 2,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Where is home for u Milton?"
+          },
+          {
+            "type": "text",
+            "text": "wherever gordon is"
+          }
+        ],
+        "layout": [
+          {
+            "type": "ask",
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "type": "rows",
+            "display": [
+              {
+                "blocks": [
+                  0
+                ]
+              },
+              {
+                "blocks": [
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "post": {
+          "id": "824860760120459264"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
   },
   {
     "id": "824881521483759616",
@@ -793655,6 +795504,31 @@
     "trail": []
   },
   {
+    "id": "825032068744577024",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1786811894,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/825032068744577024",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "FEELING A BIT LIKE JESUS RIGHT NOW. MIGHT BE THE SON OF WORM GOD. MAYBE I'M JUST A BIT DELUSIONAL, OR MAYBE... I'M HER",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 118,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "825041670862258176",
     "blog": "lifedoesntdiscriminate",
     "timestamp": 1786821051,
@@ -793743,6 +795617,49 @@
       {
         "type": "text",
         "text": "."
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "825116450682503168",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1786892367,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/825116450682503168",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "THIS POST IS ABOUT SKYLINE CHILI",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 32,
+            "hex": "#7c5cff"
+          },
+          {
+            "type": "bold",
+            "start": 0,
+            "end": 32
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "MAYBE I WAS TOO LENIENT ON HUMANITY THE FIRST TIME! I SHOULD HAVE EXTERMINATED YOU ALL WHILE I HAD A WORK FORCE!!!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 114,
+            "hex": "#7c5cff"
+          }
+        ]
       }
     ],
     "layout": [],
@@ -794678,6 +796595,112 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "825402406743556096",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1787165076,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/825402406743556096",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "OH SHUT UP YOU KNOW IM HERE FOREVER",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 35,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Wander when Gordon will leave you."
+          },
+          {
+            "type": "text",
+            "text": "im sure it’ll be soon"
+          }
+        ],
+        "layout": [
+          {
+            "type": "ask",
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "type": "rows",
+            "display": [
+              {
+                "blocks": [
+                  0
+                ]
+              },
+              {
+                "blocks": [
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "post": {
+          "id": "825401158897205248"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
   },
   {
     "id": "825402914064498688",
@@ -796196,6 +798219,91 @@
     "trail": []
   },
   {
+    "id": "825430628088643584",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1787191989,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/825430628088643584",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "I TOLD YOU A HUNDRED THOUSAND TIMES, BABE, YOU ARE ALLOWED TO HAVE THE LAST ANNIVERSARY CAKE",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 92,
+            "hex": "#7c5cff"
+          },
+          {
+            "type": "italic",
+            "start": 51,
+            "end": 58
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "hmph don’t be sweet to me >:[ i’m rotten and evil and need to be euthanized >:/"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "825430361920208896"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
     "id": "825435696362831872",
     "blog": "lifedoesntdiscriminate",
     "timestamp": 1787196823,
@@ -796311,6 +798419,31 @@
       {
         "type": "text",
         "text": "what if i just went to sleep abd never woke up"
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "825526395574845440",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1787283320,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/825526395574845440",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "WORM KING ISNT FEELING SO HOT",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 29,
+            "hex": "#7c5cff"
+          }
+        ]
       }
     ],
     "layout": [],
@@ -800140,6 +802273,32 @@
     "trail": []
   },
   {
+    "id": "827471066238795776",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1789137903,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/827471066238795776",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "WHATS UP SLUTS!!!!! PUT YOUR CELL PHONE LIGHTERS UP",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 51,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "827479409954111488",
     "blog": "the-muppet-joker",
     "timestamp": 1789145860,
@@ -800771,6 +802930,86 @@
     "trail": []
   },
   {
+    "id": "827591194551975936",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1789252466,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/827591194551975936",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "YOU GOTTA GET ONE OF THOSE HYRACEUM FRAGRANCES",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 46,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Getting along and blending in with everyone in my study group😁😁😁 whenever I talk they respond with hesitent smiles and. Prolonged silence!!!!! It's ok. Next time I will do better 🤩 and I will figure out how to look and smell and talk and act JUST LIKE THEM!!!!!  IM ONE OF THE GIRLS 👧 IM ONE OF THE GIRLS 👧 "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "827591158976921600"
+        },
+        "blog": {
+          "name": "the-muppet-joker",
+          "title": "I'm like the joker but a muppet",
+          "description": "He's Back.",
+          "url": "https://www.tumblr.com/blog/view/the-muppet-joker",
+          "uuid": "t:nMxNWO8RmnQnaVtIyhSYlQ",
+          "updated": 1796721490,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s512x512u_c1/fe99145d3ab217d6580a2d6df9d59ddd86797ddc.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s200x200u_c1/bd63292aea412ad3323a1cce0dcb1f6caad8e0b9.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s128x128u_c1/66372450f255ba277cd76e3488cfa10e88d09694.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s96x96u_c1/fe46d19ca29a67bc8dcb75da25ebd2aab3dcf5d6.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s64x64u_c1/4883d737c12d8dcac09e832ef58e8cc8aa89b422.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
     "id": "827591672241307648",
     "blog": "the-muppet-joker",
     "timestamp": 1789252922,
@@ -800999,6 +803238,138 @@
     ]
   },
   {
+    "id": "827766492875603968",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1789419644,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/827766492875603968",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "ALL THIS AND YOU DIDN'T EVEN EAT IT? LAAAAME! THAT'S FREE BIOMASS!!! COME ON!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 77,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "I drove past a roadkill today. "
+          },
+          {
+            "type": "text",
+            "text": "Blood, guts, and scraps greeted me as I held my breath to avoid the stench."
+          },
+          {
+            "type": "text",
+            "text": "That might be the worst part."
+          },
+          {
+            "type": "text",
+            "text": "It doesn’t matter how much money is in your pocket, or how handsome or sought-after you are. In the end, that’s all we boil down to."
+          },
+          {
+            "type": "text",
+            "text": "Flesh, organs, and decomposing cells."
+          },
+          {
+            "type": "text",
+            "text": "These days, I don’t even own my own remains."
+          },
+          {
+            "type": "text",
+            "text": "Three weeks ago, my back would ache whenever I had to sit in a lousy chair for too long. Three weeks, one contract, and swallowed tears later, I feel like nothing in the world can stop me. My bones, magically rebuilt."
+          },
+          {
+            "type": "text",
+            "text": "Even so, I still pass by the carnage in anguish."
+          },
+          {
+            "type": "text",
+            "text": "Perhaps because I know that, eventually, it will be me who lays there apathetic."
+          },
+          {
+            "type": "text",
+            "text": "Doesn't matter if it takes years, decades or centuries. "
+          },
+          {
+            "type": "text",
+            "text": "Dragged across the asphalt. My brains roasting on the hot tar."
+          },
+          {
+            "type": "text",
+            "text": "Vultures circling overhead like ghostly crowns."
+          },
+          {
+            "type": "text",
+            "text": "My spirit watching passersby through the trees like a wretched specter."
+          },
+          {
+            "type": "text",
+            "text": "Noticing them holding their breaths just like I did. "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "827762801087021056"
+        },
+        "blog": {
+          "name": "nails-for-your-coffin",
+          "title": "Nails",
+          "description": "whatever whatever none of your business ✞ he/they ✞ reaper",
+          "url": "https://www.tumblr.com/blog/view/nails-for-your-coffin",
+          "uuid": "t:vSEEAXnnkCHqMDgfklReMg",
+          "updated": 1793752570,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s512x512u_c1/e0cd0929c75b7f40141b18fac60a079ee10c796b.jpg",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s200x200u_c1/1b6c66ab2258103a56321834d62dc9cee425816d.jpg",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s128x128u_c1/23d7c04b8263388dcd49bbbb7d4a1665b8788341.jpg",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s96x96u_c1/2ce260c7809bb5aa85bfc1b1965a3cbffd78037d.jpg",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s64x64u_c1/30affee9bd6cbe0246207e60ddfe379c19ff84df.jpg",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
     "id": "827845722861912064",
     "blog": "the-muppet-joker",
     "timestamp": 1789495203,
@@ -801094,6 +803465,258 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "827953056927940608",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1789597565,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/827953056927940608",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "LOL LOOK AT THIS FOOL WITH THE SENSITIVE DIGESTION SYSTEM. NAILS FOR YOUR COFFIN, MORE LIKE DOOK FOR YOUR TOILET ZIIIIIIIIIIING",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 127,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "I drove past a roadkill today. "
+          },
+          {
+            "type": "text",
+            "text": "Blood, guts, and scraps greeted me as I held my breath to avoid the stench."
+          },
+          {
+            "type": "text",
+            "text": "That might be the worst part."
+          },
+          {
+            "type": "text",
+            "text": "It doesn’t matter how much money is in your pocket, or how handsome or sought-after you are. In the end, that’s all we boil down to."
+          },
+          {
+            "type": "text",
+            "text": "Flesh, organs, and decomposing cells."
+          },
+          {
+            "type": "text",
+            "text": "These days, I don’t even own my own remains."
+          },
+          {
+            "type": "text",
+            "text": "Three weeks ago, my back would ache whenever I had to sit in a lousy chair for too long. Three weeks, one contract, and swallowed tears later, I feel like nothing in the world can stop me. My bones, magically rebuilt."
+          },
+          {
+            "type": "text",
+            "text": "Even so, I still pass by the carnage in anguish."
+          },
+          {
+            "type": "text",
+            "text": "Perhaps because I know that, eventually, it will be me who lays there apathetic."
+          },
+          {
+            "type": "text",
+            "text": "Doesn't matter if it takes years, decades or centuries. "
+          },
+          {
+            "type": "text",
+            "text": "Dragged across the asphalt. My brains roasting on the hot tar."
+          },
+          {
+            "type": "text",
+            "text": "Vultures circling overhead like ghostly crowns."
+          },
+          {
+            "type": "text",
+            "text": "My spirit watching passersby through the trees like a wretched specter."
+          },
+          {
+            "type": "text",
+            "text": "Noticing them holding their breaths just like I did. "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "827762801087021056"
+        },
+        "blog": {
+          "name": "nails-for-your-coffin",
+          "title": "Nails",
+          "description": "whatever whatever none of your business ✞ he/they ✞ reaper",
+          "url": "https://www.tumblr.com/blog/view/nails-for-your-coffin",
+          "uuid": "t:vSEEAXnnkCHqMDgfklReMg",
+          "updated": 1793752570,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s512x512u_c1/e0cd0929c75b7f40141b18fac60a079ee10c796b.jpg",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s200x200u_c1/1b6c66ab2258103a56321834d62dc9cee425816d.jpg",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s128x128u_c1/23d7c04b8263388dcd49bbbb7d4a1665b8788341.jpg",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s96x96u_c1/2ce260c7809bb5aa85bfc1b1965a3cbffd78037d.jpg",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s64x64u_c1/30affee9bd6cbe0246207e60ddfe379c19ff84df.jpg",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "ALL THIS AND YOU DIDN'T EVEN EAT IT? LAAAAME! THAT'S FREE BIOMASS!!! COME ON!",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 77,
+                "hex": "#7c5cff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "827766492875603968"
+        },
+        "blog": {
+          "name": "gordon-gordiacea",
+          "title": "WORM KING, BABY!",
+          "description": "",
+          "url": "https://www.tumblr.com/blog/view/gordon-gordiacea",
+          "uuid": "t:S6VWiSo96nNbBU5nVDB9VA",
+          "updated": 1795576852,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s512x512u_c1/7674a006aca39d891f2f2117cf5e3af3393edd18.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s200x200u_c1/dad65ab439bc49306f2548c8a6294f3243414774.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s128x128u_c1/3a8ad845fb555e2b6e7a5656c06c24cf2914223c.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s96x96u_c1/0921742f5daa8a54643a5d31241ea38b5aa38680.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s64x64u_c1/bae7d80fcd22450b9ffd5ad6158676a463e7ab29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "It was too decomposed to eat anyway. Not planning on getting food poisoned. "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "827939671371874304"
+        },
+        "blog": {
+          "name": "nails-for-your-coffin",
+          "title": "Nails",
+          "description": "whatever whatever none of your business ✞ he/they ✞ reaper",
+          "url": "https://www.tumblr.com/blog/view/nails-for-your-coffin",
+          "uuid": "t:vSEEAXnnkCHqMDgfklReMg",
+          "updated": 1793752570,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s512x512u_c1/e0cd0929c75b7f40141b18fac60a079ee10c796b.jpg",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s200x200u_c1/1b6c66ab2258103a56321834d62dc9cee425816d.jpg",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s128x128u_c1/23d7c04b8263388dcd49bbbb7d4a1665b8788341.jpg",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s96x96u_c1/2ce260c7809bb5aa85bfc1b1965a3cbffd78037d.jpg",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/17d9b2d5e25bdf145be537afbbc281b4/c521b688546cb2c6-b4/s64x64u_c1/30affee9bd6cbe0246207e60ddfe379c19ff84df.jpg",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      }
+    ]
   },
   {
     "id": "827959878055247872",
@@ -803481,6 +806104,86 @@
     "trail": []
   },
   {
+    "id": "829031911591706624",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1790626441,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/829031911591706624",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "MY OLD MENTOR! I THOUGHT YOU KNEW EVERYTHING!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 45,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "At mother's behest I have enrolled in university once more. This place sickens me... "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "829030126763343872"
+        },
+        "blog": {
+          "name": "statleragainstposers",
+          "title": "Glimpse the face of Genius",
+          "description": "He / Him (duh) | Physically 20, mentally ageless | Here to expose the LIARS of Tumblr.com",
+          "url": "https://www.tumblr.com/blog/view/statleragainstposers",
+          "uuid": "t:Yd7czT7vlrgBLbvATlP8EA",
+          "updated": 1794360025,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s512x512u_c1/c51103e0c3e86e3dfe47f2016570e3d06872ea60.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s200x200u_c1/4cd0de945ff60679820327478da19d996c7cde43.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s128x128u_c1/e04cba2180c8ccecfaf25706300170eb88230fe0.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s96x96u_c1/9915ba14a2832ecf14da5200acd5b2b476ea153e.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s64x64u_c1/40cba246ce27514fa5fb829be86349213341ac29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
     "id": "829035646061510656",
     "blog": "the-muppet-joker",
     "timestamp": 1790630003,
@@ -803815,6 +806518,210 @@
     ]
   },
   {
+    "id": "829036379150434305",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1790630702,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/829036379150434305",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "IS SHE SENDING YOU TO SCHOOL TO BE A DOORMAN FOR A HOTEL?!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 58,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "At mother's behest I have enrolled in university once more. This place sickens me... "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "829030126763343872"
+        },
+        "blog": {
+          "name": "statleragainstposers",
+          "title": "Glimpse the face of Genius",
+          "description": "He / Him (duh) | Physically 20, mentally ageless | Here to expose the LIARS of Tumblr.com",
+          "url": "https://www.tumblr.com/blog/view/statleragainstposers",
+          "uuid": "t:Yd7czT7vlrgBLbvATlP8EA",
+          "updated": 1794360025,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s512x512u_c1/c51103e0c3e86e3dfe47f2016570e3d06872ea60.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s200x200u_c1/4cd0de945ff60679820327478da19d996c7cde43.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s128x128u_c1/e04cba2180c8ccecfaf25706300170eb88230fe0.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s96x96u_c1/9915ba14a2832ecf14da5200acd5b2b476ea153e.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s64x64u_c1/40cba246ce27514fa5fb829be86349213341ac29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "MY OLD MENTOR! I THOUGHT YOU KNEW EVERYTHING!",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 45,
+                "hex": "#7c5cff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "829031911591706624"
+        },
+        "blog": {
+          "name": "gordon-gordiacea",
+          "title": "WORM KING, BABY!",
+          "description": "",
+          "url": "https://www.tumblr.com/blog/view/gordon-gordiacea",
+          "uuid": "t:S6VWiSo96nNbBU5nVDB9VA",
+          "updated": 1795576852,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s512x512u_c1/7674a006aca39d891f2f2117cf5e3af3393edd18.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s200x200u_c1/dad65ab439bc49306f2548c8a6294f3243414774.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s128x128u_c1/3a8ad845fb555e2b6e7a5656c06c24cf2914223c.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s96x96u_c1/0921742f5daa8a54643a5d31241ea38b5aa38680.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s64x64u_c1/bae7d80fcd22450b9ffd5ad6158676a463e7ab29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "I DO! But mother is insistent that I obtain \"applicable skills\" or whatever so I can get a job. "
+          },
+          {
+            "type": "text",
+            "text": "Foolish woman. She clearly does not understand the value of the skills I possess! Debate and fact checking are more applicable than any \"hospitality degree\", nay, a MILLION hospitality degrees!! Curses upon her and her bloodline! (Excluding me, of course) "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "829033142026420224"
+        },
+        "blog": {
+          "name": "statleragainstposers",
+          "title": "Glimpse the face of Genius",
+          "description": "He / Him (duh) | Physically 20, mentally ageless | Here to expose the LIARS of Tumblr.com",
+          "url": "https://www.tumblr.com/blog/view/statleragainstposers",
+          "uuid": "t:Yd7czT7vlrgBLbvATlP8EA",
+          "updated": 1794360025,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s512x512u_c1/c51103e0c3e86e3dfe47f2016570e3d06872ea60.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s200x200u_c1/4cd0de945ff60679820327478da19d996c7cde43.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s128x128u_c1/e04cba2180c8ccecfaf25706300170eb88230fe0.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s96x96u_c1/9915ba14a2832ecf14da5200acd5b2b476ea153e.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s64x64u_c1/40cba246ce27514fa5fb829be86349213341ac29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      }
+    ]
+  },
+  {
     "id": "829036674682093568",
     "blog": "the-muppet-joker",
     "timestamp": 1790630983,
@@ -803826,6 +806733,24 @@
       {
         "type": "text",
         "text": "Divas 😻 I am WORRIED 😵‍💫 about this upcoming test 📝💖 lmaooo 😅😅😅 hashtag BACK TO THE 🏋‍♀️ GRIND SET 🏋‍♀️",
+        "subtype": "heading1"
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "829044774973718528",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1790638709,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/829044774973718528",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "https://www.youtube.com/watch?v=b_y84j9JR24",
         "subtype": "heading1"
       }
     ],
@@ -804335,6 +807260,112 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "829154241265418240",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1790743104,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/829154241265418240",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "I DIDN'T SEND THIS... DON'T YOU FUCKERS DARE TAKE MY KITTY",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 58,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "can we make out or like is that off the table"
+          },
+          {
+            "type": "text",
+            "text": "? who are  you"
+          }
+        ],
+        "layout": [
+          {
+            "type": "ask",
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "type": "rows",
+            "display": [
+              {
+                "blocks": [
+                  0
+                ]
+              },
+              {
+                "blocks": [
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "post": {
+          "id": "829148589002489856"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
   },
   {
     "id": "829182012127674368",
@@ -805566,6 +808597,86 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "829296767481806848",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1790879027,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/829296767481806848",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "SKULL? IS IT AFTERMARKET?",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 25,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Sometimes i just can't fucking help but bash my skull in."
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "829296677188993024"
+        },
+        "blog": {
+          "name": "scarlet-worms",
+          "title": "*I fucking hate it here*",
+          "description": "Tumblr worm amalgam.<br />Look out world.<br />Cellulose fibres keep me solitary.<br />God when will somebody stop this.",
+          "url": "https://www.tumblr.com/blog/view/scarlet-worms",
+          "uuid": "t:pOJsyJ86jzLOwXAZFQHXSA",
+          "updated": 1794098296,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/ea2a43f55d31aa4ecdaeee7f6f7c8cdd/99f591054ccd19cf-a7/s512x512u_c1/23eb50236600539de5f210678e443fd61b3db967.jpg",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/ea2a43f55d31aa4ecdaeee7f6f7c8cdd/99f591054ccd19cf-a7/s200x200u_c1/eac376ba99e02dea5bef3e7c8cff57e5936268f2.jpg",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/ea2a43f55d31aa4ecdaeee7f6f7c8cdd/99f591054ccd19cf-a7/s128x128u_c1/6940e72d23e00e994afa682c61ad698500fd6a75.jpg",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/ea2a43f55d31aa4ecdaeee7f6f7c8cdd/99f591054ccd19cf-a7/s96x96u_c1/84c5d6852cb28c6655367638b59a65a53941b595.jpg",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/ea2a43f55d31aa4ecdaeee7f6f7c8cdd/99f591054ccd19cf-a7/s64x64u_c1/0f4d5750b03e2f766a459d8f5a758e4f5b54a7f1.jpg",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
   },
   {
     "id": "829314255493939200",
@@ -807647,7 +810758,12 @@
           "source": "tumblr"
         },
         "created_at": "2026-10-05 01:37:49 GMT",
-        "timestamp": 1791164269
+        "timestamp": 1791164269,
+        "results": {
+          "23a27859-e55d-46ce-85b2-2db71fea28f4": 2807,
+          "4060c6d7-ab7c-4e49-9194-31109f65a46f": 1338
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -807961,6 +811077,31 @@
     "trail": []
   },
   {
+    "id": "829790591258968064",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1791349974,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/829790591258968064",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "THE BEARS HAVE NAVY!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 20,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "829821436212412416",
     "blog": "the-muppet-joker",
     "timestamp": 1791379390,
@@ -808262,6 +811403,259 @@
       }
     ],
     "trail": []
+  },
+  {
+    "id": "829969516984451072",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1791520611,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/829969516984451072",
+    "tags": [
+      "PJACKK"
+    ],
+    "content": [],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Milton we miss you please drink some water"
+          },
+          {
+            "type": "text",
+            "text": "why do you miss me"
+          }
+        ],
+        "layout": [
+          {
+            "type": "ask",
+            "blocks": [
+              0
+            ],
+            "attribution": {
+              "type": "blog",
+              "url": "https://ghxst-gh0ul.tumblr.com/",
+              "blog": {
+                "name": "ghxst-gh0ul",
+                "title": "Alastor",
+                "description": "<p>He/Him, mostly here for the vibes idfk</p>",
+                "url": "https://www.tumblr.com/blog/view/ghxst-gh0ul",
+                "uuid": "t:gBpykVaE6us-BOzN_4-58w",
+                "updated": 1796687038,
+                "avatar": [
+                  {
+                    "width": 512,
+                    "height": 512,
+                    "url": "https://64.media.tumblr.com/e90473990d1dda6e31e8aa7770a1c2f2/cb8aa9f3cd49a412-2b/s512x512u_c1/31e8bae3dfa6f700202ad488c9fa4018523aac05.png",
+                    "accessories": []
+                  },
+                  {
+                    "width": 200,
+                    "height": 200,
+                    "url": "https://64.media.tumblr.com/e90473990d1dda6e31e8aa7770a1c2f2/cb8aa9f3cd49a412-2b/s200x200u_c1/90a692653023cf679c53df2d7474f9161f9e5a13.png",
+                    "accessories": []
+                  },
+                  {
+                    "width": 128,
+                    "height": 128,
+                    "url": "https://64.media.tumblr.com/e90473990d1dda6e31e8aa7770a1c2f2/cb8aa9f3cd49a412-2b/s128x128u_c1/967956e51a8ad3f386d1f532a442e9a1a3e526ed.png",
+                    "accessories": []
+                  },
+                  {
+                    "width": 96,
+                    "height": 96,
+                    "url": "https://64.media.tumblr.com/e90473990d1dda6e31e8aa7770a1c2f2/cb8aa9f3cd49a412-2b/s96x96u_c1/ce3ea52f67917bbbb73c52efc04cd590077936d6.png",
+                    "accessories": []
+                  },
+                  {
+                    "width": 64,
+                    "height": 64,
+                    "url": "https://64.media.tumblr.com/e90473990d1dda6e31e8aa7770a1c2f2/cb8aa9f3cd49a412-2b/s64x64u_c1/6673a048a55b5c67bd530ff93d1d2bacead19e07.png",
+                    "accessories": []
+                  }
+                ],
+                "tumblrmart_accessories": {},
+                "can_show_badges": true
+              }
+            }
+          },
+          {
+            "type": "rows",
+            "display": [
+              {
+                "blocks": [
+                  0
+                ]
+              },
+              {
+                "blocks": [
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "post": {
+          "id": "829790503580123136"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "You cool!"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "829792562799919104"
+        },
+        "blog": {
+          "name": "cawareyoudoin",
+          "title": "Agent of Chaos",
+          "description": "Caw. Adult.\nMy art blog is @cawarart . The icon is a piece by meeee! The background image was originally posted by @zandraart .\nBagel is my beloved",
+          "url": "https://www.tumblr.com/blog/view/cawareyoudoin",
+          "uuid": "t:tl5H_yLENeJ6-TIEz_YJUg",
+          "updated": 1796917520,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/e81270bbd2a40c5a0add7dce09470f0f/b7ae90a0ec9fe2c9-dd/s512x512u_c1/23ca4dade07487aed084a3ea2e02d62a1a6b0a31.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/e81270bbd2a40c5a0add7dce09470f0f/b7ae90a0ec9fe2c9-dd/s200x200u_c1/815f1a5db9f1743acc557fe6bcc23a6f51f9a8ee.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/e81270bbd2a40c5a0add7dce09470f0f/b7ae90a0ec9fe2c9-dd/s128x128u_c1/dfdba7c8b224d8986018b284403dcb8d538a049a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/e81270bbd2a40c5a0add7dce09470f0f/b7ae90a0ec9fe2c9-dd/s96x96u_c1/3add3c3f5970dc0f17d1b68e5364cffa11705b0c.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/e81270bbd2a40c5a0add7dce09470f0f/b7ae90a0ec9fe2c9-dd/s64x64u_c1/d703f5baad1e08431730decca08c2c66dc5b9716.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "disagree  but like. i meant im always available to tslk to even if indont post soehats there to miss"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "829969493369421824"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      }
+    ]
   },
   {
     "id": "829973334107291648",
@@ -808579,6 +811973,153 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "830137489615355904",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1791680802,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/830137489615355904",
+    "tags": [],
+    "content": [],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "No idea what is even on here anymore "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "830121976175722496"
+        },
+        "blog": {
+          "name": "shape-to-fill-a-lack",
+          "title": "Regular Corby",
+          "description": "<p>Tumblr nuked all my old shit</p><p>1991 im unc</p><p>Born to post world is a fuck</p>",
+          "url": "https://www.tumblr.com/blog/view/shape-to-fill-a-lack",
+          "uuid": "t:uFAb7F3xlOQQOoeZ11MMgQ",
+          "updated": 1796725961,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/517d072f7a6ce4aa7528abf872427790/2627242cc6914d84-45/s512x512u_c1/12d46220248a2b05199beaf1fa39d368ad48a54e.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/517d072f7a6ce4aa7528abf872427790/2627242cc6914d84-45/s200x200u_c1/3474f9e6f91fe725388b53ed18a4cc10e77f38e9.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/517d072f7a6ce4aa7528abf872427790/2627242cc6914d84-45/s128x128u_c1/c4c2eb5f108049c07b5d4b50e07faebf2cffc05f.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/517d072f7a6ce4aa7528abf872427790/2627242cc6914d84-45/s96x96u_c1/ad46a180321ba31fc3df8e9101643dc872340b8d.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/517d072f7a6ce4aa7528abf872427790/2627242cc6914d84-45/s64x64u_c1/63db458a2c96419ec4e17f46b5d6a9672ae06532.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "image",
+            "media": [
+              {
+                "media_key": "72cdb3e28856ff53044d1b7cd4e2b878:e7be457c1d06fdef-d5",
+                "type": "image/jpeg",
+                "width": 400,
+                "height": 400,
+                "url": "https://media.edith.mom/830137489615355904/c9225f6cf731d04d.jpg",
+                "has_original_dimensions": true,
+                "original_url": "https://64.media.tumblr.com/72cdb3e28856ff53044d1b7cd4e2b878/e7be457c1d06fdef-d5/s400x600/42145fc7e3c857cfac36d796044078ab99f7deb5.jpg"
+              }
+            ],
+            "colors": {
+              "c0": "e9d62a",
+              "c1": "1d58a3",
+              "c2": "112fa7",
+              "c3": "161c24",
+              "c4": "496344"
+            },
+            "exif": {
+              "Time": "1791679559"
+            }
+          },
+          {
+            "type": "text",
+            "text": "staff deleted all the old posts so now this is the only thing we're allowed to see"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "830136209276829696"
+        },
+        "blog": {
+          "name": "wizard-at-large",
+          "title": "Torvin the Green, Wizard-At-Large",
+          "description": "<p>Are you plagued by that pesky warlock? Trapped in The Mind Orb? Did a potion make all your bones fall out - again? Has the chanting finally ceased, only to come back louder and more dramatic? Send me an ask, and I’ll see if I can help. </p>",
+          "url": "https://www.tumblr.com/blog/view/wizard-at-large",
+          "uuid": "t:ZWUy6_b5hAJqI2luK_MgdA",
+          "updated": 1796766634,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/aa431ca4f0b134f37c9e8f4590fb5912/a291d32b86c9e21a-95/s512x512u_c1/e709380a15a97efdb6a2708aabf964ed013e3c64.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/aa431ca4f0b134f37c9e8f4590fb5912/a291d32b86c9e21a-95/s200x200u_c1/82bd753cd3c7061a182be9203b756cab370a92d4.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/aa431ca4f0b134f37c9e8f4590fb5912/a291d32b86c9e21a-95/s128x128u_c1/83a2c95dad07e4af842f42cb469600d2d4bcd56c.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/aa431ca4f0b134f37c9e8f4590fb5912/a291d32b86c9e21a-95/s96x96u_c1/8c654869b52966730f7622e59eca647c487e9784.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/aa431ca4f0b134f37c9e8f4590fb5912/a291d32b86c9e21a-95/s64x64u_c1/266579c60c52c3f2e08474e5f6c7cdce9d02f560.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      }
+    ]
   },
   {
     "id": "830138578487181312",
@@ -809878,7 +813419,22 @@
           "source": "tumblr"
         },
         "created_at": "2026-10-14 03:17:42 GMT",
-        "timestamp": 1791947862
+        "timestamp": 1791947862,
+        "results": {
+          "489a55ab-4ed2-41db-9271-ca1f7b89f385": 1298,
+          "b3cd36d1-c6d2-40b5-8e4b-463202a3c379": 367,
+          "2e9aca23-c2e0-4db2-bac9-d9d354504f8a": 191,
+          "9bd84dc4-445d-4efc-b2f4-9f6a7d1a9a39": 214,
+          "caa112c8-0403-4cb8-9311-bcd6d5e562a5": 74,
+          "b3b6afbd-bbd2-45c2-9a6d-1fe769764497": 155,
+          "de928d85-ff37-41b6-aeb1-d3bd05f1bc48": 123,
+          "5fc7544f-bc96-42a3-8cdc-444a1e97ca1b": 84,
+          "9ced2629-3c20-4e28-a447-51f8e472fb69": 262,
+          "ab6965ca-9155-4c08-8133-f8e7b4882b94": 193,
+          "503eef26-ac37-497a-ae11-59caec606545": 271,
+          "241251f9-42f9-4c75-83a4-441eb9b823a4": 197
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -810241,6 +813797,78 @@
     "trail": []
   },
   {
+    "id": "830570674870484992",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1792093920,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/830570674870484992",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "AWAWA"
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "awawa"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "830570557753917440"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
     "id": "830585668697817088",
     "blog": "the-muppet-joker",
     "timestamp": 1792108219,
@@ -810257,6 +813885,309 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "830597303530340352",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1792119315,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/830597303530340352",
+    "tags": [],
+    "content": [],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "common water bottle brands",
+            "subtype": "heading1"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "830591625855205376"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "common water bittle brands blue label"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "830591912147828736"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "desani water bottel"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "830595769249759232"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "830598470121537536",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1792120428,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/830598470121537536",
+    "tags": [
+      "gordiacea",
+      "dui",
+      "drunk driving",
+      "driving while intoxicated",
+      "under the influence",
+      "alcohol",
+      "drinking",
+      "DUI WORLD"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "IN DUI WORLD THEY CASUALLY REFER TO BEING PULLED OVER FOR DRIVING WHILE INTOXICATED AS \"CATCHING A DOOEY\"",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 105,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "830598682048118784",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1792120630,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/830598682048118784",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "IN DUI WORLD YOUR CAR DOESN'T START UNTIL YOURE AT >.08",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 55,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "IN DUI WORLD THEY CASUALLY REFER TO BEING PULLED OVER FOR DRIVING WHILE INTOXICATED AS \"CATCHING A DOOEY\"",
+            "subtype": "heading1",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 105,
+                "hex": "#7c5cff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "830598470121537536"
+        },
+        "blog": {
+          "name": "gordon-gordiacea",
+          "title": "WORM KING, BABY!",
+          "description": "",
+          "url": "https://www.tumblr.com/blog/view/gordon-gordiacea",
+          "uuid": "t:S6VWiSo96nNbBU5nVDB9VA",
+          "updated": 1795576852,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s512x512u_c1/7674a006aca39d891f2f2117cf5e3af3393edd18.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s200x200u_c1/dad65ab439bc49306f2548c8a6294f3243414774.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s128x128u_c1/3a8ad845fb555e2b6e7a5656c06c24cf2914223c.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s96x96u_c1/0921742f5daa8a54643a5d31241ea38b5aa38680.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s64x64u_c1/bae7d80fcd22450b9ffd5ad6158676a463e7ab29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
   },
   {
     "id": "830654706144706560",
@@ -811437,6 +815368,103 @@
       }
     ],
     "layout": [],
+    "trail": []
+  },
+  {
+    "id": "831019834472005632",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1792522272,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/831019834472005632",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "Which piece of furniture in your home do you suspect of holding a position of quiet authority?"
+      },
+      {
+        "type": "text",
+        "text": "DEFINITELY GOTTA BE THE MITT ROMNEY CHIA PET",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 44,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "type": "ask",
+        "blocks": [
+          0
+        ],
+        "attribution": {
+          "type": "blog",
+          "url": "https://ms-amelia-britannica.tumblr.com/",
+          "blog": {
+            "name": "ms-amelia-britannica",
+            "title": "Ms Amelia Britannica",
+            "description": "the girl, the meme, the UK goth patriot queen, in the fandom scene. this is my moodboard. amelia, gothic aesthetic, british culture and history, things that take my fancy.",
+            "url": "https://ms-amelia-britannica.tumblr.com/",
+            "uuid": "t:KHLln41T1uUylUaP_650uw",
+            "updated": 1795096238,
+            "avatar": [
+              {
+                "width": 512,
+                "height": 512,
+                "url": "https://64.media.tumblr.com/22c4acd7b20cb9849f11bfe6aa7210dc/ef4a5d881ad650a2-46/s512x512u_c1/045122ad199c1e94d0789de4233260320c6b4432.jpg",
+                "accessories": []
+              },
+              {
+                "width": 200,
+                "height": 200,
+                "url": "https://64.media.tumblr.com/22c4acd7b20cb9849f11bfe6aa7210dc/ef4a5d881ad650a2-46/s200x200u_c1/5c9df3b7153a0cd968cd03c39b6ff8199f59aa1e.jpg",
+                "accessories": []
+              },
+              {
+                "width": 128,
+                "height": 128,
+                "url": "https://64.media.tumblr.com/22c4acd7b20cb9849f11bfe6aa7210dc/ef4a5d881ad650a2-46/s128x128u_c1/30cadf96ca3f0ede747b6313e84c141a9527e706.jpg",
+                "accessories": []
+              },
+              {
+                "width": 96,
+                "height": 96,
+                "url": "https://64.media.tumblr.com/22c4acd7b20cb9849f11bfe6aa7210dc/ef4a5d881ad650a2-46/s96x96u_c1/ab1956937d2bc61f4b1db2442b3b27b4e133bf5b.jpg",
+                "accessories": []
+              },
+              {
+                "width": 64,
+                "height": 64,
+                "url": "https://64.media.tumblr.com/22c4acd7b20cb9849f11bfe6aa7210dc/ef4a5d881ad650a2-46/s64x64u_c1/8ebc17b2bd4fdce69a699ed373cd947bac084940.jpg",
+                "accessories": []
+              }
+            ],
+            "tumblrmart_accessories": {},
+            "can_show_badges": true
+          }
+        }
+      },
+      {
+        "type": "rows",
+        "display": [
+          {
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "blocks": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
     "trail": []
   },
   {
@@ -813462,6 +817490,24 @@
     ]
   },
   {
+    "id": "832040612980228096",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1793495762,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/832040612980228096",
+    "tags": [
+      "I WANT YOU IN MY ROOM"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "B00M BOOM BOOM BOOM",
+        "subtype": "heading1"
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "832216506702217216",
     "blog": "the-muppet-joker",
     "timestamp": 1793663508,
@@ -813566,6 +817612,217 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "832218293258665984",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1793665211,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/832218293258665984",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "MY OLD MENTOR, RETURNED IN GLORY! HOW DOES LIFE TREAT YOU NOW, OLD CHUM?",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 72,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Welcome to my Mind Palace...",
+            "subtype": "heading1"
+          },
+          {
+            "type": "text",
+            "text": "Hello intrepid traveler, and welcome to my sanctuary. Come for the epic burns, stay for the philosophy, for all are welcome here to shelter from the irrational hordes of Tumblr.com. "
+          },
+          {
+            "type": "text",
+            "text": "That being said, I do have rules and you WILL obey them, lest I banish you from my blog to the deepest pits of the astral plane!!!"
+          },
+          {
+            "type": "text",
+            "text": "DNI:",
+            "subtype": "heading1"
+          },
+          {
+            "type": "text",
+            "text": "Homophobes",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Transphobes",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Racists",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Bigots",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Straights ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Irrationals ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Pro-Shippers",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Metalheads",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "\"Scene\" whatever that is",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Anti-Shippers",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Homestuck kins",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Frogs",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Clowns",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Terfs",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Conservatives ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "People who don't read ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Gacha players",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "The voices ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Nintendo fans",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Other Statler kins",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Trolls",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "If you do not fit into these categories you may have the privilege of following me, but understand I can revoke this right at any time. "
+          },
+          {
+            "type": "text",
+            "text": "And if you are among the BANNED groups, and still gaze upon my paradise uninvited, I WILL find you and I WILL kill you dead with my mind beams!!! "
+          },
+          {
+            "type": "text",
+            "text": "pls enjoy my blog :)"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "832217690957594624"
+        },
+        "blog": {
+          "name": "statleragainstposers",
+          "title": "Glimpse the face of Genius",
+          "description": "He / Him (duh) | Physically 20, mentally ageless | Here to expose the LIARS of Tumblr.com",
+          "url": "https://www.tumblr.com/blog/view/statleragainstposers",
+          "uuid": "t:Yd7czT7vlrgBLbvATlP8EA",
+          "updated": 1794360025,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s512x512u_c1/c51103e0c3e86e3dfe47f2016570e3d06872ea60.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s200x200u_c1/4cd0de945ff60679820327478da19d996c7cde43.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s128x128u_c1/e04cba2180c8ccecfaf25706300170eb88230fe0.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s96x96u_c1/9915ba14a2832ecf14da5200acd5b2b476ea153e.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s64x64u_c1/40cba246ce27514fa5fb829be86349213341ac29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
   },
   {
     "id": "832218455023468544",
@@ -813855,6 +818112,44 @@
     "trail": []
   },
   {
+    "id": "832276736006848512",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1793720947,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/832276736006848512",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "JUST VOTED!",
+        "subtype": "heading1",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 11,
+            "hex": "#7c5cff"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "IT'S ENTIRELY POSSIBLE I COULD JUST USE MY WORM POWERS TO RIG THE ELECTION, BUT I'M TAKING A HANDS-OFF APPROACH TO HUMAN SCUM!!!",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 128,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "832285814577872896",
     "blog": "the-muppet-joker",
     "timestamp": 1793729605,
@@ -813907,6 +818202,341 @@
       }
     ],
     "trail": []
+  },
+  {
+    "id": "832318666913857536",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1793760935,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/832318666913857536",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "GOT BETTER",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 10,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Welcome to my Mind Palace...",
+            "subtype": "heading1"
+          },
+          {
+            "type": "text",
+            "text": "Hello intrepid traveler, and welcome to my sanctuary. Come for the epic burns, stay for the philosophy, for all are welcome here to shelter from the irrational hordes of Tumblr.com. "
+          },
+          {
+            "type": "text",
+            "text": "That being said, I do have rules and you WILL obey them, lest I banish you from my blog to the deepest pits of the astral plane!!!"
+          },
+          {
+            "type": "text",
+            "text": "DNI:",
+            "subtype": "heading1"
+          },
+          {
+            "type": "text",
+            "text": "Homophobes",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Transphobes",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Racists",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Bigots",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Straights ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Irrationals ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Pro-Shippers",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Metalheads",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "\"Scene\" whatever that is",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Anti-Shippers",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Homestuck kins",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Frogs",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Clowns",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Terfs",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Conservatives ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "People who don't read ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Gacha players",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "The voices ",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Nintendo fans",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Other Statler kins",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "Trolls",
+            "subtype": "unordered-list-item"
+          },
+          {
+            "type": "text",
+            "text": "If you do not fit into these categories you may have the privilege of following me, but understand I can revoke this right at any time. "
+          },
+          {
+            "type": "text",
+            "text": "And if you are among the BANNED groups, and still gaze upon my paradise uninvited, I WILL find you and I WILL kill you dead with my mind beams!!! "
+          },
+          {
+            "type": "text",
+            "text": "pls enjoy my blog :)"
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "832217690957594624"
+        },
+        "blog": {
+          "name": "statleragainstposers",
+          "title": "Glimpse the face of Genius",
+          "description": "He / Him (duh) | Physically 20, mentally ageless | Here to expose the LIARS of Tumblr.com",
+          "url": "https://www.tumblr.com/blog/view/statleragainstposers",
+          "uuid": "t:Yd7czT7vlrgBLbvATlP8EA",
+          "updated": 1794360025,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s512x512u_c1/c51103e0c3e86e3dfe47f2016570e3d06872ea60.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s200x200u_c1/4cd0de945ff60679820327478da19d996c7cde43.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s128x128u_c1/e04cba2180c8ccecfaf25706300170eb88230fe0.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s96x96u_c1/9915ba14a2832ecf14da5200acd5b2b476ea153e.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s64x64u_c1/40cba246ce27514fa5fb829be86349213341ac29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "MY OLD MENTOR, RETURNED IN GLORY! HOW DOES LIFE TREAT YOU NOW, OLD CHUM?",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 72,
+                "hex": "#7c5cff"
+              }
+            ]
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "832218293258665984"
+        },
+        "blog": {
+          "name": "gordon-gordiacea",
+          "title": "WORM KING, BABY!",
+          "description": "",
+          "url": "https://www.tumblr.com/blog/view/gordon-gordiacea",
+          "uuid": "t:S6VWiSo96nNbBU5nVDB9VA",
+          "updated": 1795576852,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s512x512u_c1/7674a006aca39d891f2f2117cf5e3af3393edd18.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s200x200u_c1/dad65ab439bc49306f2548c8a6294f3243414774.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s128x128u_c1/3a8ad845fb555e2b6e7a5656c06c24cf2914223c.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s96x96u_c1/0921742f5daa8a54643a5d31241ea38b5aa38680.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/6d6446df21646b7e461337c26d9d8e24/20a4ccb34e8ef097-3f/s64x64u_c1/bae7d80fcd22450b9ffd5ad6158676a463e7ab29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "I am suffering the ills of late stage capitalism in a centre of indoctrination, but alas, I persist. "
+          },
+          {
+            "type": "text",
+            "text": "Also I thought you died or something. "
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "832314122511237120"
+        },
+        "blog": {
+          "name": "statleragainstposers",
+          "title": "Glimpse the face of Genius",
+          "description": "He / Him (duh) | Physically 20, mentally ageless | Here to expose the LIARS of Tumblr.com",
+          "url": "https://www.tumblr.com/blog/view/statleragainstposers",
+          "uuid": "t:Yd7czT7vlrgBLbvATlP8EA",
+          "updated": 1794360025,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s512x512u_c1/c51103e0c3e86e3dfe47f2016570e3d06872ea60.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s200x200u_c1/4cd0de945ff60679820327478da19d996c7cde43.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s128x128u_c1/e04cba2180c8ccecfaf25706300170eb88230fe0.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s96x96u_c1/9915ba14a2832ecf14da5200acd5b2b476ea153e.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/4a91c63af51a6b1b51e48a1eab43bff1/05373dfe5c19a0c7-c7/s64x64u_c1/40cba246ce27514fa5fb829be86349213341ac29.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": false
+        }
+      }
+    ]
   },
   {
     "id": "832335263295520768",
@@ -815390,7 +820020,12 @@
           "source": "tumblr"
         },
         "created_at": "2026-11-07 07:16:05 GMT",
-        "timestamp": 1794035765
+        "timestamp": 1794035765,
+        "results": {
+          "56191a99-fc70-4e1f-8b18-d3a41644cc71": 32,
+          "277b035d-29e3-48db-80e4-68adf39d54cb": 25
+        },
+        "results_checked": true
       }
     ],
     "layout": [],
@@ -815463,7 +820098,12 @@
               "source": "tumblr"
             },
             "created_at": "2026-11-07 07:15:25 GMT",
-            "timestamp": 1794035725
+            "timestamp": 1794035725,
+            "results": {
+              "79c03064-a0f6-48de-b7c0-77fa1fffffea": 44,
+              "1c2e9f75-8261-48ff-a56b-e67bbfb2a4e0": 14
+            },
+            "results_checked": true
           }
         ],
         "layout": [],
@@ -816479,6 +821119,215 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "832779669170421760",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1794200581,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/832779669170421760",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "THAT'S GREAT! I WREAKED UTTER HAVOC ON THE ECOSYSTEM AND MOST OF MY CULTIVATED SUBSPECIES DIED OUT. I AM REDUCED TO ONE BODY BUT IT'S PRETTY ALRIGHT. I'VE TAKEN UP \"MECHANICS\" RECENTLY. I AM GLAD YOU ARE STILL ALIVE. WIZARDS HAVE A RIGHT RATE OF DEATH FROM dui AND OTHER ACCIDENTS, SO I WAS WORRIED FOR A WHILE... BUT I KNOW YOU WOULDN'T DRINK AND FLY",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 351,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "SUP BUD ITS BEEN A WHILE. HOWS WIZARD LIFE TREATING YA?",
+            "formatting": [
+              {
+                "type": "color",
+                "start": 0,
+                "end": 55,
+                "hex": "#7c5cff"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "GORDON???? OH MY GOD HIII IT HAS BEEN A WHILE. IVE BEEN MOSTLY BAD BUT RIGHT NOW IM GOOD!!!"
+          }
+        ],
+        "layout": [
+          {
+            "type": "ask",
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "type": "rows",
+            "display": [
+              {
+                "blocks": [
+                  0
+                ]
+              },
+              {
+                "blocks": [
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "post": {
+          "id": "832747820890177536"
+        },
+        "blog": {
+          "name": "fungus-of-death",
+          "title": "BLUEPRINT AND FACADE",
+          "description": "Mavis, adult, any pronouns",
+          "url": "https://www.tumblr.com/blog/view/fungus-of-death",
+          "uuid": "t:wEbfImen7RqGNjzulww7Yw",
+          "updated": 1796519636,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/c3c84a5dd43a0ebb605327d72c9ea087/eab1a6efa1977f71-70/s512x512u_c1/68ff8ba3f58a2cb83fac94e33f44e11e9efa8c5d.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/c3c84a5dd43a0ebb605327d72c9ea087/eab1a6efa1977f71-70/s200x200u_c1/197d19521c1cbb962cee7c27fe02103d73804062.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/c3c84a5dd43a0ebb605327d72c9ea087/eab1a6efa1977f71-70/s128x128u_c1/32af740f653911a6b04f40b975bcbffce67e9f99.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/c3c84a5dd43a0ebb605327d72c9ea087/eab1a6efa1977f71-70/s96x96u_c1/2c46913a407cb8a9f6d6675c871885b799ddbb64.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/c3c84a5dd43a0ebb605327d72c9ea087/eab1a6efa1977f71-70/s64x64u_c1/b308523893923a7c5c33a36fa2038f710d78d845.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "832779686292668416",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1794200598,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/832779686292668416",
+    "tags": [],
+    "content": [],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Fuck Michigan"
+          },
+          {
+            "type": "text",
+            "text": "i dont want to??"
+          }
+        ],
+        "layout": [
+          {
+            "type": "ask",
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "type": "rows",
+            "display": [
+              {
+                "blocks": [
+                  0
+                ]
+              },
+              {
+                "blocks": [
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "post": {
+          "id": "832779651607904256"
+        },
+        "blog": {
+          "name": "lifedoesntdiscriminate",
+          "title": "between the sinners and the saints",
+          "description": "Milton. he/they/it. only 21 but my mind is older. accidentally deleted my blog :(",
+          "url": "https://lifedoesntdiscriminate.tumblr.com/",
+          "uuid": "t:qBsYosKslzn-PILM76RS-Q",
+          "updated": 1795998483,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s512x512u_c1/a1c7df7c73ee9aacc9e4eb166eaf081ad2dab333.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s200x200u_c1/888c16cfcfcb6b192d5522f4409ea3186715e3c6.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s128x128u_c1/16e11995819aa8cc97cd2517c940769c92fae23a.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s96x96u_c1/f2a9dbc953a0cc276c054d0e69d1769a5b9bb5a5.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/cd7dd1bb157905057cce6a2fce29ec0e/b1ef97a0bf86e7a5-34/s64x64u_c1/ec1071e14eff3685278f61a8985d3b2c017d08d6.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
   },
   {
     "id": "832779757186924544",
@@ -818040,6 +822889,57 @@
       }
     ],
     "layout": [],
+    "trail": []
+  },
+  {
+    "id": "833105205378842624",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1794511037,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/833105205378842624",
+    "tags": [
+      "gordiacea"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "Dude is Milton melting?"
+      },
+      {
+        "type": "text",
+        "text": "MELTING? DON'T THINK SO, IT SEEMS PRETTY CORPOREAL. MENTALLY? PROBABLY. CHRONIC PAIN ISN'T TAKEN SERIOUSLY BY A LOT OF HIS... UH, OLD FAMILY...",
+        "formatting": [
+          {
+            "type": "color",
+            "start": 0,
+            "end": 143,
+            "hex": "#7c5cff"
+          }
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "type": "ask",
+        "blocks": [
+          0
+        ]
+      },
+      {
+        "type": "rows",
+        "display": [
+          {
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "blocks": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
     "trail": []
   },
   {
@@ -824729,6 +829629,41 @@
     ]
   },
   {
+    "id": "833775705049432064",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1795150475,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/833775705049432064",
+    "tags": [
+      "gordiacea",
+      "HOT TUNES",
+      "BIG MUSIC",
+      "GHOSTBUSTERS"
+    ],
+    "content": [
+      {
+        "type": "text",
+        "text": "RAY PURGATORY JUNIOR",
+        "subtype": "heading1"
+      },
+      {
+        "type": "audio",
+        "provider": "tumblr",
+        "url": "https://64.media.tumblr.com/857db13054885c78e3a01ff710177d4f/0c3f358000243f68-8e/cf11c152c4f9465dbd9f466993eff6668fae0580.mp3",
+        "title": "RAY PURGATORY JUNIOR",
+        "artist": "RAY PURGATORY JUNIOR",
+        "album": "RAY PURGATORY JUNIOR",
+        "media": {
+          "media_key": "857db13054885c78e3a01ff710177d4f:95f0b8225f23c607-57",
+          "type": "audio/mpeg",
+          "url": "https://media.edith.mom/833775705049432064/65276ef6991db436.mp3",
+          "original_url": "https://64.media.tumblr.com/857db13054885c78e3a01ff710177d4f/95f0b8225f23c607-57/dca588845d54833150d4fe6b030adcc3bc77a778.mp3"
+        }
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
     "id": "833775808031162368",
     "blog": "lifedoesntdiscriminate",
     "timestamp": 1795150573,
@@ -827378,6 +832313,29 @@
         ]
       }
     ],
+    "trail": []
+  },
+  {
+    "id": "834222793120972800",
+    "blog": "gordon-gordiacea",
+    "timestamp": 1795576851,
+    "url": "https://www.tumblr.com/blog/view/gordon-gordiacea/834222793120972800",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "AHH",
+        "formatting": [
+          {
+            "type": "link",
+            "start": 0,
+            "end": 3,
+            "url": "https://www.youtube.com/watch?v=ZA7_pnfeceE"
+          }
+        ]
+      }
+    ],
+    "layout": [],
     "trail": []
   },
   {
