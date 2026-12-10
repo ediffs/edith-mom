@@ -12,7 +12,7 @@ const BLOGS = [
   "the-muppet-joker", "mydarlingathena", "minuseyes",
   "lifedoesntdiscriminate", "sarasometimes", "errrrorsans404",
   "chronicallychthonic", "brotherkit", "marsha-landlord",
-  "alternativestudio20", "consciousgordiacea"
+  "alternativestudio20", "gordon-gordiacea"
 ];
 
 export const API_KEY = process.env.TUMBLR_API_KEY;
