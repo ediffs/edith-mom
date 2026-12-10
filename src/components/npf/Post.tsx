@@ -17,7 +17,7 @@ export function Post({ post }: { post: PostData }) {
     <article className="pb-3 post" id={`post-${post.id}`}>
       <header>
         <strong className="text-[#f4ecd6] dark:text-[#f4ecd6]">{post.blog}</strong>
-        <Link href={`https://www.tumblr.com/${post.blog}/${post.id}`} target="_blank">
+        <Link href={post.url} target="_blank">
           <time dateTime={new Date(post.timestamp * 1000).toISOString()} className="text-gray-400"> {dateFmt.format(post.timestamp * 1000)}</time>
         </Link>
       </header>
@@ -42,7 +42,7 @@ export function Post({ post }: { post: PostData }) {
             const slug = tagSlug(t);
             return slug
               ? <Link key={t} href={`/archives/${slug}`}> #{t}</Link>
-              : <span key={t}> #{t}</span>;      // tags like "." or emoji-only get no page
+              : <span key={t}> #{t}</span>
           })}
         </footer>
           )}

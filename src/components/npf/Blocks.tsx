@@ -4,6 +4,7 @@ import { TextBlock } from "./TextBlock";
 import Image from "next/image";
 import { Poll } from "./Poll";
 import { Ask } from "./Ask";
+import { HtmlBlock } from "./HtmlBlock";
 
 function ImageBlock({ block }: { block: Block }) {
   const m = block.media?.[0];
@@ -65,6 +66,7 @@ function SingleBlock({ block }: { block: Block }) {
     case "audio":
     case "video": return <MediaBlock block={block} />;
     case "poll": return <Poll block={block} />;
+    case "html": return <HtmlBlock block={block} />;
     default:
       if (process.env.NODE_ENV !== "production") console.warn("unhandled NPF block", block.type);
       return null;

@@ -7,7 +7,7 @@ export type Arc = {
   slug: string;
   title: string;
   description?: string;
-  start: string; // ISO date, inclusive
+  start?: string; // ISO date, inclusive
   end?: string;  // omit on the current, still-running arc
   resource?: Resource
 };
@@ -28,7 +28,8 @@ export const arcs: Arc[] = [
   { slug: "applejack-vore", title: "Applejack Vore Pilgrimage", start: "2024-11-01", end: "2024-12-01", description: "Kermit begins regenerating his kintypes after losing them at the Monastery, before embarking on a great pilgrimage.", resource: {name: "u/ThrowawayWeirdNephew - Thanksgiving", link: "https://www.reddit.com/user/ThrowawayWeirdNephew/comments/1h5eb5o/thanksgiving/"} },
   { slug: "kfc", title: "KFC Assistant Manager", start: "2024-12-07", end: "2025-01-17", description: "Kermit becomes an Assistant Manager at KFC." },
   // { slug: "ohio-apartment-i", title: "Ohio Apartment", start: "2025-01-18", end: "2025-06-09", description: "Wanting to reconnect with his Ohio polycule, Kermit moves to an apartment in Ohio, where he forms interesting connections with his landlord and fellow tenants." }, // 25
-  // { slug: "muppet-superhell", title: "Muppet Superhell", start: "2025-07-08", end: "2025-08-16", description: "After being defeated by Mr. Strange in the duel at Dashcon 2, Kermit is canonically killed and sent to Muppet Superhell, the 10th ring of hell constructed just for him." },
+  // { slug: "mourning", title: "Mourning", start: "2025-07-08", end: "2025-08-16", description: "The world mourns for Kermit following his canonical death at Dashcon 2 during his duel with Mr. Strange.", resource: { name: "Muppet Joker Vs Strange Æons Fight", link: "https://www.youtube.com/watch?v=oSHQVnsWdPc"} },
+  { slug: "superhell", title: "Muppet Superhell", description: "Kermit dies and goes to hell.", resource: { name: "Muppet Superhell (Tumblr Community)", link: "https://www.tumblr.com/communities/muppet-superhell"} },
   // { slug: "norman-light", title: "Norman Light", start: "2025-08-17", end: "2026-06-19", description: "After realizing that posting on the Muppet Joker blog is putting continuous strain on his marriage, Norman Light, author of the blog, decides to step away." },
   { slug: "jessica-right", title: "Jessica Right", start: "2026-09-09", end: "2026-11-10", description: "Author reveal! 21-year old Jessica Right is a regular nursing student. By her account, she's \"just a girl\", but upon closer inspection she may be something even worse." },
   { slug: "he's-back", title: "He's Back", start: "2026-11-23", description: "The Muppet Joker as we know them is back. The truth behind The Croakerverse's various plot threads will be revealed." }
