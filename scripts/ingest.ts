@@ -15,19 +15,20 @@ const BLOGS = [
   "alternativestudio20", "consciousgordiacea"
 ];
 
-const API_KEY = process.env.TUMBLR_API_KEY;
+export const API_KEY = process.env.TUMBLR_API_KEY;
 if (!API_KEY) throw new Error("unset api key");
 
 const POSTS_FILE = path.join("data", "posts.json");
 
 // media goes to a cloudflre r2 bucket, uploaded with wrangler.
-// wrangler needs to be logged in (npx wrangler login) // or export CLOUDFLARE_API_TOKEN & CLOUDFLARE_ACCOUNT_ID
+// wrangler needs to be logged in (npx wrangler login)
+// or export CLOUDFLARE_API_TOKEN & CLOUDFLARE_ACCOUNT_ID
 const R2_BUCKET = process.env.R2_BUCKET ?? "archive-media";
-const MEDIA_BASE_URL = (process.env.MEDIA_BASE_URL ?? "").replace(/\/+$/, "");   // e.g. https://media.yourdomain.com
+const MEDIA_BASE_URL = (process.env.MEDIA_BASE_URL ?? "").replace(/\/+$/, "");
 if (!MEDIA_BASE_URL) throw new Error("unset MEDIA_BASE_URL");
 const STAGING_DIR = ".media-staging";
 const PAGE_SIZE = 20; // API max
-const DELAY_MS = 300;
+export const DELAY_MS = 300;
 
 // ids excluded manually
 const EXCLUDE_FILE = path.join("data", "exclude.json");
