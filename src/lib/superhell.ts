@@ -37,5 +37,5 @@ function load(): Post[] {
 
 export function getSuperhellPage() {
   const all = load();
-  return { page: 1, pageCount: 1, total: all.length, posts: all };
+  return { page: 1, pageCount: 1, total: all.length, posts: all, nextArc: {slug: "norman-light", title: "Norman Light"} };
 }
