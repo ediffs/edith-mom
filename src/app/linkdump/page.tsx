@@ -36,6 +36,16 @@ export default function Linkdump() {
               </Link>
               &nbsp;– My friend Dexter&apos;s blog and curated nonsense.
             </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://jjanzen.ca"}
+              >
+                jjanzen.ca
+              </Link>
+              &nbsp;– My friend Jane&apos;s website.
+            </li>
           </ul>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
             Important YouTubers
@@ -99,7 +109,7 @@ export default function Linkdump() {
               >
                 Drew Gooden
               </Link>
-              &nbsp;–Commentary, origin of my sense of humour.
+              &nbsp;– Commentary, origin of my sense of humour.
             </li>
             <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
               <Link

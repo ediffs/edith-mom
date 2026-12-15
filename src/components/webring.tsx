@@ -33,7 +33,7 @@ export default async function Webring() {
           <svg width="22px" height="22px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="stroke-[#ff99c9] hover:stroke-cyan-400 active:stroke-cyan-400">
           <g id="SVGRepo_bgCarrier" strokeWidth="0"/>
           <g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"/>
-          <g id="SVGRepo_iconCarrier"> <path d="M13 8L9 12M9 12L13 16M9 12H21M19.4845 7C17.8699 4.58803 15.1204 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21C15.1204 21 17.8699 19.412 19.4845 17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> </g>
+          <g id="SVGRepo_iconCarrier"> <path d="M13 8L9 12M9 12L13 16M9 12H21M19.4845 7C17.8699 4.58803 15.1204 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21C15.1204 21 17.8699 19.412 19.4845 17" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/> </g>
           </svg>
         </Link>
         <h2 className="text-[#ff99c9] py-2 px-2 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">
