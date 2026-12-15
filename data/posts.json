@@ -12360,79 +12360,6 @@
     ]
   },
   {
-    "id": "742252302045528064",
-    "blog": "the-muppet-joker",
-    "timestamp": 1707866956,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/742252302045528064",
-    "tags": [
-      "the darkness runs deep",
-      "the madness...",
-      "dark kermit",
-      "evil muppet",
-      "joker"
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "no longer asking what’s wrong with me i don’t believe  i care to know"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "739552930385084417"
-        },
-        "blog": {
-          "name": "greeniery",
-          "title": "out in the garden there’s half of a heaven",
-          "description": "<p>greenie, 31, she/they</p><p>be niceys - minors DNI 18+</p><p>pls don’t share my posts on other platforms</p>",
-          "url": "https://www.tumblr.com/blog/view/greeniery",
-          "uuid": "t:fhqWClUCqeioeWHLdcCb6g",
-          "updated": 1795622633,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/e3767b27fa39bb5983fc1c052758d110/0abff67b874e13bd-29/s512x512u_c1/e03bc814510eef9be2782faccfa132739a4aa342.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/e3767b27fa39bb5983fc1c052758d110/0abff67b874e13bd-29/s200x200u_c1/aa890823f53a0f826eb53c430dbec872483b0c3a.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/e3767b27fa39bb5983fc1c052758d110/0abff67b874e13bd-29/s128x128u_c1/8e0c6da260da0a19e9800191ec3797840bb4b999.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/e3767b27fa39bb5983fc1c052758d110/0abff67b874e13bd-29/s96x96u_c1/0b560af8414930681a1d7622cd0b33c03302951b.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/e3767b27fa39bb5983fc1c052758d110/0abff67b874e13bd-29/s64x64u_c1/9a71b87e7f81a9fced81070260e207b113c030d7.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
     "id": "742252411075313664",
     "blog": "the-muppet-joker",
     "timestamp": 1707867060,
@@ -12793,89 +12720,6 @@
           "can_show_badges": false,
           "active": false,
           "show_follow_action": false
-        }
-      }
-    ]
-  },
-  {
-    "id": "742255302170345472",
-    "blog": "the-muppet-joker",
-    "timestamp": 1707869817,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/742255302170345472",
-    "tags": [
-      "fuck you ernie",
-      "you get what you fucking deserve!",
-      "evil muppet",
-      "bullshit society"
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "4d7c5a5825aa97af66b5f5970ec6226d:98a9a3388b13493b-b3",
-                "type": "image/png",
-                "width": 1125,
-                "height": 994,
-                "url": "https://media.edith.mom/742255302170345472/cfaa18781b6d0863.png",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/4d7c5a5825aa97af66b5f5970ec6226d/98a9a3388b13493b-b3/s1280x1920/1b24cc9032b95e93b8056177c07b9cbb022adfc4.png"
-              }
-            ],
-            "colors": {
-              "c0": "fdfdfd",
-              "c1": "000000",
-              "c2": "01431b",
-              "c3": "626262",
-              "c4": "362614"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "738550310131433472"
-        },
-        "blog": {
-          "name": "theoldbrewery",
-          "title": "The Old Brewery",
-          "description": "",
-          "url": "https://theoldbrewery.tumblr.com/",
-          "uuid": "t:xexz3tg8A2reOUk3jPPd2w",
-          "updated": 1795040099,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/avatar_e5bbebe241ab_512.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/avatar_e5bbebe241ab_128.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/avatar_e5bbebe241ab_96.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/avatar_e5bbebe241ab_64.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
         }
       }
     ]
@@ -13812,73 +13656,6 @@
     ]
   },
   {
-    "id": "742468647299235840",
-    "blog": "the-muppet-joker",
-    "timestamp": 1708073279,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/742468647299235840",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "the joker has been blasting circus music through the entire city for the last three days and it just won't stop"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "742063702205923328"
-        },
-        "blog": {
-          "name": "anormalkidingotham",
-          "title": "just a normal kid trying to live in gotham",
-          "description": "i'm just a regular teenager sharing their life in gotham city\nit's not as bad as people make it out to be\nmost of the time",
-          "url": "https://anormalkidingotham.tumblr.com/",
-          "uuid": "t:ml9ZkLNjHUCFBDN9RVVY1g",
-          "updated": 1714077117,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/5af5455b5026ffa0d9de322534ebc745/8e1ff93fca3347a9-51/s512x512u_c1/ded006358bafe52ca5db1a62e022fa45c8ea0484.jpg",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/5af5455b5026ffa0d9de322534ebc745/8e1ff93fca3347a9-51/s200x200u_c1/6ffa9ecb8efb2519ce2d5a4d964fe15a382d1ca5.jpg",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/5af5455b5026ffa0d9de322534ebc745/8e1ff93fca3347a9-51/s128x128u_c1/3c270792a19b3b9b3e5a558d0835f1a10db5169c.jpg",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/5af5455b5026ffa0d9de322534ebc745/8e1ff93fca3347a9-51/s96x96u_c1/d2052639a108499e37fe2d29959b5fe758e1d5e1.jpg",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/5af5455b5026ffa0d9de322534ebc745/8e1ff93fca3347a9-51/s64x64u_c1/a81daf971bb1c3dc700ae4f6415cf8e32ebe6bc7.jpg",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
     "id": "742592410488635392",
     "blog": "the-muppet-joker",
     "timestamp": 1708191309,
@@ -14235,91 +14012,6 @@
     ],
     "layout": [],
     "trail": []
-  },
-  {
-    "id": "742679183856173056",
-    "blog": "the-muppet-joker",
-    "timestamp": 1708274062,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/742679183856173056",
-    "tags": [
-      "or other puppets...",
-      "jokermit",
-      "joker x kermit"
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "b8c81eec9688f81fc9908a0ca16d6a95:b245f8087be8ea9f-81",
-                "type": "image/png",
-                "width": 2048,
-                "height": 2048,
-                "url": "https://media.edith.mom/742679183856173056/22c240fa843368e4.png",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/b8c81eec9688f81fc9908a0ca16d6a95/b245f8087be8ea9f-81/s2048x3072/c43672c19c3fd3928a72e705e66d19d410ea3bfb.png"
-              }
-            ]
-          },
-          {
-            "type": "text",
-            "text": "Good evening "
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "742155766656548864"
-        },
-        "blog": {
-          "name": "zootsgarage",
-          "title": "🌼",
-          "description": "<p>hi, sir S speaking. You can call me Spunc/Zoot. I’m 21 I’m he him - comms open! feel free to send asks and requests 🍎 please ask about my OCs… x <a href=\"http://linktr.ee/zootallures\">linktr.ee/zootallures</a></p>",
-          "url": "https://zootsgarage.tumblr.com/",
-          "uuid": "t:HaZfhEWau-0uL77znDbV-A",
-          "updated": 1793653613,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/2b188d6d12a5e1e95dd1aab2d088ba80/6092a32ac67ae2b2-43/s512x512u_c1/3977f8e998cf1eeeed8a8977e08f0b197668e718.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/2b188d6d12a5e1e95dd1aab2d088ba80/6092a32ac67ae2b2-43/s200x200u_c1/dea8b9437b9ff964d9c6a13af917d460bbc6cdce.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/2b188d6d12a5e1e95dd1aab2d088ba80/6092a32ac67ae2b2-43/s128x128u_c1/bae71cfcef3c15743f21795f4a9547f0fac33074.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/2b188d6d12a5e1e95dd1aab2d088ba80/6092a32ac67ae2b2-43/s96x96u_c1/37ebbefb17dc88979054294c9dee24ee69e418ff.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/2b188d6d12a5e1e95dd1aab2d088ba80/6092a32ac67ae2b2-43/s64x64u_c1/096fc3fd2d12ba4d395f306400f93f4722d9a35e.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
   },
   {
     "id": "742681432876597248",
@@ -15393,52 +15085,6 @@
     "trail": []
   },
   {
-    "id": "742895540667334656",
-    "blog": "the-muppet-joker",
-    "timestamp": 1708480396,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/742895540667334656",
-    "tags": [
-      "redpilled",
-      "dark kermit",
-      "joker kermit"
-    ],
-    "content": [
-      {
-        "type": "text",
-        "text": "You are so edgy and cringe. Is your next post going to include rawr XD"
-      },
-      {
-        "type": "text",
-        "text": "\"Rawr XD\" and other immature sayings are beneath me. A simple glance at my blog should be enough to know that. The violence within me is far too dark for any uwu speak. ",
-        "subtype": "quote"
-      }
-    ],
-    "layout": [
-      {
-        "type": "ask",
-        "blocks": [
-          0
-        ]
-      },
-      {
-        "type": "rows",
-        "display": [
-          {
-            "blocks": [
-              0
-            ]
-          },
-          {
-            "blocks": [
-              1
-            ]
-          }
-        ]
-      }
-    ],
-    "trail": []
-  },
-  {
     "id": "742956132294852608",
     "blog": "the-muppet-joker",
     "timestamp": 1708538181,
@@ -15779,52 +15425,6 @@
       {
         "type": "text",
         "text": "Ha. Excellent... the thrill of being able to compel a woman to eat her computer is calming me down from the \"Mr.\" Strange incedent. Of course, I have my doubts that you actually ate your entire computer. How would you be messaging me in that case? But if you have... heh. The sharp metal pieces ypu swallowed... you fool. Internal bleeding, ever heard of it? Ha... ha.. ha. HA! HAHAHAHA (My insane clown laugh leaves you stunned as blood pools in your mouth and you collapse. Kermit looks on in glee as I go into a blood frenzy, and as I see my own violence reflected in the gleam of his plastic eyes, I cannot resist. I rush over to him, and we begin to kiss, with tongue,",
-        "subtype": "quote"
-      }
-    ],
-    "layout": [
-      {
-        "type": "ask",
-        "blocks": [
-          0
-        ]
-      },
-      {
-        "type": "rows",
-        "display": [
-          {
-            "blocks": [
-              0
-            ]
-          },
-          {
-            "blocks": [
-              1
-            ]
-          }
-        ]
-      }
-    ],
-    "trail": []
-  },
-  {
-    "id": "742996707871260672",
-    "blog": "the-muppet-joker",
-    "timestamp": 1708576877,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/742996707871260672",
-    "tags": [
-      "muppet",
-      "dark muppet",
-      "dont hug me im scared"
-    ],
-    "content": [
-      {
-        "type": "text",
-        "text": "check out “dont hug me im scared” ma dark prince"
-      },
-      {
-        "type": "text",
-        "text": "Delightful... I shall return with a review after I find where to watch/read. Hopefully this will satiate my equal thirst for muppets and carnage (both of which I potentially enjoy in a sexual sense, will ask therapist tomorrow)",
         "subtype": "quote"
       }
     ],
@@ -16251,215 +15851,6 @@
     ],
     "layout": [],
     "trail": []
-  },
-  {
-    "id": "743178369203601408",
-    "blog": "the-muppet-joker",
-    "timestamp": 1708750123,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/743178369203601408",
-    "tags": [
-      "I just watched this for the first time",
-      "finally somebody understands the depravity and violence that lurks in the minds of muppet and puppetkind",
-      "dark kermit",
-      "dark muppet"
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "171b447e37ddc3850ea31a29ea0d4f1a:4a3c3b9c82871d0b-2f",
-                "type": "image/jpeg",
-                "width": 2048,
-                "height": 1709,
-                "url": "https://media.edith.mom/743178369203601408/c61cd0e0ec55f6d9.jpg",
-                "colors": {
-                  "c0": "ffffff",
-                  "c1": "6f0c0c"
-                },
-                "original_url": "https://64.media.tumblr.com/171b447e37ddc3850ea31a29ea0d4f1a/4a3c3b9c82871d0b-2f/s2048x3072/ea0ba1cf5a59dadf8f7753bbf40deab8ef347075.jpg"
-              }
-            ],
-            "colors": {
-              "c0": "ffffff",
-              "c1": "6f0c0c"
-            }
-          },
-          {
-            "type": "text",
-            "text": "Didn’t plan to draw him a whole page but…   "
-          },
-          {
-            "type": "text",
-            "text": "[ Support me with coffee ☕ ]  ",
-            "formatting": [
-              {
-                "type": "link",
-                "start": 2,
-                "end": 24,
-                "url": "https://ko-fi.com/batasann"
-              }
-            ]
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "696761706920214528"
-        },
-        "blog": {
-          "name": "batasanart",
-          "title": "BatasanArt",
-          "description": "TH/ENG(broken)​ | OCs and OTP art | DON'T REPOST | Multifandom: Transformers, Marvel, Dispatch, Star Trek, One Piece, D&D, etc.",
-          "url": "https://batasanart.tumblr.com/",
-          "uuid": "t:-WapSWIysQ5gd6S1_UFK2A",
-          "updated": 1789236918,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/84659739af2d6fce3c71f7ff815db240/29b944792d9498e3-10/s512x512u_c1/6281a8c91648cb69225f45b7b1931a7204b6e8ff.jpg",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/84659739af2d6fce3c71f7ff815db240/29b944792d9498e3-10/s200x200u_c1/37111587837e61c3fda9676684e2a4bb466d8b32.jpg",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/84659739af2d6fce3c71f7ff815db240/29b944792d9498e3-10/s128x128u_c1/3276f91327c3b2380826ad972d828c5f33e3f702.jpg",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/84659739af2d6fce3c71f7ff815db240/29b944792d9498e3-10/s96x96u_c1/690f89245561d899b599df2ad1c465e96515ae3f.jpg",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/84659739af2d6fce3c71f7ff815db240/29b944792d9498e3-10/s64x64u_c1/0d2f8a13e67d117d2f0725b3f6d3848a14b799fc.jpg",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "743178589294428160",
-    "blog": "the-muppet-joker",
-    "timestamp": 1708750333,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/743178589294428160",
-    "tags": [
-      "dont hug me im scared",
-      "muppetsexual",
-      "joker kermit"
-    ],
-    "content": [
-      {
-        "type": "text",
-        "text": "I was very pleased with what I saw. Thank you, loyal disciple, I am now an avid fan of Don't Hug Me I Am Scared. (Therapist was unhelpful regarding previous queries and had been dealt with. Will consult pornography for answers.)",
-        "subtype": "quote"
-      }
-    ],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "check out “dont hug me im scared” ma dark prince"
-          },
-          {
-            "type": "text",
-            "text": "Delightful... I shall return with a review after I find where to watch/read. Hopefully this will satiate my equal thirst for muppets and carnage (both of which I potentially enjoy in a sexual sense, will ask therapist tomorrow)",
-            "subtype": "quote"
-          }
-        ],
-        "layout": [
-          {
-            "type": "ask",
-            "blocks": [
-              0
-            ]
-          },
-          {
-            "type": "rows",
-            "display": [
-              {
-                "blocks": [
-                  0
-                ]
-              },
-              {
-                "blocks": [
-                  1
-                ]
-              }
-            ]
-          }
-        ],
-        "post": {
-          "id": "742996707871260672"
-        },
-        "blog": {
-          "name": "the-muppet-joker",
-          "title": "I'm like the joker but a muppet",
-          "description": "He's Back.",
-          "url": "https://www.tumblr.com/blog/view/the-muppet-joker",
-          "uuid": "t:nMxNWO8RmnQnaVtIyhSYlQ",
-          "updated": 1795535939,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s512x512u_c1/fe99145d3ab217d6580a2d6df9d59ddd86797ddc.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s200x200u_c1/bd63292aea412ad3323a1cce0dcb1f6caad8e0b9.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s128x128u_c1/66372450f255ba277cd76e3488cfa10e88d09694.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s96x96u_c1/fe46d19ca29a67bc8dcb75da25ebd2aab3dcf5d6.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s64x64u_c1/4883d737c12d8dcac09e832ef58e8cc8aa89b422.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
   },
   {
     "id": "743336186197770240",
@@ -16965,61 +16356,6 @@
       }
     ],
     "layout": [],
-    "trail": []
-  },
-  {
-    "id": "743486753351041024",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709044221,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/743486753351041024",
-    "tags": [
-      "anti batjokes",
-      "snowflakes"
-    ],
-    "content": [
-      {
-        "type": "text",
-        "text": "why do you even look at the batjokes tag if you hate seeing joker with batman"
-      },
-      {
-        "type": "text",
-        "text": "you take your dni so seriously but actively interact with content you don't even like?? grow up"
-      },
-      {
-        "type": "text",
-        "text": "I enjoy giving delusional people such as yourself a much needed reality check. Sorry for spoiling your precious echo chamber and speaking the truth.",
-        "subtype": "quote"
-      }
-    ],
-    "layout": [
-      {
-        "type": "ask",
-        "blocks": [
-          0,
-          1
-        ]
-      },
-      {
-        "type": "rows",
-        "display": [
-          {
-            "blocks": [
-              0
-            ]
-          },
-          {
-            "blocks": [
-              1
-            ]
-          },
-          {
-            "blocks": [
-              2
-            ]
-          }
-        ]
-      }
-    ],
     "trail": []
   },
   {
@@ -19976,195 +19312,6 @@
     ]
   },
   {
-    "id": "744093265173905409",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709622636,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744093265173905409",
-    "tags": [
-      "flat earth",
-      "something to think about"
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "video",
-            "provider": "tumblr",
-            "url": "https://va.media.tumblr.com/tumblr_s8qwzs3HMl1zlxqpx.mp4",
-            "media": {
-              "url": "https://media.edith.mom/744093265173905409/7964df8b8ebb9146.mp4",
-              "type": "video/mp4",
-              "width": 848,
-              "height": 478,
-              "original_url": "https://va.media.tumblr.com/tumblr_s8qwzs3HMl1zlxqpx.mp4"
-            },
-            "poster": [
-              {
-                "url": "https://media.edith.mom/744093265173905409/92fb8869d7bc6dea.jpg",
-                "type": "image/jpeg",
-                "width": 848,
-                "height": 478,
-                "original_url": "https://64.media.tumblr.com/tumblr_s8qwzs3HMl1zlxqpx_frame1.jpg"
-              }
-            ],
-            "filmstrip": {
-              "url": "https://64.media.tumblr.com/previews/tumblr_s8qwzs3HMl1zlxqpx_filmstrip.jpg",
-              "type": "image/jpeg",
-              "width": 2000,
-              "height": 112
-            }
-          },
-          {
-            "type": "text",
-            "text": "Over 30 miles of zoom, Where's The Curve? "
-          },
-          {
-            "type": "text",
-            "text": "The reason you can't see things in the distance is because of what is called the \"Vanishing Point,\"  your eyes can only see so far however when you zoom in beyond the vanishing point things come into view.🤔"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "742125188787912704"
-        },
-        "blog": {
-          "name": "reality-detective",
-          "title": "Reality-Detective",
-          "description": "This is a blog to make you think outside the box, to open your eyes to reality. Ask yourself questions?",
-          "url": "https://www.tumblr.com/blog/view/reality-detective",
-          "uuid": "t:ASls-eAYlTbOM3oBLB3lEQ",
-          "updated": 1795734838,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/fb610a1186d9e8b237fe7c3a22e2018d/1432d0d44c076a95-53/s512x512u_c1/f73f31979611a0c5075d1598b8f556fc952b9b41.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/fb610a1186d9e8b237fe7c3a22e2018d/1432d0d44c076a95-53/s200x200u_c1/538460a2f17212913240e26dd894196065e68e0b.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/fb610a1186d9e8b237fe7c3a22e2018d/1432d0d44c076a95-53/s128x128u_c1/30371a7840bae71d31366bd08a4afd11f4427103.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/fb610a1186d9e8b237fe7c3a22e2018d/1432d0d44c076a95-53/s96x96u_c1/f5cac80423743885c1d9e5e72e617023989572ff.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/fb610a1186d9e8b237fe7c3a22e2018d/1432d0d44c076a95-53/s64x64u_c1/6d5a7125bce36c6bfd3b8daf885fbf48cfe080fa.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "744093378592079872",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709622744,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744093378592079872",
-    "tags": [
-      "red guy",
-      "dhmis"
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "cfb902fa1238a16a466859a57899d30a:1ced30db3a18956d-9f",
-                "type": "image/png",
-                "width": 1023,
-                "height": 1780,
-                "url": "https://media.edith.mom/744093378592079872/96106ca1e6f6ff0e.png",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/cfb902fa1238a16a466859a57899d30a/1ced30db3a18956d-9f/s1280x1920/65ac41c784323f1c55d36b593bf41bde33d3a8f9.png"
-              }
-            ]
-          },
-          {
-            "type": "text",
-            "text": "You die in a lake"
-          },
-          {
-            "type": "text",
-            "text": "I  think you drown"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "697840758594682880"
-        },
-        "blog": {
-          "name": "3v3jo",
-          "title": "EveJo",
-          "description": "<p>shitty english, 24, any pronouns</p>",
-          "url": "https://3v3jo.tumblr.com/",
-          "uuid": "t:XuVN3OibjmGHonMFO6Ta7g",
-          "updated": 1777213756,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/adaae8ebde2b0a9b4edd281f80add7dd/f4bf8e3457ac3f40-b1/s512x512u_c1/bb7155be30fa4b8cdce98394c92d022e21decbbb.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/adaae8ebde2b0a9b4edd281f80add7dd/f4bf8e3457ac3f40-b1/s200x200u_c1/8cf2fa9384aed21b4cbae65f55b079369b47acfc.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/adaae8ebde2b0a9b4edd281f80add7dd/f4bf8e3457ac3f40-b1/s128x128u_c1/eaef9993f29e9af691a18f5c55d444e68a7a1787.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/adaae8ebde2b0a9b4edd281f80add7dd/f4bf8e3457ac3f40-b1/s96x96u_c1/3647aba94655e059d8c0c3a6c2e7f95d636ef824.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/adaae8ebde2b0a9b4edd281f80add7dd/f4bf8e3457ac3f40-b1/s64x64u_c1/de0d6857c0c3d03004d0ec10be642bc2585c62f8.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
     "id": "744094115620339712",
     "blog": "the-muppet-joker",
     "timestamp": 1709623447,
@@ -20179,90 +19326,6 @@
     ],
     "layout": [],
     "trail": []
-  },
-  {
-    "id": "744137136330178560",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709664474,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744137136330178560",
-    "tags": [
-      "fictional other",
-      "self x kermit",
-      "self x joker"
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "Just a reminder that your f/os love you and would never leave you or replace you with anyone else "
-          },
-          {
-            "type": "text",
-            "text": "They love you and you alone "
-          },
-          {
-            "type": "text",
-            "text": ""
-          },
-          {
-            "type": "text",
-            "text": "Pr0ship dni",
-            "subtype": "heading1"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "743983620816060416"
-        },
-        "blog": {
-          "name": "starluvsmark-deactivated2024032",
-          "title": "F/o My Beloved",
-          "description": "<p>Pr0ship dni</p><p>Old blog: kajiiswife</p>",
-          "url": "https://www.tumblr.com/blog/view/starluvsmark-deactivated2024032",
-          "uuid": "t:e4v9_2QAO3axXbvckqcRdg",
-          "updated": 1711122709,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/133d1f512a2b626cd59820181c96b51d/8fd7cd0067007532-ff/s512x512u_c1/4863f85961ed5533aa55db1675fd65a49b548b81.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/133d1f512a2b626cd59820181c96b51d/8fd7cd0067007532-ff/s200x200u_c1/7fb83784faeb2d2cab2bdde1bf5f092fc3164381.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/133d1f512a2b626cd59820181c96b51d/8fd7cd0067007532-ff/s128x128u_c1/306f21cc39765f8934ba2ba447ef86404546073d.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/133d1f512a2b626cd59820181c96b51d/8fd7cd0067007532-ff/s96x96u_c1/d31a941d65df58ac59374ebe04aed302b5dbbc6b.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/133d1f512a2b626cd59820181c96b51d/8fd7cd0067007532-ff/s64x64u_c1/d64a63c7f40a4b5e69b80c92dd846b6336fe17ab.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": false,
-          "active": false,
-          "show_follow_action": false
-        }
-      }
-    ]
   },
   {
     "id": "744137870201290752",
@@ -20338,83 +19401,6 @@
               "width": 64,
               "height": 64,
               "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s64x64u_c1/f45803b8b8ed4ba69d458daaa8fd878b391ca5f8.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "744138152681340928",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709665444,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744138152681340928",
-    "tags": [
-      "anti harley quinn",
-      "tw joker's trauma",
-      "joker kin",
-      "kin memories"
-    ],
-    "content": [
-      {
-        "type": "text",
-        "text": "So Harley abusing her power dynamic as Joker's therapist and taking advantage of a vulnerable, mentally ill individual isn't enough for you? Fuck you."
-      }
-    ],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "The only thing that could convince me to watch another Joker movie is if Harley beats the shit out of him on camera"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "739263818275930112"
-        },
-        "blog": {
-          "name": "resistpsychicdmg",
-          "title": "",
-          "description": "<p>Mikey | 24 | Any Pronouns</p><p>Artist of Many Mediums</p><p>Current Hyperfixation(s): living a happy and peaceful life, being evil</p>",
-          "url": "https://www.tumblr.com/blog/view/resistpsychicdmg",
-          "uuid": "t:q96oUISge4rJhHpWXnuDqA",
-          "updated": 1794075630,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/1becf6fabe5f137e063d2b9b25e68daa/f06602fcc010f4e9-76/s512x512u_c1/2a009196e0758335ea4da0da6efe4048c350f47e.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/1becf6fabe5f137e063d2b9b25e68daa/f06602fcc010f4e9-76/s200x200u_c1/4b80c21409857cf47d9c4cb9d0a40d4c8d373d8a.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/1becf6fabe5f137e063d2b9b25e68daa/f06602fcc010f4e9-76/s128x128u_c1/da7fcdb892ac86ed31246631c3a4856cac1c1b93.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/1becf6fabe5f137e063d2b9b25e68daa/f06602fcc010f4e9-76/s96x96u_c1/a70f3013cf4e303c7f0f71d2e4583aa11870c3ac.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/1becf6fabe5f137e063d2b9b25e68daa/f06602fcc010f4e9-76/s64x64u_c1/bcf7bc77567e6bc6ac95c8d8a88ce67cc6c76aa1.png",
               "accessories": []
             }
           ],
@@ -21647,305 +20633,6 @@
     "trail": []
   },
   {
-    "id": "744159883878858752",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709686168,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744159883878858752",
-    "tags": [],
-    "content": [
-      {
-        "type": "text",
-        "text": "I am not a fool. I can see the watermark.",
-        "subtype": "quote"
-      }
-    ],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "Muppets cannot impregnate anyone. ",
-            "subtype": "quote"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "744158706002968576"
-        },
-        "blog": {
-          "name": "the-muppet-joker",
-          "title": "I'm like the joker but a muppet",
-          "description": "He's Back.",
-          "url": "https://www.tumblr.com/blog/view/the-muppet-joker",
-          "uuid": "t:nMxNWO8RmnQnaVtIyhSYlQ",
-          "updated": 1795535939,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s512x512u_c1/fe99145d3ab217d6580a2d6df9d59ddd86797ddc.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s200x200u_c1/bd63292aea412ad3323a1cce0dcb1f6caad8e0b9.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s128x128u_c1/66372450f255ba277cd76e3488cfa10e88d09694.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s96x96u_c1/fe46d19ca29a67bc8dcb75da25ebd2aab3dcf5d6.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s64x64u_c1/4883d737c12d8dcac09e832ef58e8cc8aa89b422.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      },
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "Then what’s this "
-          },
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "a23c4c9cae91cf90a157349fce2e560c:b559ba59218b39a1-ad",
-                "type": "image/jpeg",
-                "width": 1024,
-                "height": 681,
-                "url": "https://media.edith.mom/744159883878858752/45962642d2c472d1.jpg",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/a23c4c9cae91cf90a157349fce2e560c/b559ba59218b39a1-ad/s1280x1920/5a5fb5dd31c114ed6d908a8adb8708d4c7bbed77.jpg"
-              }
-            ],
-            "exif": {
-              "Time": "1709685379"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "744159057307418624"
-        },
-        "blog": {
-          "name": "bruciemilf",
-          "title": "/|\\ ^._.^ /|\\",
-          "description": "<p>“I don’t kill. I don’t lose, either.”</p><p>lee!! ☆ 23☆ | batfam enjoyer (derogatory) | </p><p>she/her!!</p><p> </p>",
-          "url": "https://www.tumblr.com/blog/view/bruciemilf",
-          "uuid": "t:pPNPMQpGfPk_OBexMcMfNQ",
-          "updated": 1766790026,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s512x512u_c1/db1b52b7ad14fe4b6676fd92cdf668989ba503a4.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s200x200u_c1/c21ed4fcd2948d5465090a6d24df7baed85fb03d.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s128x128u_c1/79990820530c6e81f7136091a8c06faed28955bd.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s96x96u_c1/80a931b1bc3fd4fae1447ebcc345acef9ad1a049.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s64x64u_c1/f45803b8b8ed4ba69d458daaa8fd878b391ca5f8.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": false
-        }
-      },
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "Are you stupid????"
-          },
-          {
-            "type": "text",
-            "text": "That is a stock image. You did not even hide it well at all.",
-            "subtype": "quote"
-          },
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "468cf7540264942fe9e1a2a79caecb15:c45645739f22670c-fd",
-                "type": "image/jpeg",
-                "width": 1024,
-                "height": 680,
-                "url": "https://media.edith.mom/744159883878858752/e343cd53a98ca500.jpg",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/468cf7540264942fe9e1a2a79caecb15/c45645739f22670c-fd/s1280x1920/13b51119c904111fd08e9d3ee6a8fd8d953da912.jpg"
-              }
-            ],
-            "attribution": [],
-            "exif": {
-              "Time": "1709685524"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "744159208943058944"
-        },
-        "blog": {
-          "name": "the-muppet-joker",
-          "title": "I'm like the joker but a muppet",
-          "description": "He's Back.",
-          "url": "https://www.tumblr.com/blog/view/the-muppet-joker",
-          "uuid": "t:nMxNWO8RmnQnaVtIyhSYlQ",
-          "updated": 1795535939,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s512x512u_c1/fe99145d3ab217d6580a2d6df9d59ddd86797ddc.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s200x200u_c1/bd63292aea412ad3323a1cce0dcb1f6caad8e0b9.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s128x128u_c1/66372450f255ba277cd76e3488cfa10e88d09694.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s96x96u_c1/fe46d19ca29a67bc8dcb75da25ebd2aab3dcf5d6.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/d9d28ecbabd2bf11346069b34ab1d991/0b477ec912f3a2a8-86/s64x64u_c1/4883d737c12d8dcac09e832ef58e8cc8aa89b422.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": false
-        }
-      },
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "Oops I meant to send this "
-          },
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "bcfa28cf92b3d3ac7f84dbaa3b8d1255:d5beef26216c6be1-e6",
-                "type": "image/jpeg",
-                "width": 800,
-                "height": 534,
-                "url": "https://media.edith.mom/744159883878858752/41702950e47ecabb.jpg",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/bcfa28cf92b3d3ac7f84dbaa3b8d1255/d5beef26216c6be1-e6/s1280x1920/b5e9983f3498eb161f772caecd7f617a32cf8d8e.jpg"
-              }
-            ],
-            "exif": {
-              "Time": "1709685672"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "744159363807215616"
-        },
-        "blog": {
-          "name": "bruciemilf",
-          "title": "/|\\ ^._.^ /|\\",
-          "description": "<p>“I don’t kill. I don’t lose, either.”</p><p>lee!! ☆ 23☆ | batfam enjoyer (derogatory) | </p><p>she/her!!</p><p> </p>",
-          "url": "https://www.tumblr.com/blog/view/bruciemilf",
-          "uuid": "t:pPNPMQpGfPk_OBexMcMfNQ",
-          "updated": 1766790026,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s512x512u_c1/db1b52b7ad14fe4b6676fd92cdf668989ba503a4.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s200x200u_c1/c21ed4fcd2948d5465090a6d24df7baed85fb03d.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s128x128u_c1/79990820530c6e81f7136091a8c06faed28955bd.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s96x96u_c1/80a931b1bc3fd4fae1447ebcc345acef9ad1a049.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/8770516abcc729e87d7b16e3263e4208/40efa5703bc156e3-b0/s64x64u_c1/f45803b8b8ed4ba69d458daaa8fd878b391ca5f8.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": false
-        }
-      }
-    ]
-  },
-  {
     "id": "744159975958593536",
     "blog": "the-muppet-joker",
     "timestamp": 1709686256,
@@ -22531,54 +21218,6 @@
     "trail": []
   },
   {
-    "id": "744166072684593152",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709692070,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744166072684593152",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "f6fba7330cd7c723d21b287c81c33893:2227bec10c759064-c6",
-                "type": "image/jpeg",
-                "width": 1080,
-                "height": 1641,
-                "url": "https://media.edith.mom/744166072684593152/7ddbcf62d48875e9.jpg",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/f6fba7330cd7c723d21b287c81c33893/2227bec10c759064-c6/s1280x1920/b95921be59cff93b6cac8cd4f03bc4d45f7a8602.jpg"
-              }
-            ],
-            "exif": {
-              "Time": "1700362378"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "734383182564196352"
-        },
-        "blog": {
-          "name": "nefarious-616-necromancer",
-          "title": "The Dark Knight 🦇💯♊️🎶💉💊",
-          "description": "Batman The Dark Knight & Everyone Associated With Him 🦇 Designer Drugs & Cigarettes 🚬 \n As I've Said Many Times Before 🙄 I Am Not The Artist 🎨 Of Any Of The Pictures That Are Posted On This Blog 🃏 Not Exactly Sure Who Is 🤷‍♂️ But If You See Something Of You're Posted 📫 Act Like A Bitch & Assume I'm Pretending It's Mine 😬 Like Everyone Else Before You 👍🤔💯",
-          "url": "https://nefarious-616-necromancer.tumblr.com/",
-          "uuid": "t:8BU89RXW-i57ZbXR0PhD8w",
-          "updated": 1793610371,
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
     "id": "744166349961576448",
     "blog": "the-muppet-joker",
     "timestamp": 1709692335,
@@ -23014,97 +21653,6 @@
           "url": "https://www.tumblr.com/blog/view/daily-clown-character",
           "uuid": "t:h2F3rvXf4jLZqr5k1w9XlQ",
           "updated": 1721193323,
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "744223988287504384",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709747303,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744223988287504384",
-    "tags": [
-      "me when a woman tries to hit on me",
-      "anti miss piggy",
-      "anti harley quinn",
-      "kermit joker",
-      "kermit thoughts"
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "850d10daa68fec43eb3aecf0e7f699db:cd31a28636db7770-48",
-                "type": "image/jpeg",
-                "width": 1132,
-                "height": 1320,
-                "url": "https://media.edith.mom/744223988287504384/4d7c8ef6db3b6959.jpg",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/850d10daa68fec43eb3aecf0e7f699db/cd31a28636db7770-48/s1280x1920/9307f5b2a051ff24acd0071664dcab66a4e936b9.jpg"
-              }
-            ],
-            "colors": {
-              "c0": "ffffff",
-              "c1": "4c4745",
-              "c2": "65615e",
-              "c3": "a7a2a9",
-              "c4": "2d4109"
-            },
-            "exif": {
-              "Time": "1691982664"
-            }
-          },
-          {
-            "type": "text",
-            "text": "Have you guys seen that clip"
-          },
-          {
-            "type": "video",
-            "provider": "tumblr",
-            "url": "https://va.media.tumblr.com/tumblr_rzd26lWUPF1a7f684_720.mp4",
-            "media": {
-              "url": "https://media.edith.mom/744223988287504384/d73079f9537d397a.mp4",
-              "type": "video/mp4",
-              "width": 1318,
-              "height": 770,
-              "original_url": "https://va.media.tumblr.com/tumblr_rzd26lWUPF1a7f684_720.mp4"
-            },
-            "poster": [
-              {
-                "media_key": "be7593f499e05dbf818ccccf0665eae6:cd31a28636db7770-4e",
-                "type": "image/jpeg",
-                "width": 540,
-                "height": 316,
-                "url": "https://media.edith.mom/744223988287504384/67026457cdd94975.jpg",
-                "original_url": "https://64.media.tumblr.com/be7593f499e05dbf818ccccf0665eae6/cd31a28636db7770-4e/s540x810/0eef01866f893edda181133c376277e2055f7316.jpg"
-              }
-            ]
-          },
-          {
-            "type": "text",
-            "text": "Go off Kermit "
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "725596473399672832"
-        },
-        "blog": {
-          "name": "smoothjazzdigit",
-          "title": "Digit Playing Piano",
-          "description": "<p>Digit isn’t even my favorite, I just love that picture of him</p>",
-          "url": "https://www.tumblr.com/blog/view/smoothjazzdigit",
-          "uuid": "t:orpXtVrj4fcngyQl1G587g",
-          "updated": 1792208663,
           "tumblrmart_accessories": {},
           "can_show_badges": true,
           "active": true,
@@ -23926,87 +22474,6 @@
     ]
   },
   {
-    "id": "744281182162812929",
-    "blog": "errrrorsans404",
-    "timestamp": 1709801847,
-    "url": "https://www.tumblr.com/blog/view/errrrorsans404/744281182162812929",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "THIS [[Little Sponge]] IS NOT FEELING VERY [[Hot Girls In Your Area]] !!!!!!!!!!!!!!!!!!!!!!! "
-          },
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "050287e9402465acbebb002551e86a14:5abe1740b7eb26c8-c6",
-                "type": "image/png",
-                "width": 705,
-                "height": 599,
-                "url": "https://media.edith.mom/744281182162812929/89fbefb103fb83b6.png",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/050287e9402465acbebb002551e86a14/5abe1740b7eb26c8-c6/s1280x1920/e865cf7313c2080eb7d481b79abf950c82980d58.png"
-              }
-            ]
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "699517613813940224"
-        },
-        "blog": {
-          "name": "severedegg",
-          "title": "severed egg",
-          "description": "<p>just a silly lil gal on the internet :o)))</p><p>✧◦-◦✧◦-◦✧</p><p>pronouns: she/her</p><p>i am currently getting back into art</p><p>✧◦-◦✧◦-◦✧</p><p>i mainly post sona art if not posting/reblogging hlvrai</p><p>proshippers etc DNI btw.</p>",
-          "url": "https://severedegg.tumblr.com/",
-          "uuid": "t:URUngKsN1GcTxkzTLoTRCg",
-          "updated": 1790399746,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/2df9d9ec9ec29809330009b58b83da7d/e65d1c8fd2b76e31-c6/s512x512u_c1/fcf035e8f1c9c158ba4f24b65cb74a162607324c.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/2df9d9ec9ec29809330009b58b83da7d/e65d1c8fd2b76e31-c6/s200x200u_c1/85c937fef6169170d21df97b5c7e9500143ea19f.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/2df9d9ec9ec29809330009b58b83da7d/e65d1c8fd2b76e31-c6/s128x128u_c1/029dfbd40e4b018a94c1d28d286790940b686aea.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/2df9d9ec9ec29809330009b58b83da7d/e65d1c8fd2b76e31-c6/s96x96u_c1/1ac38cd11414d6c1e7d2a15e383d77d5bcf76387.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/2df9d9ec9ec29809330009b58b83da7d/e65d1c8fd2b76e31-c6/s64x64u_c1/1e4bf6aa004af1ab05c214fd80f6cf9e05ab2ffd.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
     "id": "744281775362162688",
     "blog": "errrrorsans404",
     "timestamp": 1709802413,
@@ -24165,138 +22632,6 @@
               "width": 64,
               "height": 64,
               "url": "https://64.media.tumblr.com/6b53ae80b893d3d86fbafac9eec1c6c2/131497fce769b7d2-51/s64x64u_c1/2c6e095c65c5e86eb3c89901fee22652b44428d9.jpg",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "744281904283516928",
-    "blog": "errrrorsans404",
-    "timestamp": 1709802536,
-    "url": "https://www.tumblr.com/blog/view/errrrorsans404/744281904283516928",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "0609847094e6f7966f8236cc2985e900:a32359937b0ef515-18",
-                "type": "image/jpeg",
-                "width": 2048,
-                "height": 1147,
-                "url": "https://media.edith.mom/744281904283516928/d496c64959e3f84c.jpg",
-                "original_url": "https://64.media.tumblr.com/0609847094e6f7966f8236cc2985e900/a32359937b0ef515-18/s2048x3072/70ef1f84a29e4c7acee04eeebd9ea982ce715482.jpg"
-              }
-            ],
-            "colors": {
-              "c0": "000001",
-              "c1": "000003",
-              "c2": "000125",
-              "c3": "010354",
-              "c4": "505172"
-            },
-            "exif": {
-              "Time": 1707326953
-            }
-          },
-          {
-            "type": "text",
-            "text": "ERROR!"
-          },
-          {
-            "type": "text",
-            "text": "ERROR created by CrayonQueen"
-          },
-          {
-            "type": "text",
-            "text": "Art by Me ( Kris_Draws)"
-          },
-          {
-            "type": "text",
-            "text": "Speedpaint :)"
-          },
-          {
-            "type": "video",
-            "provider": "youtube",
-            "url": "https://www.youtube.com/watch?v=S4DAKWqD9_U",
-            "embed_html": "<iframe width=\"356\" height=\"200\"  id=\"youtube_iframe\" src=\"https://www.youtube.com/embed/S4DAKWqD9_U?feature=oembed&amp;enablejsapi=1&amp;origin=https://safe.txmblr.com&amp;wmode=opaque\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen title=\"Speedpaint 02 - ERROR Sans [ Flash/ Glitching effects warning ]\"></iframe>",
-            "poster": [
-              {
-                "media_key": "e121ebcc712dd9dd619fc32d8b0464bf:a32359937b0ef515-52",
-                "type": "image/jpeg",
-                "width": 480,
-                "height": 360,
-                "url": "https://media.edith.mom/744281904283516928/2c7645d9adb56ac0.jpg",
-                "original_url": "https://64.media.tumblr.com/e121ebcc712dd9dd619fc32d8b0464bf/a32359937b0ef515-52/s500x750/57810e50e72fa846ac3b3d216547b316f5393535.jpg"
-              }
-            ],
-            "embed_iframe": {
-              "url": "https://safe.txmblr.com/svc/embed/inline/https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DS4DAKWqD9_U#embed-6b098eac733c3324000265",
-              "width": 356,
-              "height": 200
-            },
-            "metadata": {
-              "id": "S4DAKWqD9_U"
-            },
-            "attribution": {
-              "type": "app",
-              "app_name": "YouTube",
-              "url": "https://www.youtube.com/watch?v=S4DAKWqD9_U",
-              "display_text": "KrisDraws - Speedpaint 02 - ERROR Sans [ Flash/ Glitching effects warning ]"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "743782719471976448"
-        },
-        "blog": {
-          "name": "krisdrawsthings",
-          "title": "Kris",
-          "description": "Call me Kris// He, Him// English is not my first language//<br />6 January// 19// INFJ-T//<br />Busy student// slow updates, but i work on it, i promise, just let me cook XD<br />My links ( Youtube, Tapas, DeviantArt)<br />linktr.ee/kris_draws",
-          "url": "https://www.tumblr.com/blog/view/krisdrawsthings",
-          "uuid": "t:-UMPOfPgHbJwZWNIuInJAw",
-          "updated": 1720000890,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/a9d145a79d6f3bdefd8824471cdc9118/dd4b8433c0743287-3a/s512x512u_c1/de6e31b058e3b04c3a3563c42fc379e72b2ebc3a.jpg",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/a9d145a79d6f3bdefd8824471cdc9118/dd4b8433c0743287-3a/s200x200u_c1/34850a509c58fb768579061625b1618ad547f45c.jpg",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/a9d145a79d6f3bdefd8824471cdc9118/dd4b8433c0743287-3a/s128x128u_c1/74e97a803f662268abea9b2a03816121f4d35f41.jpg",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/a9d145a79d6f3bdefd8824471cdc9118/dd4b8433c0743287-3a/s96x96u_c1/05d3d4a20e8fc18d23829cdade0dbfbb38f70fbb.jpg",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/a9d145a79d6f3bdefd8824471cdc9118/dd4b8433c0743287-3a/s64x64u_c1/3da3cf2cb746c6f5b8637966c021c83ed81cce33.jpg",
               "accessories": []
             }
           ],
@@ -24476,275 +22811,6 @@
               "width": 64,
               "height": 64,
               "url": "https://64.media.tumblr.com/a21a91dd197b25cb0174d8783b88838c/285716578f6f2254-30/s64x64u_c1/d0de0920d60fe25c10ce026c0e8bfd4522f9b602.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "744281972097105920",
-    "blog": "errrrorsans404",
-    "timestamp": 1709802600,
-    "url": "https://www.tumblr.com/blog/view/errrrorsans404/744281972097105920",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "a52cd381a53dadefccdd5060d4cdf109:bea8eaed29ec4fad-5b",
-                "type": "image/jpeg",
-                "width": 1065,
-                "height": 568,
-                "url": "https://media.edith.mom/744281972097105920/e6031ee10d4bf1af.jpg",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/a52cd381a53dadefccdd5060d4cdf109/bea8eaed29ec4fad-5b/s1280x1920/5d6a7c473d42789c2bb4bea9e0eeea5e2d0c606b.jpg"
-              }
-            ],
-            "exif": {
-              "Time": "1708578927"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "743067818057170944"
-        },
-        "blog": {
-          "name": "polyamzeal",
-          "title": "Polyamorous Zeal",
-          "description": "Exploring polyamory with a passionate  zeal along with the social issues often associated with it.",
-          "url": "https://polyamzeal.tumblr.com/",
-          "uuid": "t:U5InH9f9lh_jnro1AJKpoQ",
-          "updated": 1785650605,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/08e312b0c77e5f03588a235a38a8d0c3/a1baa8f0124f4339-8a/s512x512u_c1/1c8af1b8f248d7ca3ac0db8b557703d2178cf69f.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/08e312b0c77e5f03588a235a38a8d0c3/a1baa8f0124f4339-8a/s200x200u_c1/028fa5813a822d62f37a108f1aae6cd72227cd85.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/08e312b0c77e5f03588a235a38a8d0c3/a1baa8f0124f4339-8a/s128x128u_c1/fc068a3eb6a2a56c5b0fcb53cae65ff62c7c9069.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/08e312b0c77e5f03588a235a38a8d0c3/a1baa8f0124f4339-8a/s96x96u_c1/5e27202899f7bb122e7472b98446ceff65113384.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/08e312b0c77e5f03588a235a38a8d0c3/a1baa8f0124f4339-8a/s64x64u_c1/f502966cd536db28335ead8e5e7938d0c8c219c0.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "744282007420485632",
-    "blog": "errrrorsans404",
-    "timestamp": 1709802634,
-    "url": "https://www.tumblr.com/blog/view/errrrorsans404/744282007420485632",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "31d6781c436fb8e223e89b05818da03e:b1b8f5cb165fc578-66",
-                "type": "image/png",
-                "width": 1713,
-                "height": 1229,
-                "url": "https://media.edith.mom/744282007420485632/41fed45f54726a72.png",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/31d6781c436fb8e223e89b05818da03e/b1b8f5cb165fc578-66/s2048x3072/cbff59d61df9543180db269f2f539c42ee11b066.png"
-              }
-            ]
-          },
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "c584b111f265c5d20070195ab7b076f9:b1b8f5cb165fc578-94",
-                "type": "image/png",
-                "width": 1518,
-                "height": 2009,
-                "url": "https://media.edith.mom/744282007420485632/4687195a1d47e5bb.png",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/c584b111f265c5d20070195ab7b076f9/b1b8f5cb165fc578-94/s2048x3072/1e34810586b2e5210860ef3d11378b1b62edb300.png"
-              }
-            ]
-          },
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "d64610a832d4dbd44b3075697042574d:b1b8f5cb165fc578-d2",
-                "type": "image/png",
-                "width": 1982,
-                "height": 2009,
-                "url": "https://media.edith.mom/744282007420485632/e0e24c01da981eed.png",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/d64610a832d4dbd44b3075697042574d/b1b8f5cb165fc578-d2/s2048x3072/5ce872a16eb73b075224d23c33e52f24ea469b00.png"
-              }
-            ]
-          }
-        ],
-        "layout": [
-          {
-            "type": "rows",
-            "display": [
-              {
-                "blocks": [
-                  0
-                ]
-              },
-              {
-                "blocks": [
-                  1,
-                  2
-                ]
-              }
-            ]
-          }
-        ],
-        "post": {
-          "id": "738701777865687040"
-        },
-        "blog": {
-          "name": "wagoogus-jr",
-          "title": "wagoogus.jr.",
-          "description": "a place for my fanart (o´ω`o)ﾉ<br />!!! open to commision !!!",
-          "url": "https://wagoogus-jr.tumblr.com/",
-          "uuid": "t:jofWIa32iqIWnu8eP3seVQ",
-          "updated": 1783986505,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/ea2a572a96eb126463ae4589d42bd73b/e3a52eb9458ef125-86/s512x512u_c1/f63d130e9b52c4965f3adc524ef7f7d9c1d63915.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/ea2a572a96eb126463ae4589d42bd73b/e3a52eb9458ef125-86/s200x200u_c1/4930b7a2c63d1c6c693b309dc3714965767cb5ea.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/ea2a572a96eb126463ae4589d42bd73b/e3a52eb9458ef125-86/s128x128u_c1/89bf6f1541d4153824b7ad3600f16aceed405e37.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/ea2a572a96eb126463ae4589d42bd73b/e3a52eb9458ef125-86/s96x96u_c1/f2f52c822587cea8edb284b2a04ba87edcecefa8.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/ea2a572a96eb126463ae4589d42bd73b/e3a52eb9458ef125-86/s64x64u_c1/9219bfbaa5371d527bb6214f520c8ab634df947c.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "744283066878558208",
-    "blog": "errrrorsans404",
-    "timestamp": 1709803645,
-    "url": "https://www.tumblr.com/blog/view/errrrorsans404/744283066878558208",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "Characters dynamic that’s like “ they’re not in a romantic relationship but they definitely love each other with all their heart and fucking soul” "
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "742014898360532992"
-        },
-        "blog": {
-          "name": "glitchedcosmos",
-          "title": "✧ Welcome To My Corner Of The Cosmos ✧",
-          "description": "<p>₊ ⊹˚✧ ‧˚₊‧ ₊ ⊹˚✧ ‧˚₊ ̣̣*̣̩ ₊ ⊹˚✧ ‧˚₊‧ ₊ ⊹˚✧ ‧˚₊ ̣̣</p><p>Names cosmo/ they/them/ I obey the hyper fixation </p><p>⊹˚✧ ‧˚₊‧ ₊ ⊹˚✧ ‧˚₊ ̣̣*̣̩₊ ₊ ⊹˚✧ ‧˚₊‧ ₊ ⊹˚ ⊹˚✧ ‧˚</p>",
-          "url": "https://www.tumblr.com/blog/view/glitchedcosmos",
-          "uuid": "t:eWJrPSmap35BPTyltZL8kw",
-          "updated": 1795762820,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/022b5ffdf625e8b4dcecee22ab71d0d8/f6b52570940f32e3-aa/s512x512u_c1/56c85cb1d94c54a3d2be6dcb7e5ad6552394dfba.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/022b5ffdf625e8b4dcecee22ab71d0d8/f6b52570940f32e3-aa/s200x200u_c1/484491c82cbc050c4fe8bbdf3aa917cf187f30b2.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/022b5ffdf625e8b4dcecee22ab71d0d8/f6b52570940f32e3-aa/s128x128u_c1/a8b609608182f4397599413224aec1b71ea4eba4.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/022b5ffdf625e8b4dcecee22ab71d0d8/f6b52570940f32e3-aa/s96x96u_c1/c30c01f31ead9141dc7be73c57b145aa6b2fac7a.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/022b5ffdf625e8b4dcecee22ab71d0d8/f6b52570940f32e3-aa/s64x64u_c1/4f69710e785b41524d8c0a5f46e8dde80cc01154.png",
               "accessories": []
             }
           ],
@@ -25310,48 +23376,6 @@
     ]
   },
   {
-    "id": "744346928340500480",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709864548,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744346928340500480",
-    "tags": [],
-    "content": [
-      {
-        "type": "text",
-        "text": "come home kermie"
-      },
-      {
-        "type": "text",
-        "text": "I have no home. Everywhere I go I am rejected...",
-        "subtype": "quote"
-      }
-    ],
-    "layout": [
-      {
-        "type": "ask",
-        "blocks": [
-          0
-        ]
-      },
-      {
-        "type": "rows",
-        "display": [
-          {
-            "blocks": [
-              0
-            ]
-          },
-          {
-            "blocks": [
-              1
-            ]
-          }
-        ]
-      }
-    ],
-    "trail": []
-  },
-  {
     "id": "744354397247750144",
     "blog": "the-muppet-joker",
     "timestamp": 1709871670,
@@ -25402,80 +23426,6 @@
       }
     ],
     "trail": []
-  },
-  {
-    "id": "744437834801463296",
-    "blog": "the-muppet-joker",
-    "timestamp": 1709951243,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744437834801463296",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "7f3168ce76902b8b1547640f8f276133:96435352541710fd-9d",
-                "type": "image/jpeg",
-                "width": 439,
-                "height": 660,
-                "url": "https://media.edith.mom/744437834801463296/f2701dfd29ca9f9e.jpg",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/7f3168ce76902b8b1547640f8f276133/96435352541710fd-9d/s500x750/191fc0ba45ff85504d49a74835afc33e93ddc4b9.jpg"
-              }
-            ],
-            "exif": {
-              "Time": "1709813175"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "744293059994533888"
-        },
-        "blog": {
-          "name": "faded-under-a-palm-tree",
-          "title": "Adventure Time",
-          "description": "My blog is a post whatever I want and get away with it blog.",
-          "url": "https://www.tumblr.com/blog/view/faded-under-a-palm-tree",
-          "uuid": "t:x2jNthgVjiuf1vBM4jtlaQ",
-          "updated": 1795445425,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/avatar_12ca5d6c7be0_512.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/avatar_12ca5d6c7be0_128.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/avatar_12ca5d6c7be0_96.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/avatar_12ca5d6c7be0_64.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
   },
   {
     "id": "744438086369476608",
@@ -25815,21 +23765,6 @@
       {
         "type": "text",
         "text": "I am beginning to see the appeal of this comic. This is starting to read as pornographic to me. "
-      }
-    ],
-    "layout": [],
-    "trail": []
-  },
-  {
-    "id": "744493496626561024",
-    "blog": "errrrorsans404",
-    "timestamp": 1710004326,
-    "url": "https://www.tumblr.com/blog/view/errrrorsans404/744493496626561024",
-    "tags": [],
-    "content": [
-      {
-        "type": "text",
-        "text": "Eating breakfast with my qpp!!! OwO "
       }
     ],
     "layout": [],
@@ -26248,106 +24183,6 @@
     "trail": []
   },
   {
-    "id": "744764122212761600",
-    "blog": "the-muppet-joker",
-    "timestamp": 1710262415,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744764122212761600",
-    "tags": [
-      "hateful people",
-      "fuck society",
-      "kermit joker"
-    ],
-    "content": [
-      {
-        "type": "text",
-        "text": "I just tried to join a new discord server that claimed to be inclusive and was immediately kicked out. I hadn't even said anything yet.",
-        "subtype": "quote"
-      }
-    ],
-    "layout": [],
-    "trail": []
-  },
-  {
-    "id": "744765620675035136",
-    "blog": "the-muppet-joker",
-    "timestamp": 1710263844,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744765620675035136",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "I will shift."
-          },
-          {
-            "type": "text",
-            "text": "You will shift."
-          },
-          {
-            "type": "text",
-            "text": "Someone that doesn't know shifting exists will shift."
-          },
-          {
-            "type": "text",
-            "text": "Shifting is real.",
-            "subtype": "heading2"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "743314989439401984"
-        },
-        "blog": {
-          "name": "monzaaasharl",
-          "title": "Teddy",
-          "description": "F1 | The Beatles | Dead Poets Society | Girlblogger",
-          "url": "https://monzaaasharl.tumblr.com/",
-          "uuid": "t:dwTQ6VEhKrLZszT5IpvsuQ",
-          "updated": 1793625631,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/1d1ae2f9945bbe1fb4f6189fdbf82689/ca09835bb52f82cb-af/s512x512u_c1/c54ece17bd8a5dfbc05104cedba4a3d2cb8ef4b8.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/1d1ae2f9945bbe1fb4f6189fdbf82689/ca09835bb52f82cb-af/s200x200u_c1/882af92f93f504c5b38d9fc49613eae1a97797f5.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/1d1ae2f9945bbe1fb4f6189fdbf82689/ca09835bb52f82cb-af/s128x128u_c1/c34d2102b0fc91da6dd000c0c4c4bb9533d01822.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/1d1ae2f9945bbe1fb4f6189fdbf82689/ca09835bb52f82cb-af/s96x96u_c1/c0964d5cec84e68bcb212fdd4688271e0f53336e.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/1d1ae2f9945bbe1fb4f6189fdbf82689/ca09835bb52f82cb-af/s64x64u_c1/15b9b65cee9d27279958a559b2b8d1fe4d9965b7.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": true,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
     "id": "744765971865206784",
     "blog": "the-muppet-joker",
     "timestamp": 1710264179,
@@ -26422,73 +24257,6 @@
           "can_show_badges": true,
           "active": true,
           "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
-    "id": "744768346121289729",
-    "blog": "the-muppet-joker",
-    "timestamp": 1710266443,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744768346121289729",
-    "tags": [],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "text",
-            "text": "I hate when ppl are like \"You can't just say a couple affirmations before bed and go to sleep and expect to shift\" because like, yes you can? People have shifted accidentally before, what makes you think that it's not gonna happen? If you're feeling really low energy, it's okay to just say a couple affirmations and go to bed or just skip that and sleep. Worst comes to worst, you don't shift. There's always tomorrow night though"
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "744077909581512705"
-        },
-        "blog": {
-          "name": "eristheanarchist-deactivated202",
-          "title": "ErisTheAnarchist",
-          "description": "Hi I'm Eris and my blog will mostly be shifting and marvel content! I haven't shifted before but I've been close and have done lots of research so I hope I can help!!!",
-          "url": "https://eristheanarchist-deactivated202.tumblr.com/",
-          "uuid": "t:VrZbVAqz-rjWGgYMPuBo5A",
-          "updated": 1728471029,
-          "avatar": [
-            {
-              "width": 512,
-              "height": 512,
-              "url": "https://64.media.tumblr.com/e87f1b214d65cf7847fb910c96a51306/2a6f628fae118444-7f/s512x512u_c1/99f18dc373c08513e2437bcf8f17c5214ce9fda8.png",
-              "accessories": []
-            },
-            {
-              "width": 200,
-              "height": 200,
-              "url": "https://64.media.tumblr.com/e87f1b214d65cf7847fb910c96a51306/2a6f628fae118444-7f/s200x200u_c1/dccfb23f7c31a3d480a2509c11b59ac353196dfc.png",
-              "accessories": []
-            },
-            {
-              "width": 128,
-              "height": 128,
-              "url": "https://64.media.tumblr.com/e87f1b214d65cf7847fb910c96a51306/2a6f628fae118444-7f/s128x128u_c1/b0f82f28da250ed48cb3566c11dac9746b65d163.png",
-              "accessories": []
-            },
-            {
-              "width": 96,
-              "height": 96,
-              "url": "https://64.media.tumblr.com/e87f1b214d65cf7847fb910c96a51306/2a6f628fae118444-7f/s96x96u_c1/4b6870758de16c5bc112c6e43e74ef11b35eb1ff.png",
-              "accessories": []
-            },
-            {
-              "width": 64,
-              "height": 64,
-              "url": "https://64.media.tumblr.com/e87f1b214d65cf7847fb910c96a51306/2a6f628fae118444-7f/s64x64u_c1/26651e1a71a2ecaf4e2202aca29ad75d01d6d3dc.png",
-              "accessories": []
-            }
-          ],
-          "tumblrmart_accessories": {},
-          "can_show_badges": false,
-          "active": false,
-          "show_follow_action": false
         }
       }
     ]
@@ -26626,65 +24394,6 @@
     "trail": []
   },
   {
-    "id": "744814444982534144",
-    "blog": "the-muppet-joker",
-    "timestamp": 1710310406,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744814444982534144",
-    "tags": [
-      "the card that was drawn to describe me",
-      "masculinity. vitality. power.",
-      "my plot for revenge will be successful."
-    ],
-    "content": [],
-    "layout": [],
-    "trail": [
-      {
-        "content": [
-          {
-            "type": "image",
-            "media": [
-              {
-                "media_key": "5c805ecc23e7e7533c757e6f9d667bf4:0cf0a5e41746802c-b4",
-                "type": "image/jpeg",
-                "width": 564,
-                "height": 773,
-                "url": "https://media.edith.mom/744814444982534144/dd568b783c27b331.jpg",
-                "has_original_dimensions": true,
-                "original_url": "https://64.media.tumblr.com/5c805ecc23e7e7533c757e6f9d667bf4/0cf0a5e41746802c-b4/s640x960/3636c46e979c3b1c476a216b66d034d5f32c679d.jpg"
-              }
-            ],
-            "colors": {
-              "c0": "210201",
-              "c1": "4d1709",
-              "c2": "a5844c",
-              "c3": "9f6112",
-              "c4": "896931"
-            },
-            "exif": {
-              "Time": "1657899947"
-            }
-          }
-        ],
-        "layout": [],
-        "post": {
-          "id": "719692870238584832"
-        },
-        "blog": {
-          "name": "onewiththestarss",
-          "title": "one with the stars",
-          "description": "",
-          "url": "https://www.tumblr.com/blog/view/onewiththestarss",
-          "uuid": "t:FPpgyojAEfZ-kEDlDH3amg",
-          "updated": 1687051493,
-          "tumblrmart_accessories": {},
-          "can_show_badges": false,
-          "active": true,
-          "show_follow_action": true
-        }
-      }
-    ]
-  },
-  {
     "id": "744814697881223168",
     "blog": "the-muppet-joker",
     "timestamp": 1710310647,
@@ -26749,44 +24458,6 @@
       {
         "type": "text",
         "text": "My Kermit plush can fit so much in his tight muppet hole...",
-        "subtype": "quote"
-      }
-    ],
-    "layout": [],
-    "trail": []
-  },
-  {
-    "id": "744815638344859648",
-    "blog": "the-muppet-joker",
-    "timestamp": 1710311544,
-    "url": "https://www.tumblr.com/blog/view/the-muppet-joker/744815638344859648",
-    "tags": [],
-    "content": [
-      {
-        "type": "image",
-        "media": [
-          {
-            "media_key": "4a5f8d2ef541581fc029155d36e95d29:e682665bc00188e5-0d",
-            "type": "image/jpeg",
-            "width": 361,
-            "height": 591,
-            "url": "https://media.edith.mom/744815638344859648/1b463f47035b992e.jpg",
-            "has_original_dimensions": true,
-            "original_url": "https://64.media.tumblr.com/4a5f8d2ef541581fc029155d36e95d29/e682665bc00188e5-0d/s400x600/baf1685e4ae5d44035b9cc83daf1f7e48da22d09.jpg"
-          }
-        ],
-        "exif": {
-          "Time": 1710311378
-        }
-      },
-      {
-        "type": "text",
-        "text": "Gonzo. Read the card. Acknowledge what you truly are.",
-        "subtype": "quote"
-      },
-      {
-        "type": "text",
-        "text": "I am coming to visit your precious Error and take revenge. This weekend. Be warned...",
         "subtype": "quote"
       }
     ],
@@ -441381,6 +439052,94 @@
               "width": 64,
               "height": 64,
               "url": "https://64.media.tumblr.com/e8ed6856081388b6f092cde696542c59/6ef32c432461e514-98/s64x64u_c1/b4839560b451d01f1519d7f4c98ce90eaa63de0b.png",
+              "accessories": []
+            }
+          ],
+          "tumblrmart_accessories": {},
+          "can_show_badges": true,
+          "active": true,
+          "show_follow_action": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "836031610822475776",
+    "blog": "minuseyes",
+    "timestamp": 1797301874,
+    "url": "https://minuseyes.tumblr.com/post/836031610822475776",
+    "tags": [],
+    "content": [],
+    "layout": [],
+    "trail": [
+      {
+        "content": [
+          {
+            "type": "image",
+            "media": [
+              {
+                "media_key": "802bff872dc2af53efb42d79fc2e73f9:da4e418d76bc5e56-32",
+                "type": "image/jpeg",
+                "width": 2048,
+                "height": 2005,
+                "url": "https://media.edith.mom/836031610822475776/6abbd0c2c08fa11e.jpg",
+                "has_original_dimensions": true,
+                "original_url": "https://64.media.tumblr.com/802bff872dc2af53efb42d79fc2e73f9/da4e418d76bc5e56-32/s2048x3072/e60770d1285f8c9bdbd9d6191937c4d02b062215.jpg"
+              }
+            ],
+            "exif": {
+              "Time": 1796844981,
+              "FocalLength": 5,
+              "FocalLength35mmEquiv": 5,
+              "Aperture": 1.6,
+              "ExposureTime": 0.014492753623188406,
+              "ISO": 125,
+              "CameraMake": "Apple",
+              "CameraModel": "iPhone 13",
+              "Lens": "5mm"
+            }
+          }
+        ],
+        "layout": [],
+        "post": {
+          "id": "835496411678310400"
+        },
+        "blog": {
+          "name": "inlovewiththemooon",
+          "title": "i am empty",
+          "description": "<p>❦</p><p>No terfs </p><p><a href=\"https://linktr.ee/moonslover\">Click for my Prints</a> <br /></p>",
+          "url": "https://inlovewiththemooon.tumblr.com/",
+          "uuid": "t:DQvWXlYBsvgqohbNKUSfoA",
+          "updated": 1797327347,
+          "avatar": [
+            {
+              "width": 512,
+              "height": 512,
+              "url": "https://64.media.tumblr.com/8f2c85622c1e41faf1b9dae4809314a1/336aede079f58b6c-29/s512x512u_c1/49ed98fb19df54b3309a02649dc319e47f8d51b3.png",
+              "accessories": []
+            },
+            {
+              "width": 200,
+              "height": 200,
+              "url": "https://64.media.tumblr.com/8f2c85622c1e41faf1b9dae4809314a1/336aede079f58b6c-29/s200x200u_c1/7d6157ff2c62f4dc57d65ed3b21fb64791058c4d.png",
+              "accessories": []
+            },
+            {
+              "width": 128,
+              "height": 128,
+              "url": "https://64.media.tumblr.com/8f2c85622c1e41faf1b9dae4809314a1/336aede079f58b6c-29/s128x128u_c1/9aef2ecb62d1689c6b4314e1b06fec7e521a6bc2.png",
+              "accessories": []
+            },
+            {
+              "width": 96,
+              "height": 96,
+              "url": "https://64.media.tumblr.com/8f2c85622c1e41faf1b9dae4809314a1/336aede079f58b6c-29/s96x96u_c1/947b001a4e5653d515b9488397c84e455309429f.png",
+              "accessories": []
+            },
+            {
+              "width": 64,
+              "height": 64,
+              "url": "https://64.media.tumblr.com/8f2c85622c1e41faf1b9dae4809314a1/336aede079f58b6c-29/s64x64u_c1/9b998c1e6a25071a71b2e884eb673e7b3c20d11d.png",
               "accessories": []
             }
           ],
