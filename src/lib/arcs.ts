@@ -37,3 +37,11 @@ export const arcs: Arc[] = [
   { slug: "jessica-right", title: "Jessica Right", start: "2026-09-09", end: "2026-11-10", description: "Author reveal (again)! 21-year old Jessica Right is a regular nursing student. She's just a regular girl." },
   { slug: "he's-back", title: "He's Back", start: "2026-11-23", description: "The Muppet Joker as we know them is back." }
 ];
+
+export function superhellNext() {
+  for (let i = 0; i < arcs.length; i++) {
+    if (arcs[i].slug == "superhell") {
+      return arcs[i + 1].slug;
+    }
+  }
+}

@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { type Post, type Block, type TrailItem } from "./posts";
 import { getExcluded } from "./exclude-server";
+import { superhellNext } from "./arcs";
 
 const FILE = path.join(process.cwd(), "data", "superhell.json");
 
@@ -37,5 +38,5 @@ function load(): Post[] {
 
 export function getSuperhellPage() {
   const all = load();
-  return { page: 1, pageCount: 1, total: all.length, posts: all, nextArc: {slug: "norman-light", title: "Norman Light"} };
+  return { page: 1, pageCount: 1, total: all.length, posts: all, slug: superhellNext() };
 }
