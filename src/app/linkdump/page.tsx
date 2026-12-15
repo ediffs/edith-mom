@@ -1,0 +1,119 @@
+import Link from "next/link";
+
+export default function Linkdump() {
+  return (
+    <div className="flex flex-col min-h-screen items-center justify-center font-sans bg-linear-to-r from-slate-950 via-cyan-950 to-slate-950">
+      <main className="w-full max-w-3xl flex flex-col py-32 px-6 sm:px-12 bg-[#232143]">
+        <div className="flex flex-col items-center gap-6 sm:items-start sm:text-left">
+          <title>Edit&apos;s Linkdump</title>
+          <h1 className="flex max-w-lg text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+            Edith&apos;s Linkdump
+          </h1>
+          <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            These are some curated links to things that I think you should check out! More will be added when I have the time!
+          </p>
+          <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+            My Friends
+          </h2>
+          <ul className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full mt-3 list-inside list-disc">
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://jambles.fun"}
+              >
+                jambles.fun
+              </Link>
+              &nbsp;– My brother&apos;s collection of games and tools.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://dextersig.ca"}
+              >
+                dextersig.ca
+              </Link>
+              &nbsp;– My friend Dexter&apos;s blog and curated nonsense.
+            </li>
+          </ul>
+          <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+            Important YouTubers
+          </h2>
+          <ul className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full mt-3 list-inside list-disc">
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://www.youtube.com/@superior.turbinate"}
+              >
+                $UPEREGO
+              </Link>
+              &nbsp;– Id, Ego, and Superego if they were girls.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://www.youtube.com/@STRANGEONS"}
+              >
+                STRANGE ÆONS
+              </Link>
+              &nbsp;– Tumblr archive and internet happenings.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://www.youtube.com/@JennyNicholson"}
+              >
+                Jenny Nicholson
+              </Link>
+              &nbsp;– Multi-hour ramblings about movies and hotels.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://www.youtube.com/@mossbag69"}
+              >
+                mossbag
+              </Link>
+              &nbsp;– Hollow Knight lore.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://www.youtube.com/@d-angelo."}
+              >
+                D&apos;Angelo
+              </Link>
+               &nbsp;– Commentary with a splash of oat milk.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://www.youtube.com/@drewisgooden/videos"}
+              >
+                Drew Gooden
+              </Link>
+              &nbsp;–Commentary, origin of my sense of humour.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://www.youtube.com/@hbomberguy"}
+              >
+                hbomberguy
+              </Link>
+              &nbsp;– Essayist. At the bottom cause you already know him.
+            </li>
+          </ul>
+        </div>
+      </main>
+    </div>
+  );
+}

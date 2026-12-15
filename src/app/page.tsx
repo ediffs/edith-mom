@@ -10,13 +10,14 @@ export default function Home() {
             About Me
           </h1>
           <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            Hi! My name is Edith (she/her) and I&apos;m a Computer Science
-            Honours (Co-Op) student with a minor in Mathematics, working through my third
+            Hi! Welcome to my internet space. Can anybody hear me in here?
+          </p>
+          <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            I&apos;m a Computer Science Honours (Co-Op) student, working through my third
             year at the University of Manitoba.
           </p>
           <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            I&apos;m currently interested in Software Development, Human-Computer
-            Interaction, as well as discovering ways to make post-secondary CS education more accessible and efficient.
+            I&apos;m currently interested in Internet Archaeology, Computer Systems, and CS education.
           </p>
           <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
             My other passions include video game design,
@@ -39,35 +40,19 @@ export default function Home() {
           </p>
           <p className="max-w-md text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]"></p>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
-            A few fun facts about me:
+            A few &quot;fun&quot; facts about me:
           </h2>
           <ul className="list-inside md:list-disc max-w-2xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6] bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">
-            <li>I have worked (and am continuing to work) as a TA for Introductory Computer Science II
+            <li>
+              I have been called
               <Link
-                href="https://umanitoba.ca/science/sites/science/files/2023-08/COMP-1020.pdf"
-                target="_blank"
+                href="/"
                 className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9]"
               >
-              &nbsp;(COMP 1020)
+                &nbsp;Edith.
               </Link>
-              &nbsp;&amp; Software Development I
-              <Link
-                href="https://umanitoba.ca/science/sites/science/files/2025-08/comp-2450.pdf"
-                target="_blank"
-                className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9]"
-              >
-              &nbsp;(COMP 2450).
-              </Link>
-              </li>
-            <li>I am currently the
-              <Link
-                href="https://umanitobacssa.ca/"
-                target="_blank"
-                className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9]"
-              >
-              &nbsp;CSSA&apos;s
-              </Link>
-              &nbsp;Director of Advocacy, following my previous role as Director of Lounge Affairs.</li>
+              &nbsp;(she/her).
+            </li>
             <li>I am (occasionally) a
               <Link
                 href="https://ediffs.itch.io/"
@@ -78,14 +63,10 @@ export default function Home() {
               </Link>
             </li>
             <li>
-              I am one of very few people below the age of sixty named
-              <Link
-                href="https://en.wikipedia.org/wiki/Edith"
-                target="_blank"
-                className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9]"
-              >
-                &nbsp;Edith.
-              </Link>
+              I am involved in many club and departmental happenings on campus.
+            </li>
+            <li>
+              You want to know more than that? What, you a cop?
             </li>
           </ul>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
