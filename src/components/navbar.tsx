@@ -46,7 +46,7 @@ export default function Navbar() {
         href="/"
         className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400 py-2 px-3 md:px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
       >
-        Menu
+        Escape
       </Link>
         {navFihChunk}
     </div>

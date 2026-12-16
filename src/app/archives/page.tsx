@@ -9,10 +9,10 @@ export const metadata: Metadata = {
 
 export default function Archives() {
   return (
-    <div className="flex min-h-screen items-center justify-center font-sans bg-linear-to-r from-slate-950 via-purple-400 to-slate-950">
-      <main className="w-full max-w-3xl py-10 px-6 sm:px-12 bg-[#232143]">
+    <main className="flex min-h-screen items-center justify-center font-sans bg-linear-to-r from-slate-950 via-purple-400 to-slate-950">
+      <div className="w-full max-w-3xl py-10 px-6 sm:px-12 bg-[#232143]">
         <div className="flex flex-col items-center gap-6 sm:items-start">
-          <h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
+          <h1 className="pt-20 text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
             Croakerverse Archives
           </h1>
           <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
@@ -175,7 +175,7 @@ export default function Archives() {
             </div>
           </div>
         </div>
-      </main>
-    </div>
+      </div>
+    </main>
   );
 }
