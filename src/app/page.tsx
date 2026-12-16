@@ -1,5 +1,11 @@
 import Webring from "@/components/webring";
 import Link from "next/link";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "Edith's Site",
+    description: "Personal Website & Portfolio."
+};
 
 export default function Home() {
   return (
@@ -9,7 +15,6 @@ export default function Home() {
           <h1 className="flex max-w-lg text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
             About Me
           </h1>
-          <title>Edith&apos;s Site</title>
           <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
             Hi! Welcome to my internet space. Can anybody hear me in here?
           </p>

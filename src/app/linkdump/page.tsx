@@ -1,11 +1,16 @@
 import Link from "next/link";
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Edith's Linkdump",
+    description: "A collection of curated links."
+};
 
 export default function Linkdump() {
   return (
     <main className="flex flex-col min-h-screen items-center justify-center font-sans bg-linear-to-r from-slate-950 via-cyan-950 to-slate-950">
       <div className="w-full max-w-3xl flex flex-col py-32 px-6 sm:px-12 bg-[#232143]">
         <div className="flex flex-col items-center gap-6 sm:items-start sm:text-left">
-          <title>Edith&apos;s Linkdump</title>
           <h1 className="flex max-w-lg text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
             Edith&apos;s Linkdump
           </h1>

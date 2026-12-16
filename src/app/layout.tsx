@@ -10,10 +10,6 @@ const atkynsonMono = localFont({
   variable: "--font-atkynson-mono",
 });
 
-export const metadata: Metadata = {
-  description: "Personal Website & Portfolio.",
-};
-
 export default function RootLayout({
   children,
 }: Readonly<{
