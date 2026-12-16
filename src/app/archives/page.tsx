@@ -13,7 +13,7 @@ export default function Archives() {
           <h1 className="text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6]">
             Croakerverse Archives
           </h1>
-          <title>croakerverse archives</title>
+          <title>Croakerverse Archives</title>
           <meta name="An archive of The Croakerverse, "></meta>
           <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
             The Croakerverse consists of a chain of Tumblr blogs, revolving around user

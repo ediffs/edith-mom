@@ -11,8 +11,7 @@ const atkynsonMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "edith's site!",
-  description: "personal website & portfolio.",
+  description: "Personal Website & Portfolio.",
 };
 
 export default function RootLayout({
