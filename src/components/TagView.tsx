@@ -1,6 +1,6 @@
 // every post with one tag, oldest first, across all arcs.
 import Link from "next/link";
-import { getArcs, getPostsByTag } from "@/lib/posts";
+import { getPostsByTag } from "@/lib/posts";
 import { Post } from "@/components/npf/Post";
 
 export function TagView({ tag }: { tag: string }) {
@@ -9,7 +9,7 @@ export function TagView({ tag }: { tag: string }) {
   return (
     <main className="flex flex-col min-h-screen items-center justify-center font-sans bg-linear-to-r from-indigo-950 via-green-300 to-indigo-950">
       <div className="p-12">
-        <h1 className="text-2xl font-bold text-indigo-950">#{tag.toLowerCase()}</h1>
+        <h1 className="pt-12 text-2xl font-bold text-indigo-950">#{tag.toLowerCase()}</h1>
         <p className="mb-6 block text-sm text-indigo-950 font-bold">{posts.length} post{posts.length === 1 ? "" : "s"}</p>
         <Link
           href={`/archives/`}
