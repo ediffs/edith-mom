@@ -23,6 +23,11 @@ export default function Fih() {
   // state to store image decision
   const [imageIndex, setImageIndex] = useState<number | null>(null);
 
+  // set flip randomly
+  useEffect(() => {
+    setFlip(Math.floor(Math.random() * 2));
+  }, []);
+
   // set image index
   useEffect(() => {
     setImageIndex(Math.floor(Math.random() * images.length));
@@ -64,6 +69,8 @@ export default function Fih() {
     // x and y speeds
     let vx = 0.1 + Math.random();
     let vy = 0.1 + Math.random() / 2;
+
+    if (flip) vx *= -1;
 
     // animation frame function
     const animate = () => {
