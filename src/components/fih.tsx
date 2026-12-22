@@ -25,7 +25,7 @@ export default function Fih() {
 
   // set flip randomly
   useEffect(() => {
-    setFlip(Math.floor(Math.random() * 2));
+    setFlip(Math.random() < 0.5);
   }, []);
 
   // set image index
