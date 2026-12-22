@@ -430186,5 +430186,137 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "836670162973474816",
+    "blog": "lifedoesntdiscriminate",
+    "timestamp": 1797910845,
+    "url": "https://lifedoesntdiscriminate.tumblr.com/post/836670162973474816/its-so-cool-how-you-can-be-autistic-and-a-dyke-and",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "its so cool how you can be autistic and a dyke and otherwise unable to behave like a Proper Girl and the other girls can smell it on you before you even know you are those things when youre like six at most and they kick you out and they act like youre not a girl like youre something worse and gross and then you become an adult but you havent actually fixed your crime of being built wrong and the girls still hate you but now theyre too polite so they feign friendship but you can never grt close to anyone because anyone who learns what you are is going to hurt uou and this happwns oce r and ove d and ovre. and over and over and over and "
+      }
+    ],
+    "layout": [
+      {
+        "type": "rows",
+        "display": [
+          {
+            "blocks": [
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "trail": []
+  },
+  {
+    "id": "836670195176177665",
+    "blog": "lifedoesntdiscriminate",
+    "timestamp": 1797910876,
+    "url": "https://lifedoesntdiscriminate.tumblr.com/post/836670195176177665/youre-not-what-yiu-say-you-are",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "youre not what yiu say you are"
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "836670210034614272",
+    "blog": "lifedoesntdiscriminate",
+    "timestamp": 1797910890,
+    "url": "https://lifedoesntdiscriminate.tumblr.com/post/836670210034614272/youre-wrogn",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "youre wrogn"
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "836670229048426496",
+    "blog": "lifedoesntdiscriminate",
+    "timestamp": 1797910908,
+    "url": "https://lifedoesntdiscriminate.tumblr.com/post/836670229048426496/what-do-yi-uknow-youre-just-a-stupid",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "what do yi uknow youre just a stupid "
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "836673051694350336",
+    "blog": "lifedoesntdiscriminate",
+    "timestamp": 1797913600,
+    "url": "https://lifedoesntdiscriminate.tumblr.com/post/836673051694350336/is-it-my-body-or-my-brain-that-makes-me-not-enough",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "is it my body or my brain that makes me not enough to be a person"
+      }
+    ],
+    "layout": [],
+    "trail": []
+  },
+  {
+    "id": "836673126020579328",
+    "blog": "lifedoesntdiscriminate",
+    "timestamp": 1797913671,
+    "url": "https://lifedoesntdiscriminate.tumblr.com/post/836673126020579328/which-is-the-most-loathsome-our-face-our-body-our",
+    "tags": [
+      "polls",
+      "my poll",
+      "poll"
+    ],
+    "content": [
+      {
+        "type": "poll",
+        "client_id": "f16d6933-0d47-4351-b0a4-9921ac280bba",
+        "question": "which is the most loathsome",
+        "answers": [
+          {
+            "client_id": "afb088fb-1525-46fa-9de2-0c4e12760be3",
+            "answer_text": "our face"
+          },
+          {
+            "client_id": "e336019b-65ff-48e8-adaf-7995a7887092",
+            "answer_text": "our body"
+          },
+          {
+            "client_id": "c4e0a877-ef47-42f3-b573-633f238300a4",
+            "answer_text": "our brain"
+          },
+          {
+            "client_id": "c80aa714-5951-4ec3-ae33-4e2f748daf2f",
+            "answer_text": "our soul"
+          }
+        ],
+        "settings": {
+          "multiple_choice": false,
+          "close_status": "closed-after",
+          "expire_after": 604800,
+          "source": "tumblr"
+        },
+        "created_at": "2026-12-22 04:27:51 GMT",
+        "timestamp": 1797913671
+      }
+    ],
+    "layout": [],
+    "trail": []
   }
 ]
