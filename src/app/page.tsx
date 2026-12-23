@@ -23,7 +23,7 @@ export default function Home() {
             year at the University of Manitoba.
           </p>
           <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            I&apos;m currently interested in Internet Archaeology, Software Engineering, and CS education.
+            I&apos;m currently interested in Media Archival, Software Engineering, and CS education.
           </p>
           <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
             My other passions include video game design,

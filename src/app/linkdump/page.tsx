@@ -18,6 +18,71 @@ export default function Linkdump() {
             These are some curated links to things that I think you should check out! More will be added when I have the time!
           </p>
           <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+            For Stressed People
+          </h2>
+          <ul className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full mt-3 list-inside list-disc">
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://mynoise.net/"}
+              >
+                mynoise.net
+              </Link>
+              &nbsp;– Relaxing background noise.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://explore.org/livecams"}
+              >
+                explore.org
+              </Link>
+              &nbsp;– Live feeds of cute animals.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"http://www.pronouns.failedslacker.com/"}
+              >
+                pronouns.failedslacker.com
+              </Link>
+              &nbsp;– Try on pronouns, (good for dysphoria).
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://gradient.horse/"}
+              >
+                gradient.horse
+              </Link>
+              &nbsp;– Draw your horse and watch them run.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://www.neal.fun/"}
+              >
+                neal.fun
+              </Link>
+              &nbsp;– Really cool games and stuff.
+            </li>
+            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+              <Link
+                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                target="_blank"
+                href={"https://ciechanow.ski/mechanical-watch/"}
+              >
+                ciechanow.ski
+              </Link>
+              &nbsp;– Learn about mechanical watches (extremely cool).
+            </li>
+          </ul>
+          <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
             My Friends
           </h2>
           <ul className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full mt-3 list-inside list-disc">
@@ -60,21 +125,11 @@ export default function Linkdump() {
               <Link
                 className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
                 target="_blank"
-                href={"https://www.youtube.com/@superior.turbinate"}
-              >
-                $UPEREGO
-              </Link>
-              &nbsp;– Id, Ego, and Superego if they were girls.
-            </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
-              <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
-                target="_blank"
                 href={"https://www.youtube.com/@STRANGEONS"}
               >
                 STRANGE ÆONS
               </Link>
-              &nbsp;– Tumblr archive and internet happenings.
+              &nbsp;– Tumblr archivist, internet happenings.
             </li>
             <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
               <Link
@@ -90,11 +145,11 @@ export default function Linkdump() {
               <Link
                 className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
                 target="_blank"
-                href={"https://www.youtube.com/@mossbag69"}
+                href={"https://www.youtube.com/@superior.turbinate"}
               >
-                mossbag
+                $UPEREGO
               </Link>
-              &nbsp;– Hollow Knight lore.
+              &nbsp;– Id, Ego, and Superego if they were girls.
             </li>
             <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
               <Link
@@ -104,17 +159,17 @@ export default function Linkdump() {
               >
                 D&apos;Angelo
               </Link>
-               &nbsp;– Commentary with a splash of oat milk.
+               &nbsp;– Commentary on celebrity nonsense.
             </li>
             <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
               <Link
                 className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
                 target="_blank"
-                href={"https://www.youtube.com/@drewisgooden/videos"}
+                href={"https://www.youtube.com/@mossbag69"}
               >
-                Drew Gooden
+                mossbag
               </Link>
-              &nbsp;– Commentary, origin of my sense of humour.
+              &nbsp;– Hollow Knight lore content.
             </li>
             <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
               <Link

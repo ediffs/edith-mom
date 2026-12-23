@@ -44,3 +44,6 @@ next-env.d.ts
 public/media/
 .media-staging/
 .r2-uploaded.log
+
+# backup script
+scripts/backup.sh

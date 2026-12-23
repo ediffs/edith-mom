@@ -10,10 +10,13 @@ const run = promisify(execFile);
 // blogs include any that i feel are conducive to the larger narrative (kermit, emos, bugs, exes, marsha)
 const BLOGS = [
   "the-muppet-joker", "mydarlingathena", "minuseyes",
-  "lifedoesntdiscriminate", "sarasometimes", "errrrorsans404",
+  "gordon-gordiacea", "sarasometimes", "errrrorsans404",
   "chronicallychthonic", "brotherkit", "marsha-landlord",
-  "gordon-gordiacea"
 ];
+
+// const DELETED = [
+//   "lifedoesntdiscriminate", "alexandria-thornton"
+// ]
 
 export const API_KEY = process.env.TUMBLR_API_KEY;
 if (!API_KEY) throw new Error("unset api key");
