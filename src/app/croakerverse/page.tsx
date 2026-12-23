@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     description: "Archive of all Muppet Joker arcs."
 };
 
-export default function Archives() {
+export default function Croakerverse() {
   return (
     <main className="flex min-h-screen items-center justify-center font-sans bg-linear-to-r from-slate-950 via-purple-400 to-slate-950">
       <div className="w-full max-w-3xl py-10 px-6 sm:px-12 bg-[#232143]">
@@ -49,7 +49,7 @@ export default function Archives() {
             <div key={arc.slug} className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full">
               <h3 className="text-xl font-semibold text-[#f4ecd6] dark:text-[#f4ecd6]">
                 <Link
-                  href={`/archives/${arc.slug}`}
+                  href={`/croakerverse/${arc.slug}`}
                   className="text-[#ff99c9] hover:text-cyan-400 active:text-cyan-400"
                 >
                   {arc.title}

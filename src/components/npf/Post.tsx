@@ -41,7 +41,7 @@ export function Post({ post }: { post: PostData }) {
           {post.tags.map((t) => {
             const slug = tagSlug(t);
             return slug
-              ? <Link key={t} href={`/archives/${slug}`}> #{t}</Link>
+              ? <Link key={t} href={`/croakerverse/${slug}`}> #{t}</Link>
               : <span key={t}> #{t}</span>
           })}
         </footer>

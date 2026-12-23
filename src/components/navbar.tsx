@@ -7,7 +7,7 @@ import { useState, useEffect, useCallback } from "react";
 const items = [
   { id: "home", label: "Home", href: "/" },
   { id: "linkdump", label: "Linkdump", href: "/linkdump" },
-  { id: "archives", label: "Archives", href: "/archives" },
+  { id: "croakerverse", label: "croakerverse", href: "/croakerverse" },
 ];
 
 export default function Navbar() {
@@ -37,7 +37,7 @@ export default function Navbar() {
 
   // reader navbar setup
   const pathname = usePathname();
-  const readerNavbar = pathname.match("/archives");
+  const readerNavbar = pathname.match("/croakerverse");
 
   // used in both versions of nav
   const navFihChunk = (
