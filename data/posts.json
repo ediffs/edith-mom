@@ -430318,5 +430318,46 @@
     ],
     "layout": [],
     "trail": []
+  },
+  {
+    "id": "836751805973151744",
+    "blog": "minuseyes",
+    "timestamp": 1797988706,
+    "url": "https://minuseyes.tumblr.com/post/836751805973151744/i-think-milton-is-dead-deleted-blog",
+    "tags": [],
+    "content": [
+      {
+        "type": "text",
+        "text": "I think Milton is dead (deleted blog)"
+      },
+      {
+        "type": "text",
+        "text": "deleting a blog isn't dying."
+      }
+    ],
+    "layout": [
+      {
+        "type": "ask",
+        "blocks": [
+          0
+        ]
+      },
+      {
+        "type": "rows",
+        "display": [
+          {
+            "blocks": [
+              0
+            ]
+          },
+          {
+            "blocks": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "trail": []
   }
 ]
