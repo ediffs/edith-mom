@@ -11,7 +11,7 @@ The project was bootstrapped with [`create-next-app`](https://nextjs.org/docs/ap
 First, clone the repository to your machine:
 
 ```bash
-git clone https://github.com/ediffs/edith-mom.git
+git clone https://github.com/ediffs/emarsh.git
 ```
 
 Then run the development server:

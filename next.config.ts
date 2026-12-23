@@ -7,7 +7,6 @@ const nextConfig: NextConfig = {
   experimental: {
     agentUpgrade: false
   },
-  // basePath: "/edith-mom",
   images: {
     unoptimized: true,
   },

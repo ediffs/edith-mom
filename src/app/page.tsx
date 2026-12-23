@@ -82,7 +82,7 @@ export default function Home() {
             <div className="flex items-center gap-2 bg-[#2e2a5a] rounded-xl p-6 shadow-md">
               {" "}
               <Link
-                href="mailto:contact@edith.mom"
+                href="mailto:contact@emarsh.ca"
                 target="_blank"
                 className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
               >
