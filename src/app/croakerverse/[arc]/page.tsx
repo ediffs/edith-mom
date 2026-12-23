@@ -2,6 +2,12 @@ import { notFound } from "next/navigation";
 import { getArcs, getTags, getPostsByTag } from "@/lib/posts";
 import { ArcPageView } from "@/components/ArcPageView";
 import { TagView } from "@/components/TagView";
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Croakerverse Archives",
+    description: "Archive of all Muppet Joker arcs."
+};
 
 // url segments can arrive percent-encoded
 function decode(param: string) {

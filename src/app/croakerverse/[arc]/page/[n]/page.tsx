@@ -1,5 +1,11 @@
 import { getArcs } from "@/lib/posts";
 import { ArcPageView } from "@/components/ArcPageView";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "Croakerverse Archives",
+    description: "Archive of all Muppet Joker arcs."
+};
 
 export function generateStaticParams() {
   return getArcs().flatMap((a) =>

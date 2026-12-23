@@ -32,10 +32,10 @@ export const arcs: Arc[] = [
   { slug: "apartment-iii", title: "Ohio - Part III (Dolls)", start: "2025-06-09", end: "2025-07-06", description: "Kermit prepares for his duel with Strange Æons as the day looms ahead.", resource: { name: "Muppet Joker Vs Strange Æons Fight", link: "https://www.youtube.com/watch?v=oSHQVnsWdPc"} },
   { slug: "burial", title: "Burial", start: "2025-07-06", end: "2025-08-16", description: "In the days following Kermit's death, the world mourns. Milton's plurality becomes more apparent."  },
   { slug: "superhell", title: "Muppet Superhell", description: "Kermit suffers in Muppet Superhell.", start: "2025-07-08", end: "2025-08-16", resource: { name: "Muppet Superhell (Tumblr Community)", link: "https://www.tumblr.com/communities/muppet-superhell"} }, // "start" and "end" don't actually do anything here
-  { slug: "norman-light-i", title: "Norman Light - Part I", start: "2025-08-17", end: "2025-12-04", description: "After posting on the Muppet Joker blog puts a continuous strain on his marriage, Norman Light, author of the blog, decides to step away." },
-  { slug: "norman-light-ii", title: "Norman Light - Part II", start: "2025-12-04", end: "2026-06-19", description: "Norman Light becomes trapped in the Kermit Doll's clutch, where he must fight to escape." },
-  { slug: "jessica-right", title: "Jessica Right", start: "2026-09-09", end: "2026-11-10", description: "Author reveal (again)! 21-year old Jessica Right is a regular nursing student. She's just a regular girl." },
-  { slug: "he's-back", title: "He's Back", start: "2026-11-23", description: "The Muppet Joker as we know them is back." }
+  { slug: "light-i", title: "Norman Light - Part I", start: "2025-08-17", end: "2025-12-04", description: "After posting on the Muppet Joker blog puts a continuous strain on his marriage, Norman Light, author of the blog, decides to step away." },
+  { slug: "light-ii", title: "Norman Light - Part II", start: "2025-12-04", end: "2026-06-19", description: "Norman Light becomes trapped in the Kermit Doll's clutch, where he must fight to escape." },
+  { slug: "jessica", title: "Jessica Right", start: "2026-09-09", end: "2026-11-10", description: "Author reveal (again)! 21-year old Jessica Right is a regular nursing student. She's just a regular girl." },
+  { slug: "current", title: "He's Back", start: "2026-11-23", description: "The Muppet Joker as we know them is back." }
 ];
 
 export function superhellNext() {
