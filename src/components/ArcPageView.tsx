@@ -26,8 +26,8 @@ export function ArcPageView({ arc, n }: { arc: string; n: number }) {
 
   return (
     <main className="flex flex-col min-h-screen items-center justify-center font-sans bg-linear-to-r from-indigo-950 via-green-300 to-indigo-950">
-      <div className="py-8 space-y-6 space-x-10">
-        <h1 className="pt-12 text-2xl font-bold text-indigo-950">{data.arc.title}</h1>
+      <div className="w-full max-w-3xl px-6 py-8 space-y-6 space-x-10 text-center">
+        <h1 className="pt-12 text-2xl font-bold text-indigo-950 text-balance">{data.arc.title}</h1>
         <PageProgress currPage={data.page} finalPage={data.pageCount}></PageProgress>
         <Link
           href={`/croakerverse/`}
@@ -38,7 +38,7 @@ export function ArcPageView({ arc, n }: { arc: string; n: number }) {
         {pager}
       </div>
       {data.posts.map((p) => <Post key={p.id} post={p} />)}
-      <div className="py-8 space-y-6 space-x-10">
+      <div className="w-full max-w-3xl px-6 py-8 space-y-6 space-x-10 text-center">
         <PageProgress currPage={data.page} finalPage={data.pageCount}></PageProgress>
         {pager}
       </div>
