@@ -2,10 +2,25 @@ import { getArcs } from "@/lib/posts";
 import { ArcPageView } from "@/components/ArcPageView";
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
-    title: "Croakerverse Archives",
-    description: "Archive of all Muppet Joker arcs."
-};
+type Props = {
+  params: Promise<{ arc: string; n: string }>
+}
+
+export async function generateMetadata(
+  { params }: Props,
+): Promise<Metadata> {
+  // read route params
+  const { arc, n } = await params;
+
+  const arcInfo = getArcs().find((a) => a.slug === arc);
+  return {
+    title: arcInfo?.title, description: arcInfo?.description,
+    pagination: {
+      previous: `/croakerverse/${arc}/page/${Number(n) - 1}`,
+      next: `/croakerverse/${arc}/page/${Number(n) + 1}`
+    }
+  }
+}
 
 export function generateStaticParams() {
   return getArcs().flatMap((a) =>
@@ -13,7 +28,7 @@ export function generateStaticParams() {
   );
 }
 
-export default async function Page({ params }: { params: Promise<{ arc: string; n: string }> }) {
+export default async function Page({ params }: Props) {
   const { arc, n } = await params;
   return <ArcPageView arc={arc} n={Number(n)} />;
 }

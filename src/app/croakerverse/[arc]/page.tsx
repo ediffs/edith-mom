@@ -4,10 +4,22 @@ import { ArcPageView } from "@/components/ArcPageView";
 import { TagView } from "@/components/TagView";
 import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-    title: "Croakerverse Archives",
-    description: "Archive of all Muppet Joker arcs."
-};
+type Props = {
+  params: Promise<{ arc: string }>
+}
+
+export async function generateMetadata(
+  { params }: Props,
+): Promise<Metadata> {
+  // read route params
+  const name = decode((await params).arc);
+
+  const arcInfo = getArcs().find((a) => a.slug === name);
+  if (arcInfo) return { title: arcInfo.title, description: arcInfo.description }
+
+  // otherwise;
+  return { title: "Tag - #".concat(name)}
+}
 
 // url segments can arrive percent-encoded
 function decode(param: string) {
@@ -22,7 +34,7 @@ export function generateStaticParams() {
   return [...arcSlugs, ...tags].map((name) => ({ arc: name }));
 }
 
-export default async function Page({ params }: { params: Promise<{ arc: string }> }) {
+export default async function Page({ params }: Props ) {
   const name = decode((await params).arc);
 
   if (getArcs().some((a) => a.slug === name)) return <ArcPageView arc={name} n={1} />;
