@@ -10,26 +10,26 @@ export function SuperhellPageView() {
 
   return (
     <main className="py-10 flex flex-col min-h-screen items-center justify-center font-sans bg-[url('/hell.jpg')]">
-        <Image
-          width={800}
-          height={800}
-          className="rounded-3xl m-auto pt-10"
-          src="/superhell.gif"
-          alt="Muppet Superhell"
-          loading="lazy"
-        >
-      </Image>
+      <Image
+        width={800}
+        height={800}
+        className="rounded-3xl m-auto pt-10"
+        src="/superhell.gif"
+        alt="Muppet Superhell"
+        loading="lazy"
+      />
       <div className="pt-8 py-8 space-y-6 space-x-10">
-
-      <Link
+        <Link
           href={`/croakerverse/`}
-          className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400 py-2 px-3 md:px-4 rounded-lg transition-transform bg-linear-to-br from-indigo-950 to-slate-900 shadow-md"
-      >
+          className="site-link site-button text-sm md:text-lg px-3 md:px-4 transition-transform"
+        >
           Home
         </Link>
-        <Link href={`/croakerverse/${data.slug}`} className="transform scale-100 active:text-cyan-400 hover:text-cyan-400 text-[#ff99c9] py-2 px-4 rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 shadow-md">Next Arc →</Link>
+        <Link href={`/croakerverse/${data.slug}`} className="site-link site-button">
+          Next Arc →
+        </Link>
       </div>
-        {data.posts.map((p) => <Post key={p.id} post={p} />)}
+      {data.posts.map((p) => <Post key={p.id} post={p} />)}
     </main>
   );
 }

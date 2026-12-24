@@ -26,3 +26,30 @@ body {
     overflow-x: hidden; /* hide horizontal scrollbar */
     overscroll-behavior-y: none;
 }
+
+@layer components {
+  /* headings: add text-3xl or text-2xl on the element for the size */
+  .heading {
+    @apply flex max-w-lg justify-center font-semibold leading-10 tracking-tight text-[#f4ecd6];
+  }
+
+  /* paragraph and list text: add a max-w-* on the element */
+  .body-text {
+    @apply text-lg leading-10 text-[#f4ecd6];
+  }
+
+  /* inline pink links that turn cyan on hover and press */
+  .site-link {
+    @apply text-[#ff99c9] hover:text-cyan-400 active:text-cyan-400;
+  }
+
+  /* the pill look for link buttons (use together with site-link) */
+  .site-button {
+    @apply rounded-lg bg-linear-to-br from-indigo-950 to-slate-900 px-4 py-2 shadow-md;
+  }
+
+  /* the lighter rounded box */
+  .panel {
+    @apply rounded-xl bg-[#2e2a5a] p-6 shadow-md;
+  }
+}

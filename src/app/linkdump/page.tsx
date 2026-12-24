@@ -11,19 +11,19 @@ export default function Linkdump() {
     <main className="flex flex-col min-h-screen items-center justify-center font-sans bg-linear-to-r from-slate-950 via-cyan-950 to-slate-950">
       <div className="w-full max-w-3xl flex flex-col py-32 px-6 sm:px-12 bg-[#232143]">
         <div className="flex flex-col items-center gap-6 sm:items-start sm:text-left">
-          <h1 className="flex max-w-lg text-3xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+          <h1 className="heading text-3xl">
             Edith&apos;s Linkdump
           </h1>
-          <p className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+          <p className="body-text max-w-xl">
             These are some curated links to things that I think you should check out! More will be added when I have the time!
           </p>
-          <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+          <h2 className="heading text-2xl">
             For Stressed People
           </h2>
-          <ul className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full mt-3 list-inside list-disc">
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+          <ul className="panel w-full mt-3 list-inside list-disc">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://mynoise.net/"}
               >
@@ -31,9 +31,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Relaxing background noise.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://explore.org/livecams"}
               >
@@ -41,9 +41,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Live feeds of cute animals.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"http://www.pronouns.failedslacker.com/"}
               >
@@ -51,9 +51,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Try on pronouns, (good for dysphoria).
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://gradient.horse/"}
               >
@@ -61,9 +61,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Draw your horse and watch them run.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://www.neal.fun/"}
               >
@@ -71,9 +71,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Really cool games and stuff.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://ciechanow.ski/mechanical-watch/"}
               >
@@ -82,13 +82,13 @@ export default function Linkdump() {
               &nbsp;– Learn about mechanical watches (extremely cool).
             </li>
           </ul>
-          <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+          <h2 className="heading text-2xl">
             My Friends
           </h2>
-          <ul className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full mt-3 list-inside list-disc">
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+          <ul className="panel w-full mt-3 list-inside list-disc">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://jambles.fun"}
               >
@@ -96,9 +96,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– My brother&apos;s collection of games and tools.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://dextersig.ca"}
               >
@@ -106,9 +106,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– My friend Dexter&apos;s blog and curated nonsense.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://jjanzen.ca"}
               >
@@ -117,13 +117,13 @@ export default function Linkdump() {
               &nbsp;– My friend Jane&apos;s website.
             </li>
           </ul>
-          <h2 className="flex max-w-lg text-2xl font-semibold leading-10 tracking-tight text-[#f4ecd6] dark:text-[#f4ecd6] justify-center">
+          <h2 className="heading text-2xl">
             Important YouTubers
           </h2>
-          <ul className="bg-[#2e2a5a] rounded-xl p-6 shadow-md w-full mt-3 list-inside list-disc">
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+          <ul className="panel w-full mt-3 list-inside list-disc">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://www.youtube.com/@STRANGEONS"}
               >
@@ -131,9 +131,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Tumblr archivist, internet happenings.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://www.youtube.com/@JennyNicholson"}
               >
@@ -141,9 +141,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Multi-hour ramblings about movies and hotels.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://www.youtube.com/@superior.turbinate"}
               >
@@ -151,9 +151,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Id, Ego, and Superego if they were girls.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://www.youtube.com/@d-angelo."}
               >
@@ -161,9 +161,9 @@ export default function Linkdump() {
               </Link>
                &nbsp;– Commentary on celebrity nonsense.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://www.youtube.com/@mossbag69"}
               >
@@ -171,9 +171,9 @@ export default function Linkdump() {
               </Link>
               &nbsp;– Hollow Knight lore content.
             </li>
-            <li className="max-w-xl text-lg leading-10 text-[#f4ecd6] dark:text-[#f4ecd6]">
+            <li className="body-text max-w-xl">
               <Link
-                className="text-[#ff99c9] text-sm md:text-lg active:text-cyan-400 hover:text-cyan-400"
+                className="site-link text-sm md:text-lg"
                 target="_blank"
                 href={"https://www.youtube.com/@hbomberguy"}
               >
