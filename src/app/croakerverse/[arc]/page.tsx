@@ -15,7 +15,13 @@ export async function generateMetadata(
   const name = decode((await params).arc);
 
   const arcInfo = getArcs().find((a) => a.slug === name);
-  if (arcInfo) return { title: arcInfo.title, description: arcInfo.description }
+  if (arcInfo) return {
+    title: arcInfo.title,
+    description: arcInfo.description,
+    pagination: {
+      next: `/croakerverse/${name}/page/${2}`
+    }
+  }
 
   // otherwise;
   return { title: "Tag - #".concat(name)}
