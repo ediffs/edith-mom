@@ -78,22 +78,6 @@ export default function Croakerverse() {
             I kept the blogs that were most interesting to me, and that might be completely different to the blogs others enjoyed. If there&apos;s a character or series of posts you want me to include, send me an email and I&apos;d be happy to hear you out.
           </p>
           <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
-            Another hurdle was the temporary nature of Tumblr blogs. The character <Link
-              href="https://www.tumblr.com/alexandria-thornton"
-              target="_blank"
-              className="text-[#ff99c9] hover:text-cyan-400 active:text-cyan-400"
-            > Alexandria Thornton
-            </Link>
-            &mdash;who plays a major role in the Monastery arc&mdash;was banned by Tumblr in an ongoing campaign by their staff to erase transgender people from the site.
-            <Link
-              href="https://www.tumblr.com/lifedoesntdiscriminate"
-              target="_blank"
-              className="text-[#ff99c9] hover:text-cyan-400 active:text-cyan-400"
-            > Milton
-            </Link>
-            &apos;s blog was either taken down or deleted, for a reason we don&apos;t yet know. We definitively can&apos;t afford to let corporations like Tumblr be the sole arbiter of who lives, who dies, and who tells your story.
-          </p>
-          <p className="text-lg leading-8 text-[#f4ecd6] dark:text-[#f4ecd6]">
             I don&apos;t have the time to archive every single Croakerverse-adjacent blog, and you might not either, so it&apos;s important that we cherish this story and community while it lasts.
             A few Croakerverse blogs I enjoyed but didn&apos;t know how to include in my archival were
             <Link
