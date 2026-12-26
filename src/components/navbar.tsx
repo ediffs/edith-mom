@@ -7,7 +7,6 @@ import { useState, useEffect, useCallback } from "react";
 const items = [
   { id: "home", label: "Home", href: "/" },
   { id: "linkdump", label: "Linkdump", href: "/linkdump" },
-  { id: "croakerverse", label: "Croakerverse", href: "/croakerverse" },
 ];
 
 export default function Navbar() {
